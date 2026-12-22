@@ -39,6 +39,21 @@ for (const name of readdirSync(join(site, 'assets'))) {
   // are for the local development server and have no incoming links.
   if (/\.glb\.[\da-f]{24}\.gz$/.test(name)) rmSync(join(site, 'assets', name))
 }
+// A real 404 prevents Pages from feeding the map HTML to a missing
+// model request. The loader can then keep its last available mesh.
+writeFileSync(
+  join(site, '404.html'),
+  `<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Place not found · World Atlas</title>
+<style>
+@font-face{font-family:Atlas;src:url(/display.woff2)}
+body{margin:0;min-height:100svh;display:grid;place-items:center;text-align:center;background:#06131d;color:#f0e2c3;font:1rem system-ui,sans-serif}
+h1{font:600 clamp(1.5rem,5vw,2.5rem) Atlas,serif}a{color:#dfba73;text-underline-offset:.25em}
+</style>
+<main><img src="/sun.svg" alt="" width="68" height="68"><h1>Place not found</h1><a href="/">Explore Runeterra</a></main>
+</html>`,
+)
 writeFileSync(
   join(site, '_headers'),
   `/*
