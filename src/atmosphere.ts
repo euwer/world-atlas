@@ -73,15 +73,8 @@ float brush(vec2 p){
   return .57*body+.28*wash(p)+.15*wash(twist*p);
 }
 `
-const skyPaint = `
-uniform vec3 sunlight;
-// Use the tilt of the entire camera, so the sky and sea always agree when
-// framing a horizon. Aerial views look through a much thinner layer of mist.
-float birdseye() {
- float tilt=smoothstep(.22,.85,viewMatrix[1].z);
- return smoothstep(102.,480.,cameraPosition.y)*mix(.48,1.,tilt);
-}
-// Both the water and the sky continue this band at the far clip plane.
+export const horizonPaint = `
+// Terrain, water and sky continue this band at the far clip plane.
 // The narrow light strip belongs to the sky above the darker sea.
 vec3 horizonColor(vec3 ray) {
  float west=max(0.,dot(ray.xz,vec2(-.83,-.557)));
@@ -94,6 +87,16 @@ vec3 horizonColor(vec3 ray) {
  vec3 color=mix(sea,bank,smoothstep(-.0028,.0038,ray.y));
  return color+vec3(.096,.074,.042)*(rim+.75*gleam);
 }
+`
+const skyPaint = `
+uniform vec3 sunlight;
+// Use the tilt of the entire camera, so the sky and sea always agree when
+// framing a horizon. Aerial views look through a much thinner layer of mist.
+float birdseye() {
+ float tilt=smoothstep(.22,.85,viewMatrix[1].z);
+ return smoothstep(102.,480.,cameraPosition.y)*mix(.48,1.,tilt);
+}
+${horizonPaint}
 vec3 skyColor(vec3 ray) {
  float slope=max(0.,ray.y);
  vec3 solar=normalize(vec3(-.84,.32,-.56));

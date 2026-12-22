@@ -1,4 +1,5 @@
 import * as T from 'three'
+import { horizonPaint } from './atmosphere.ts'
 
 // All lighting is in world space. The static field stores sqrt(distance to
 // land / 16), terrain visibility to the sun, and height / 10 in RGB.
@@ -102,6 +103,7 @@ export function paintLand(
   biomes: T.Texture | null = null,
   cuts: { origin: T.Vector3; span: T.Vector4 }[] = [],
   canal?: { level: number; divide: number },
+  chartFrame?: T.Vector3,
 ) {
   const stoneFaces = group.userData.terrain === true
   const material = new T.ShaderMaterial({
@@ -111,6 +113,7 @@ export function paintLand(
       ...T.UniformsUtils.clone(T.UniformsLib.lights),
       extent: { value: new T.Vector2((inset || 0) * 100, (inset || 0) * 55) },
       meters: { value: meters },
+      chartFrame: { value: chartFrame ?? new T.Vector3(0, 0, meters) },
       offset: { value: new T.Vector2(...(origin || [0, 0])) },
       pigmentMap: { value: pigmentMap },
       biomeField: { value: biomes },
@@ -155,6 +158,7 @@ export function paintLand(
    uniform bool receiveShadow;
    uniform vec2 basin;
    uniform bool stoneFaces;
+   uniform vec3 chartFrame;
    #include <shadowmask_pars_fragment>
    varying vec3 world,base,norm,point;
    uniform sampler2D field,pigmentMap,biomeField,pigmentGrain;
@@ -163,6 +167,7 @@ export function paintLand(
     uniform Opening openings[OPENINGS];
    #endif
 
+   ${horizonPaint}
    // Two different survey grids describe the same physical surface.
    // Their blue channels differ: local tree cover vs. regional climate.
    // Decode the broad pigments first. Finer paint below is always in metres.
@@ -207,7 +212,10 @@ export function paintLand(
        return g;
      #else
        vec2 grid=.5+asinh(vec2(world.x,-world.z)/21.)/vec2(4.52928389,3.38111822);
-       vec3 stroke=texture2D(pigmentMap,grid).rgb;
+       // The local survey resolves small tree canopies. Prefilter those
+       // marks into woodland masses before they shrink to subpixel noise.
+       float high=smoothstep(1200.,6100.,cameraPosition.y);
+       vec3 stroke=texture2D(pigmentMap,grid,high*1.72).rgb;
        g.grove=smoothstep(.133,.913,stroke.b);
        vec3 grass=mix(vec3(.527,.538,.282),vec3(.206,.334,.193),g.grove);
        vec3 rock=mix(vec3(.58,.483,.367),vec3(.386,.352,.296),g.grove*.74);
@@ -320,18 +328,38 @@ export function paintLand(
      vec4 bank=pigment(sweep*vec2(.041,.063)+mass.rb*1.52);
      vec4 blade=pigment(ground*vec2(.152,.224)+bank.rb*1.26);
      vec4 grain=pigment(sweep*vec2(.49,.82)+blade.rb*.84);
-     vec3 toEye=cameraPosition-m;
+     // The low skyline uses compressed peaks. Fog and surface footprint
+     // follow the rendered position, while pigments stay on the original rock.
+     vec3 toEye=cameraPosition-vec3(m.x,world.y*meters,m.z);
      vec3 ray=normalize(toEye);
      float width=length(toEye)*max(length(dFdx(ray)),length(dFdy(ray)));
+     float chart=smoothstep(2700.,10800.,cameraPosition.y);
      float close=1.-smoothstep(4.,22.,width);
+     #ifdef REGIONAL
+       vec2 chartXZ=world.xz;
+     #else
+       vec2 chartXZ=m.xz/chartFrame.z+chartFrame.xy;
+     #endif
      if(extent.x>0.){
        // At the shared mesh edge only its vertex pigments are guaranteed
        // to match. Taper out the independent map channels, never the brush.
        vec2 margin=abs(m.xz)-extent;
-       float gap=abs(max(margin.x,margin.y));
-       float blend=smoothstep(6.,295.+154.*mass.b,gap);
+       float toBorder=max(margin.x,margin.y);
+       float gap=abs(toBorder);
+       float blend=smoothstep(6.,354.+210.*mass.b+91.*bank.r,gap);
        vec3 commonColor=mix(vec3(.39,.441,.241),dye,.44);
        g.color=mix(commonColor,g.color,blend);
+       // One continental paint layer spans both grids. Its coastline
+       // includes the actual city survey. Use it on both sides of the
+       // join, with a wide overlap into the surrounding mountains.
+       float survey=smoothstep(1200.,6100.,cameraPosition.y);
+       if(survey>0. && textureSize(biomeField,0).x>1){
+         vec2 chartUV=.5+chartXZ/vec2(200.,-110.);
+         vec3 terrain=texture2D(biomeField,chartUV).rgb;
+         float dry=smoothstep(.04,.23,max(terrain.r,terrain.g));
+         float weight=survey*(1.-smoothstep(0.,590.,toBorder));
+         g.color=mix(g.color,mix(commonColor,terrain,dry),.87*weight);
+       }
        g.grove=mix(.36,g.grove,blend);
        g.rock*=blend;
        g.river*=blend;
@@ -454,25 +482,22 @@ export function paintLand(
      col=mix(col,stream*(.91+.14*sun+.13*wash),water*.9);
      col*=.49+.51*shadow;
 
-     #ifdef REGIONAL
-       // At chart scale let the sculpted albedo carry the shadows. Keep
-       // the city join and river contours in the same coordinate system.
-       float chart=smoothstep(2700.,10800.,cameraPosition.y);
+     // The city and the continent meet in world space. Apply the same
+     // scale-dependent lighting after their material channels converge.
+     if(extent.x>0.){
        col=mix(col,g.color,.88*chart);
        // Soften the ice shelf in the same banks of air as the polar sea.
        // Keep the desert warm towards the equator. Let the far coasts
        // recede into the same overcast as the open sea around them.
-       vec2 fromCenter=(world.xz-vec2(-14.,-4.))*vec2(.014,.019);
+       vec2 fromCenter=(chartXZ-vec2(-14.,-4.))*vec2(.014,.019);
        float outer=smoothstep(.72,1.31,length(fromCenter));
-       float southern=smoothstep(20.,40.,world.z);
+       float southern=smoothstep(20.,40.,chartXZ.y);
        col*=1.-chart*(.19*outer+.20*southern);
        col=mix(col,vec3(.183,.247,.274),chart*(.032+.06*outer));
-       float north=smoothstep(29.,47.,-world.z)*(1.-smoothstep(-52.,-18.,world.x));
-       float bankShade=texture2D(pigmentGrain,world.xz*.0005).r;
+       float north=smoothstep(29.,47.,-chartXZ.y)*(1.-smoothstep(-52.,-18.,chartXZ.x));
+       float bankShade=texture2D(pigmentGrain,chartXZ*.0005).r;
        col=mix(col,vec3(.236,.307,.33)+.096*bankShade,north*chart*(.31+.46*bankShade));
-     #endif
 
-     if(extent.x>0.){
        float span=length(toEye.xz);
        float gaze=1.-smoothstep(.24,.83,ray.y);
        float groundFog=gaze*(1.-smoothstep(200.,3100.,cameraPosition.y));
@@ -484,6 +509,10 @@ export function paintLand(
        col=mix(col,vec3(.335,.578,.722),haze*groundFog);
        float marine=smoothstep(625.,2350.,span)*(1.-smoothstep(102.,570.,cameraPosition.y));
        col=mix(col,vec3(.701,.819,.852),max(marine*.81,smoothstep(1800.,9500.,span)*.90)*groundFog);
+       // At grazing angles distant islands meet the same band of light
+       // as the sea rather than reading as a pale slab along the horizon.
+       float rim=smoothstep(1500.,5100.,span)*(1.-smoothstep(.046,.245,ray.y));
+       col=mix(col,horizonColor(-ray),rim*groundFog);
      }
      #if OPENINGS > 0
        // A view through metalwork can hit the actual cut rock. It must

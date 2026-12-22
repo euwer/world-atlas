@@ -426,6 +426,8 @@ export async function makeSurvey(
   let upgrading = false
   let animation: ((time: number, camera: T.PerspectiveCamera) => void) | undefined
   let worldField: T.Texture | undefined
+  let atlasPigment: T.Texture | null = null
+  const chartFrame = new T.Vector3(offsetX, -offsetY, factor)
   let loadRegion: ((background?: boolean) => Promise<void>) | undefined
   if (atlas) {
     const optionalSheet = (enabled: boolean | undefined, file: string) =>
@@ -444,6 +446,7 @@ export async function makeSurvey(
     finishSheet.value = finishes
     if (biomes) biomes.anisotropy = Math.min(4, art.anisotropy)
     worldField = coast
+    atlasPigment = biomes
     const lay = (g: T.Group, tile = false) => {
       g.scale.setScalar(factor)
       g.position.set(east(0), 0, -north(0))
@@ -484,7 +487,7 @@ export async function makeSurvey(
         field,
         meters,
         worldField || field,
-        new T.Vector3(offsetX, -offsetY, factor),
+        chartFrame,
         sites.flatMap((site) =>
           site.d.hollow
             ? [
@@ -525,9 +528,10 @@ export async function makeSurvey(
                   meters,
                   undefined,
                   atlas ? meters : undefined,
-                  null,
+                  atlasPigment,
                   fissures,
                   canal,
+                  chartFrame,
                 )
             })
             backdrop.add(banks)
@@ -556,7 +560,18 @@ export async function makeSurvey(
   function terrain(g: T.Group, tile = false) {
     g.scale.setScalar(meters)
     if (tile) splitTerrain(g)
-    paintLand(g, field, pigment, meters, undefined, atlas ? meters : undefined, null, fissures, canal)
+    paintLand(
+      g,
+      field,
+      pigment,
+      meters,
+      undefined,
+      atlas ? meters : undefined,
+      atlasPigment,
+      fissures,
+      canal,
+      chartFrame,
+    )
     backdrop.add(g)
   }
   terrain(grid)

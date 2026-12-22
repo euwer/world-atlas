@@ -126,6 +126,24 @@ for (const [base, inset] of [
       ['North of the ice shelf', -59, 53.8],
       ['Western sea', -47, -8],
     ])
+    // Sample the city mesh boundary and two metres on either side of it.
+    // The north and south edges cross broad headlands. Only the northeast
+    // corner reaches dry ground on the eastern edge. The west is open sea.
+    const insetScale = w.survey!.meters / meters
+    const seam = (x: number, y: number, vertical = false) =>
+      probes(
+        [-2, 0, 2].map((distance) => [
+          'Piltover seam',
+          origin[0] + x + (vertical ? distance / meters : 0),
+          origin[1] + y + (vertical ? 0 : distance / meters),
+        ]),
+      )
+    const east = 100 * insetScale,
+      north = 55 * insetScale
+    for (const x of [-1.4, 0.4, 1.2, 2.4, 3.6, 4.8, 6]) land.push(...seam(x, north))
+    for (const x of [-4, -2.8, -1.42, -0.8, -0.25, 0.25]) land.push(...seam(x, -north))
+    land.push(...seam(east, 3.7, true))
+    gaps.push(...seam(-east, 0, true), ...seam(east, 0, true))
     const all = [...land, ...gaps]
     await measure(base, all)
     await measure(inset, all, true)
