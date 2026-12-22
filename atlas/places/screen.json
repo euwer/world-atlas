@@ -1,0 +1,185 @@
+[
+  {
+    "id": "last-drop",
+    "name": "The Last Drop",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Last Drop"
+    ],
+    "summary": "Several characters in Arcane knew Vander’s bar as home. The room takes on a darker look after Silco takes control.",
+    "sources": [
+      {
+        "title": "Into the Arcane Cosmetics · Down to the Last Drop, Riot Games",
+        "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/into-the-arcane-cosmetics/"
+      },
+      {
+        "title": "Vi · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/vi/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Riot describes the change of hands in its arena retrospective. Vi’s biography mentions an unnamed bar by the Lanes. That clue alone cannot fix the Last Drop’s address."
+  },
+  {
+    "id": "stillwater-hold",
+    "name": "Stillwater Hold",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [
+      "Stillwater"
+    ],
+    "summary": "Vi spent a long stretch in this fortified prison off the coast of Piltover before she joined the city’s enforcers.",
+    "sources": [
+      {
+        "title": "Vi · Champion profile, Riot Games",
+        "url": "https://www.leagueoflegends.com/en-us/champions/vi/"
+      },
+      {
+        "title": "Runeterra Reforged Mechanics Overview · Region Portals, Riot Games",
+        "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/runeterra-reforged-mechanics-overview/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Riot’s portal guide places the prison offshore. It gives no direction or distance from the city."
+  },
+  {
+    "id": "fissures",
+    "name": "The Fissures",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [
+      "Fissures"
+    ],
+    "summary": "Viktor grew up in the fissures beneath Zaun. The miners who worked these depths were the intended users of the Atlas Gauntlets.",
+    "sources": [
+      {
+        "title": "Viktor · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/viktor/"
+      },
+      {
+        "title": "Arcane season one recap · Erin Corbett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-recap"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Viktor’s biography describes his birthplace. The Arcane recap explains the gauntlets’ purpose. The extent of the mining area is unclear."
+  },
+  {
+    "id": "benzos-shop",
+    "name": "Benzo’s shop",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Benzo's shop"
+    ],
+    "summary": "A horned helmet hangs over the doorway when Vander visits Benzo. A hat with a face stitched into it sits among the goods on his shelves.",
+    "sources": [
+      {
+        "title": "Arcane season one Easter eggs · Brittany Vincent, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-league-of-legends-easter-eggs"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Netflix identifies the shop by its keeper in Arcane’s first episode. Zaun is the browsing category. The objects are visual references to League of Legends."
+  },
+  {
+    "id": "firelight-hideout",
+    "name": "Firelight hideout",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Firelights’ home",
+      "Firelights' home"
+    ],
+    "summary": "Ekko and the Firelights built a home together. The same Zaunites who fought Silco’s Shimmer trade rallied to protect it.",
+    "sources": [
+      {
+        "title": "Arcane season two · Ekko, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-2-release-date-photos"
+      },
+      {
+        "title": "Arcane season one recap · Erin Corbett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-recap"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "A descriptive name for the home in Netflix’s account of Ekko. The group’s connection to Zaun supplies the browsing category."
+  },
+  {
+    "id": "jannas-temple",
+    "name": "Janna’s temple",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Janna's temple"
+    ],
+    "summary": "Jinx covered the fallen columns of this undercity shrine with vivid scenes from her life. Here she laid a trap for Vi.",
+    "sources": [
+      {
+        "title": "Arcane season two · Keisha Hatchett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Fortiche’s art director discusses the temple in Arcane season two, episode three. Its relationship to the Sunken Temple in Legends of Runeterra remains uncertain."
+  },
+  {
+    "id": "jayces-home",
+    "name": "Jayce’s home",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [
+      "Jayce's home",
+      "Jayce Talis’s home"
+    ],
+    "summary": "Jayce Talis kept his forbidden crystal experiments at home in Piltover. When Vi’s crew broke in, Powder set off a blast that exposed his work.",
+    "sources": [
+      {
+        "title": "Arcane season one recap · Erin Corbett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-recap"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Arcane recap places the break-in at Jayce’s residence. It leaves the distance to Piltover Academy unclear."
+  },
+  {
+    "id": "piltover-council-building",
+    "name": "Piltover council building",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [
+      "Council building",
+      "Piltover Council"
+    ],
+    "summary": "On Progress Day, Jinx stole a Hextech gemstone from the building. She later used it to power a rocket as the council voted on peace with Zaun.",
+    "sources": [
+      {
+        "title": "Arcane season one recap · Erin Corbett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-recap"
+      },
+      {
+        "title": "Arcane season two · Keisha Hatchett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Netflix describes the theft and the later attack in separate scenes. The building’s name here describes its use."
+  }
+]

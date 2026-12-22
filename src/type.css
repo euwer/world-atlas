@@ -1,0 +1,333 @@
+@font-face {
+  font-family: Cinzel;
+  src: url(/display.woff2) format('woff2');
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Commissioner;
+  src: url(/text.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Atlas Fallback';
+  src: local('Georgia Bold'), local('Liberation Serif Bold');
+  size-adjust: 106%;
+  font-weight: 700;
+}
+:root {
+  --display: Cinzel, 'Atlas Fallback', Georgia, serif;
+  --body: Commissioner, system-ui, sans-serif;
+  font: 400 100%/1.5 var(--body);
+  font-kerning: normal;
+}
+
+/* Place names are set by cap height. Keep the compact pair clear of its neighbours. */
+.pin.major,
+.pin.minor.feature {
+  font: 770 clamp(1rem, 1.35vw, 1.125rem) / 1.08 var(--display);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+.pin.major {
+  gap: 8px;
+}
+.pin.major.side {
+  font-size: clamp(0.9375rem, 1.25vw, 1.0625rem);
+}
+.side .place-name {
+  left: calc(100% + 10px);
+}
+.pin .place-name {
+  text-shadow:
+    0 1px 2px #0b0908,
+    0 2px 5px #05090ebd,
+    0 0 2px #05090ee6;
+}
+.pin.minor {
+  font: 450 1rem/1.2 var(--body);
+  letter-spacing: 0;
+}
+.pin.minor.town {
+  font-weight: 700;
+}
+.pin.minor.feature .place-name {
+  text-wrap: balance;
+}
+.sea {
+  font: 600 1rem/1 var(--display);
+  letter-spacing: 0.25em;
+}
+
+/* The split rim and cut keys are independent of the emblem inside. */
+.major .seal {
+  width: clamp(42px, 3.8vw, 54px);
+  background: #131b27;
+  color: #be9a59;
+  border: 1px solid #866e49;
+  box-shadow:
+    inset 0 0 0 2px #0c151f,
+    0 0 0 1px #050b12bd,
+    0 5px 9px #010309ba;
+}
+.major.side .seal {
+  width: clamp(34px, 3.2vw, 44px);
+}
+.major .crest {
+  width: 73%;
+  height: 73%;
+}
+.major .seal::before {
+  inset: 3px;
+  box-shadow: none;
+  border: 1px solid #b995533d;
+  border-inline-color: transparent;
+}
+.major .seal::after {
+  inset: -10%;
+  height: auto;
+  clip-path: none;
+  background: center / contain no-repeat
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath fill='%23101923' stroke='%23b69557' d='M5 25 1 30l4 5m50-10 4 5-4 5'/%3E%3Cpath fill='%23d1ab62' d='M4 28 6 30 4 32 2 30zm52 0 2 2-2 2-2-2zM22 6q8-4 16 0l-8-1zM22 54q8 4 16 0l-8 1z'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+.major.site .seal {
+  color: #e2bd76;
+  border-color: #ba8f48;
+}
+.major.site .seal::before {
+  border-color: #cdaa647a;
+  border-inline-color: transparent;
+}
+.pin:is(:hover, .active, :focus-visible) .seal {
+  transform: scale(1.06);
+}
+.pin:focus-visible {
+  outline: none;
+}
+.pin:focus-visible .seal {
+  outline: 2px solid #fff0bf;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #06111b;
+}
+@media (forced-colors: active) {
+  .pin:focus-visible .seal {
+    outline-color: Highlight;
+  }
+}
+.minor.feature .seal,
+.minor.site .seal {
+  width: 32px;
+  background: #131d26;
+  border: 1px solid #bc9652;
+  box-shadow:
+    0 0 0 2px #07111cbd,
+    0 3px 6px #010309a6;
+  color: #e8dcc5;
+}
+.minor.town .seal {
+  background: #c19954;
+  border-color: #11181e;
+  box-shadow:
+    0 0 0 1px #ae8c47,
+    inset 0 0 0 1px #61482c,
+    0 2px 4px #010508cc;
+}
+
+h1,
+#contents h1,
+#contents .bookplate h1,
+#contents .heading,
+.chapter-name,
+#atlas .district-name,
+h2,
+#contents h2,
+#section,
+.eyebrow,
+.bookplate small,
+#contents .primary {
+  font-family: var(--display);
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+h1,
+#contents h1,
+#contents .bookplate h1,
+#contents .heading,
+#atlas .district-name {
+  font-size: clamp(1.625rem, 2.15vw, 2rem);
+  line-height: 1.07;
+  overflow-wrap: anywhere;
+}
+h2,
+#contents h2,
+.chapter-name {
+  font-size: 1.125rem;
+}
+#section,
+#contents .primary {
+  font-size: 0.9375rem;
+}
+.eyebrow,
+.bookplate small {
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+}
+#contents,
+#contents .lead,
+#contents .row,
+.find input {
+  font-family: var(--body);
+  font-size: 1rem;
+}
+#contents .lead,
+#contents p {
+  line-height: 1.5;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+#contents .row {
+  font-weight: 550;
+}
+#contents .row small,
+.filters,
+article small {
+  font: 425 0.875rem/1.4 var(--body);
+  font-variant-numeric: tabular-nums;
+}
+kbd,
+#foot {
+  font-family: var(--body);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 720px), (max-height: 490px) {
+  .pin.major,
+  .pin.major.side,
+  .pin.minor.feature,
+  .pin.minor.feature .place-name {
+    font-size: 0.875rem;
+  }
+  .major .seal {
+    width: 34px;
+  }
+  .major.side .seal {
+    width: 30px;
+  }
+  .side .place-name {
+    left: auto;
+    right: calc(100% + 8px);
+  }
+  .pin.minor {
+    font-size: 0.875rem;
+  }
+  .minor.feature .seal,
+  .minor.site .seal {
+    width: 26px;
+  }
+}
+
+/* Keep the panel's keyboard path visible within the scrolling column. */
+#panel .panel-top button {
+  flex: 0 0 44px;
+  height: 44px;
+  color: var(--brass);
+}
+#panel .panel-top button:is(:hover, :focus-visible) {
+  color: var(--lit);
+  background: #e4c3800e;
+}
+#panel .panel-top button:focus-visible,
+#contents .row:focus-visible {
+  outline: 2px solid var(--lit);
+  outline-offset: -2px;
+}
+#contents {
+  scroll-padding-block: 16px;
+  caret-color: var(--lit);
+}
+#contents .find input::placeholder {
+  color: #a7a9a7;
+}
+#contents #count {
+  text-transform: none;
+}
+#contents .filters select {
+  min-height: 40px;
+  padding-inline: 12px;
+}
+#contents .primary:focus-visible {
+  outline: 2px solid #fff0bf;
+  outline-offset: 3px;
+  color: var(--lit);
+}
+#contents .row span {
+  overflow-wrap: anywhere;
+}
+#contents .row small {
+  flex: none;
+}
+@media (max-width: 720px), (max-height: 490px) {
+  #panel .panel-top {
+    gap: 4px;
+    padding-inline: 8px;
+  }
+  #panel .panel-top #section {
+    font-size: 0.875rem;
+    padding-left: 12px;
+  }
+  #panel .panel-top #previous:not([hidden]) + #section {
+    padding-left: 0;
+  }
+  #contents {
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+  }
+  #contents article .plate {
+    aspect-ratio: 3.2;
+    background-size: 100% calc(160% * var(--rows));
+    background-position: 50% calc(100% * (1.6 * var(--row) + 0.25) / (1.6 * var(--rows) - 1));
+  }
+  /* On small screens the district action should be in reach at first sight. */
+  #contents article:has(.primary) {
+    display: flex;
+    flex-direction: column;
+  }
+  #contents article:has(.primary) > :is(.plate, .bookplate, .primary) {
+    order: -1;
+  }
+  #contents article .primary {
+    margin: 0 0 16px;
+  }
+  #contents article .bookplate {
+    margin-bottom: 12px;
+    gap: 12px;
+  }
+  #contents .filters select {
+    min-height: 44px;
+  }
+  #panel[data-kind='place'] {
+    max-height: 54dvh;
+  }
+}
+
+/* A landscape phone has room beside the map, but little below it. */
+@media (min-width: 540px) and (max-height: 490px) {
+  #panel[data-kind='place'] {
+    top: calc(44px + env(safe-area-inset-top));
+    left: auto;
+    max-height: none;
+    width: clamp(252px, 42vw, 360px);
+    border-top: 0;
+  }
+  #contents article .primary {
+    font-size: 0.875rem;
+    gap: 4px;
+    padding-inline: 4px;
+  }
+}

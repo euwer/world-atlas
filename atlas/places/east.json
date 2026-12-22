@@ -1,0 +1,2215 @@
+[
+  {
+    "id": "ionia",
+    "name": "Ionia",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "First Lands",
+      "The First Lands"
+    ],
+    "summary": "In the First Lands, the spirit world feels particularly close in the forests and high passes. The provinces of this island chain disagree about how to defend that way of life after the Noxian invasion.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      45,
+      24
+    ],
+    "note": "The regional account describes an archipelago. The marker represents the islands collectively."
+  },
+  {
+    "id": "bilgewater",
+    "name": "Bilgewater",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Bilgewater City"
+    ],
+    "summary": "Hunters bring sea monsters to this port in the Blue Flame Isles. On shore, people build homes from ship hulls and strike bargains over every part of a catch, down to its teeth.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      36,
+      -10
+    ],
+    "note": "Riot locates the port within the archipelago. The city serves as the regional marker."
+  },
+  {
+    "id": "shadow-isles",
+    "name": "Shadow Isles",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Blessed Isles",
+      "The Blessed Isles"
+    ],
+    "summary": "The Ruination tore through the boundary between the living and the dead on the Blessed Isles. The Black Mist now binds the spirits of those who die within it.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      55,
+      -31
+    ],
+    "note": "The pin represents the island group. The earlier name refers to the same land before the catastrophe."
+  },
+  {
+    "id": "bandle-city",
+    "name": "Bandle City",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Hidden paths lead to the yordles’ home in the spirit realm. Mortals who find their way back sometimes discover that years have passed.",
+    "sources": [
+      {
+        "title": "Bandle City",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bandle-city/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "Riot describes entrances with changing conditions. No entrance fixes the city to the physical map."
+  },
+  {
+    "id": "camavor",
+    "name": "Camavor",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Generations of Camavoran rulers shared an oath with dragons. The kingdom fell in the wake of Viego’s expedition to the Blessed Isles, though some dragons still dream of a return.",
+    "sources": [
+      {
+        "title": "Smolder biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/smolder/"
+      },
+      {
+        "title": "Gwen biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/gwen/"
+      },
+      {
+        "title": "An Intimate Evening at Oyster Bill’s",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nilah-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biographies establish a historical kingdom. Its extent and its position relative to this map remain unresolved."
+  },
+  {
+    "id": "kathkan",
+    "name": "Kathkan",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Kathkani lands"
+    ],
+    "summary": "Nilah grew up reading the legends of Kathkan, Camavor’s neighbor. A riddle in one of those stories led her to search for a secret order beneath the capital.",
+    "sources": [
+      {
+        "title": "Nilah biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nilah/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography establishes adjacency to Camavor but gives no map position."
+  },
+  {
+    "id": "spirit-realm",
+    "name": "Spirit Realm",
+    "kind": "realm",
+    "region": null,
+    "aliases": [
+      "Spirit world"
+    ],
+    "summary": "The Kinkou cross between this realm and the physical world to settle conflicts. In the Ionian wilderness, the boundary can be particularly thin.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      },
+      {
+        "title": "Bandle City",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bandle-city/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The regional accounts describe a separate realm with many points of contact."
+  },
+  {
+    "id": "mitna-rachnun",
+    "name": "Mitna Rachnun",
+    "kind": "realm",
+    "region": null,
+    "aliases": [
+      "Afterworld",
+      "Mordekaiser’s Afterworld"
+    ],
+    "summary": "Mordekaiser built his Afterworld in the emptiness he found after death. A relic in the Immortal Bastion connects his domain to the world of the living.",
+    "sources": [
+      {
+        "title": "The Final Reign",
+        "url": "https://universe.leagueoflegends.com/en_US/story/mordekaiser-color-story/"
+      },
+      {
+        "title": "Mordekaiser biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/mordekaiser/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The Final Reign names the realm and distinguishes it from the mortal fortress."
+  },
+  {
+    "id": "hall-of-bones",
+    "name": "Hall of Bones",
+    "kind": "realm",
+    "region": null,
+    "aliases": [],
+    "summary": "Sahn-Uzal expected the gods to welcome him to this hall when he died. He found only emptiness.",
+    "sources": [
+      {
+        "title": "Mordekaiser biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/mordekaiser/"
+      },
+      {
+        "title": "The Final Reign",
+        "url": "https://universe.leagueoflegends.com/en_US/story/mordekaiser-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The accounts describe a promised afterlife. Its existence remains unverified even within the story."
+  },
+  {
+    "id": "placidium-of-navori",
+    "name": "The Placidium of Navori",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Placidium of Navori",
+      "The Placidium",
+      "Placidium"
+    ],
+    "summary": "Irelia came to these schools and gardens to study dance. Years later, when Swain took the Placidium, she rallied the defenders in the battle remembered as the Great Stand.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      },
+      {
+        "title": "Irelia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/irelia/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      44,
+      24
+    ],
+    "note": "The gallery explicitly places the sanctuary at the heart of Ionia. Its exact position is schematic."
+  },
+  {
+    "id": "hirana",
+    "name": "Hirana Monastery",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Hirana",
+      "Monastery of Hirana"
+    ],
+    "summary": "Monks from across Ionia gathered in the mountains to defend Hirana. Lee Sin and Udyr reached its great hall as Noxian troops broke through.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      },
+      {
+        "title": "Lee Sin biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/leesin/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      54,
+      32
+    ],
+    "note": "The regional gallery describes the monastery in the northeastern mountains."
+  },
+  {
+    "id": "koyehn",
+    "name": "Koyehn",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Island of Koyehn"
+    ],
+    "summary": "A seasonal bazaar and a mill town shared this island’s golden shores with one of Ionia’s great schools of art. Hwei grew up here.",
+    "sources": [
+      {
+        "title": "Hwei biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/hwei/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      31,
+      35
+    ],
+    "note": "The biography explicitly locates the island in northwest Ionia."
+  },
+  {
+    "id": "qaelin",
+    "name": "Qaelin",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Island of Qaelin"
+    ],
+    "summary": "The Lhotlan remember a time when magic flowed freely through the forests of Qaelin. Rakan grew up at the forest’s edge as the boundaries of that world began to change.",
+    "sources": [
+      {
+        "title": "Rakan biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/rakan/"
+      },
+      {
+        "title": "Xayah biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/xayah/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      62,
+      22
+    ],
+    "note": "Rakan’s biography calls Qaelin an eastern island. The latitude is illustrative."
+  },
+  {
+    "id": "wuju",
+    "name": "Wuju",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [
+      "Wuju Village"
+    ],
+    "summary": "The mountain village gave its name to a martial tradition. When Master Yi returned to the site of his ruined home, he found traces of the lives he remembered.",
+    "sources": [
+      {
+        "title": "Master Yi biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/masteryi/"
+      },
+      {
+        "title": "Homecoming",
+        "url": "https://universe.leagueoflegends.com/en_US/story/masteryi-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      41,
+      20
+    ],
+    "note": "Master Yi’s biography locates the former village in mountainous central Bahrl. The symbol represents the ruins."
+  },
+  {
+    "id": "navori",
+    "name": "Navori",
+    "kind": "region",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Irelia’s resistance drew support from across Navori. Its Placidium became a rallying point for those opposing the Noxian occupation.",
+    "sources": [
+      {
+        "title": "Irelia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/irelia/"
+      },
+      {
+        "title": "Syndra biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/syndra/"
+      },
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The central sanctuary has a separate marker. The province’s borders are unspecified."
+  },
+  {
+    "id": "bahrl",
+    "name": "Bahrl",
+    "kind": "region",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "This central province held Wuju high in its mountains. Noxian forces struck Bahrl by landing at the mouth of the Epool River.",
+    "sources": [
+      {
+        "title": "Master Yi biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/masteryi/"
+      },
+      {
+        "title": "Kayn biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kayn/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "These accounts place both the village and the landing in Bahrl but do not delimit the province."
+  },
+  {
+    "id": "helia",
+    "name": "Helia",
+    "kind": "city",
+    "region": "shadow-isles",
+    "aliases": [
+      "Capital of the Blessed Isles"
+    ],
+    "summary": "Waves swallowed much of the coastal capital of the Blessed Isles after the Ruination. Its name survives in accounts of Kalista’s search for a cure.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      },
+      {
+        "title": "Kalista biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kalista/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      52,
+      -29
+    ],
+    "note": "Riot’s Flooded Cities caption describes a coastal capital. The choice of shoreline is illustrative."
+  },
+  {
+    "id": "blue-flame-isles",
+    "name": "Blue Flame Isles",
+    "kind": "region",
+    "region": "bilgewater",
+    "aliases": [
+      "Serpent Isles",
+      "The Serpent Isles"
+    ],
+    "summary": "The Buhru call this archipelago the Serpent Isles. Their methods of healing and hunting sea beasts have shaped life in Bilgewater.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery names the archipelago separately from the port. The city marker represents their shared vicinity."
+  },
+  {
+    "id": "bilgewater-bay",
+    "name": "Bilgewater Bay",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Steep cliffs and dangerous straits guard the bay. Many sailors who make it through stay to seek their fortune in the port.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      30.7,
+      -10.7
+    ],
+    "note": "The marker represents the harbor west of Bilgewater. Its exact shoreline varies in this model. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "butchers-bridge",
+    "name": "Butcher’s Bridge",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [
+      "Butcher's Bridge"
+    ],
+    "summary": "A stone crossing high above the harbor links Bilgewater’s piers to the slums. Duelists, smugglers and visitors to the temple all use the bridge.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery locates it over the main harbor, below world-map scale."
+  },
+  {
+    "id": "slaughter-docks",
+    "name": "Slaughter Docks",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Captains rush their catches to the docks before the meat spoils. Workers salvage hides, bones, teeth and even armored scales to sell in the markets.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery describes several carving operations along the waterfront. No single dock stands for all of them."
+  },
+  {
+    "id": "bloodharbor",
+    "name": "Bloodharbor",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Some of Bilgewater’s best-known carving crews work here. Pyke knew Bloodharbor long before sailors began calling him the Bloodharbor Ripper.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      },
+      {
+        "title": "Pyke biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/pyke/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Riot associates Bloodharbor with the slaughter trade. No block-level boundary is given."
+  },
+  {
+    "id": "macgregans-killhouse",
+    "name": "MacGregan’s Killhouse",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "MacGregan’s is one of the businesses that turns the local monster hunts into meat and merchandise. Captains have good reason to care about its prices.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      },
+      {
+        "title": "Dead in the Water",
+        "url": "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Carving Bays caption names the killhouse among the local slaughter docks."
+  },
+  {
+    "id": "bandle-tree",
+    "name": "The Bandle Tree",
+    "kind": "landmark",
+    "region": "bandle-city",
+    "aliases": [
+      "Bandle Tree"
+    ],
+    "summary": "Before yordles settled Bandle City, the tree had already spread its branches through the spirit realm. Nobody can say where it begins or ends.",
+    "sources": [
+      {
+        "title": "Bandle City",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bandle-city/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The regional gallery puts the tree beyond the physical world."
+  },
+  {
+    "id": "the-glade",
+    "name": "The Glade",
+    "kind": "realm",
+    "region": "bandle-city",
+    "aliases": [
+      "Glade"
+    ],
+    "summary": "Pix led Lulu into a place of magic older than the yordles. Even she cannot remember the way back.",
+    "sources": [
+      {
+        "title": "Lulu biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lulu/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "Lulu’s biography suggests a possible origin for Bandle City here. Their precise relationship is uncertain."
+  },
+  {
+    "id": "alovedra",
+    "name": "Alovédra",
+    "kind": "city",
+    "region": "camavor",
+    "aliases": [
+      "Alovedra"
+    ],
+    "summary": "When Nilah tracks down Graves in Bilgewater, she names Alovedra as the place where Viego was sealed away.",
+    "sources": [
+      {
+        "title": "An Intimate Evening at Oyster Bill’s",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nilah-color-story/"
+      },
+      {
+        "title": "Ruination Prologue",
+        "url": "https://www.leagueoflegends.com/en-us/event/ruination-prologue/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Ruination prologue explicitly places the Sanctum of Judgment in Alovédra, Camavor. Nilah’s story omits the accent."
+  },
+  {
+    "id": "temple-of-koyehn",
+    "name": "Temple of Koyehn",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Hwei trained at this conservatory, where the masters taught artists to keep a firm hold on their magic. After Jhin’s visit, Hwei returned to paint among the ruins.",
+    "sources": [
+      {
+        "title": "Hwei biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/hwei/"
+      },
+      {
+        "title": "Paintings Framed in Half-Light",
+        "url": "https://universe.leagueoflegends.com/en_US/story/paintings-framed-in-half-light/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography identifies the island of Koyehn. The temple shares its setting with the island marker."
+  },
+  {
+    "id": "shon-xan",
+    "name": "Shon-Xan",
+    "kind": "region",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Darha grew up in the northern highlands, and Ahri’s earliest memories are of running with icefoxes in the north. Farther south, raw magic colors the forest canopy.",
+    "sources": [
+      {
+        "title": "Karma biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/karma/"
+      },
+      {
+        "title": "Ahri biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ahri/"
+      },
+      {
+        "title": "The Bow, and the Kunai",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The accounts distinguish northern and southern Shon-Xan without establishing its borders."
+  },
+  {
+    "id": "zhyun",
+    "name": "Zhyun",
+    "kind": "region",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Stories about the Golden Demon spread through this southern mountain province until its council called on the Kinkou. Kusho, Shen and Zed spent years pursuing the killer.",
+    "sources": [
+      {
+        "title": "Jhin biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jhin/"
+      },
+      {
+        "title": "Shen biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/shen/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      59,
+      12
+    ],
+    "note": "The biographies place the pursuit in the southern mountains. The province’s extent is uncertain. The pin illustrates this general direction."
+  },
+  {
+    "id": "galrin",
+    "name": "Galrin",
+    "kind": "region",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Accounts of the Golden Demon’s attacks reach beyond Zhyun to Galrin and Shon-Xan.",
+    "sources": [
+      {
+        "title": "Jhin biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jhin/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Jhin’s biography names Galrin without describing its borders or administrative status."
+  },
+  {
+    "id": "jyom-pass",
+    "name": "Jyom Pass",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "At the Spirit Blossom festivities here, Kusho posed as a calligrapher. The disguise helped him close in on the man behind the legend of the Golden Demon.",
+    "sources": [
+      {
+        "title": "Jhin biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jhin/"
+      },
+      {
+        "title": "The Man with the Steel Cane",
+        "url": "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Both accounts name the pass. Neither locates it precisely."
+  },
+  {
+    "id": "tuula",
+    "name": "Tuula",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Tuula Prison"
+    ],
+    "summary": "The monks of Tuula guarded Khada Jhin through years of confinement. News of his release followed the war with Noxus.",
+    "sources": [
+      {
+        "title": "Jhin biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jhin/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      59,
+      12.8
+    ],
+    "note": "The biography names a monastery prison at Tuula, without a clear location. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "dalu-bay",
+    "name": "Dalu Bay",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Irelia’s long pursuit of Admiral Duqal ended at this bay after nearly three years of fighting.",
+    "sources": [
+      {
+        "title": "Irelia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/irelia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography names the battle site without identifying a particular coast."
+  },
+  {
+    "id": "lasting-altar",
+    "name": "The Lasting Altar",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Lasting Altar"
+    ],
+    "summary": "A monastery carved into a mountainside is home to Karma. Here Darha learned to reach the memories of the lives that came before her.",
+    "sources": [
+      {
+        "title": "Karma biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/karma/"
+      },
+      {
+        "title": "Remember Me",
+        "url": "https://universe.leagueoflegends.com/en_US/story/karma-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story describes the mountainside. Darha’s birthplace in Shon-Xan does not establish the monastery’s position."
+  },
+  {
+    "id": "epool-river",
+    "name": "Epool River",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Noxian troops landed at the river mouth in their attack on Bahrl. Among the children they sent into the fighting was Kayn.",
+    "sources": [
+      {
+        "title": "Kayn biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kayn/"
+      },
+      {
+        "title": "Zed biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zed/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biographies associate the river with the invasion. The estuary and the river’s course remain uncharted."
+  },
+  {
+    "id": "shojin-monastery",
+    "name": "Shojin Monastery",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Shojin"
+    ],
+    "summary": "Lee Sin came to the monks of Shojin as a boy, convinced that the dragon had chosen him. The monks saw both his talent and the danger of his impatience.",
+    "sources": [
+      {
+        "title": "Lee Sin biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/leesin/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography distinguishes Shojin from Hirana but gives no coordinates."
+  },
+  {
+    "id": "omikayalan",
+    "name": "Omikayalan",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Heart of the World",
+      "The Heart of the World"
+    ],
+    "summary": "Ivern sailed east in search of power and fought his way into this sacred grove. His encounter with the God-Willow changed the course of his life.",
+    "sources": [
+      {
+        "title": "Ivern biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ivern/"
+      },
+      {
+        "title": "Lillia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lillia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Ivern’s biography identifies the grove in Ionia and gives its second name. It does not specify a province."
+  },
+  {
+    "id": "god-willow",
+    "name": "God-Willow",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "The God-Willow"
+    ],
+    "summary": "This immense tree once towered over Omikayalan. A seed cast loose when it fell became the Dreaming Tree in another garden.",
+    "sources": [
+      {
+        "title": "Ivern biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ivern/"
+      },
+      {
+        "title": "Lillia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lillia/"
+      },
+      {
+        "url": "https://dd.b.pvp.net/latest/set5/en_us/data/set5-en_us.json",
+        "title": "Legends of Runeterra · God-Willow Seedling (05IO021)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biographies identify a historical tree in the sacred grove. The card depicts a seedling, distinct from the original tree."
+  },
+  {
+    "id": "garden-of-forgetting",
+    "name": "Garden of Forgetting",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "A seed from Omikayalan took root in this garden. Here Ivern tended the tree whose blossoms would carry the dreams of others.",
+    "sources": [
+      {
+        "title": "Lillia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lillia/"
+      },
+      {
+        "title": "The Garden of Forgetting",
+        "url": "https://universe.leagueoflegends.com/en_US/story/ahri-garden-forgetting/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Lillia’s biography connects the garden to Omikayalan through a seed, without establishing a distance."
+  },
+  {
+    "id": "dreaming-tree",
+    "name": "Dreaming Tree",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Mother Tree"
+    ],
+    "summary": "A descendant of the God-Willow, this tree gathers dreams in its flowers. One of its own dreams took the form of Lillia.",
+    "sources": [
+      {
+        "title": "Lillia biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lillia/"
+      },
+      {
+        "title": "The Garden of Dreaming",
+        "url": "https://universe.leagueoflegends.com/en_US/story/lillia-color-story/"
+      },
+      {
+        "url": "https://dd.b.pvp.net/latest/set9/en_us/data/set9-en_us.json",
+        "title": "Legends of Runeterra · Drowsy Dewdrop (09IO045T1)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The accounts place the tree in the Garden of Forgetting. Neither site has a reliable physical position."
+  },
+  {
+    "id": "vlonqo",
+    "name": "Vlonqo",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "At a harvest festival in this mountain town, Rakan saw Xayah in the crowd. Flowers from Vlonqo’s cliffs also supply pigment for a tattoo master in Weh’le.",
+    "sources": [
+      {
+        "title": "Rakan biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/rakan/"
+      },
+      {
+        "title": "Xayah biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/xayah/"
+      },
+      {
+        "title": "Leaving Weh'le",
+        "url": "https://universe.leagueoflegends.com/en_US/story/akali-color-story/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      48.4,
+      22.35
+    ],
+    "note": "Xayah describes a remote mountain town. Its relationship to the eastern island of Qaelin remains unclear. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "faelor",
+    "name": "Fae’lor",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Fae'lor",
+      "Fae’lor Fortress"
+    ],
+    "summary": "Once a place of learning, the island later held a fortress. Beneath it the defenders kept watch over Syndra’s long sleep.",
+    "sources": [
+      {
+        "title": "The Dreaming Pool",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-dreaming-pool/"
+      },
+      {
+        "title": "Syndra biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/syndra/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      23,
+      25
+    ],
+    "note": "The story describes the westernmost island of Ionia. The name can also refer to the fortress. The pin illustrates this general direction."
+  },
+  {
+    "id": "dreaming-pool",
+    "name": "Dreaming Pool",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Dael’eh Ahira",
+      "The Dreaming Pool"
+    ],
+    "summary": "The hidden shrine at Fae’lor held Syndra beneath the water. As a rescue party and would-be killers converged on the pool, the roots that bound her began to move.",
+    "sources": [
+      {
+        "title": "The Dreaming Pool",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-dreaming-pool/"
+      },
+      {
+        "title": "Syndra biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/syndra/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story gives the shrine’s Ionian name and its setting beneath Fae’lor."
+  },
+  {
+    "id": "pallas",
+    "name": "Pallas",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "A mountain temple overlooks this village. Beneath the temple lies the well that held Varus for centuries.",
+    "sources": [
+      {
+        "title": "Varus biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/varus/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography gives a direct relationship between the village and its temple. Their province is unspecified."
+  },
+  {
+    "id": "temple-of-pallas",
+    "name": "Temple of Pallas",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Valmar and Kai stood against Noxian soldiers here. After Kai fell, Valmar carried him into the depths where the darkin bow had been hidden.",
+    "sources": [
+      {
+        "title": "Varus biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/varus/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      66.3,
+      5.65
+    ],
+    "note": "The biography places the mountain sanctuary above Pallas. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "wehle",
+    "name": "Weh’le",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [
+      "Weh'le",
+      "Phantom port"
+    ],
+    "summary": "This elusive coastal village opens its port on its own terms. Akali came for a tattoo master’s craft, while Yasuo sought solace at the Spirit Blossom festival.",
+    "sources": [
+      {
+        "title": "Leaving Weh'le",
+        "url": "https://universe.leagueoflegends.com/en_US/story/akali-color-story/"
+      },
+      {
+        "title": "Yasuo biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/yasuo/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      34,
+      16.3
+    ],
+    "note": "Akali describes a hidden port. Riot’s map marks Weh’le west of Tevasa. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "breathless-bay",
+    "name": "Breathless Bay",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "From the water, the lights of Weh’le can be the last thing a sailor sees before sinking beneath the bay.",
+    "sources": [
+      {
+        "title": "Leaving Weh'le",
+        "url": "https://universe.leagueoflegends.com/en_US/story/akali-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The account ties the bay to Weh’le but does not identify a fixed coast."
+  },
+  {
+    "id": "raikkon",
+    "name": "Raikkon",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Xin Zhao names this fishing village as his birthplace. As a boy he worked aboard the Viscero off its coast.",
+    "sources": [
+      {
+        "title": "What Once Sailed Free",
+        "url": "https://universe.leagueoflegends.com/en_US/story/whatoncesailedfree/"
+      },
+      {
+        "title": "Xin Zhao biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/xinzhao/"
+      },
+      {
+        "title": "Homebound",
+        "url": "https://universe.leagueoflegends.com/en_US/story/homebound/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      55.8,
+      8
+    ],
+    "note": "Lucian’s itinerary puts Raikkon north of Sudaro. The coast’s position remains uncertain. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "sudaro",
+    "name": "Sudaro",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "While tracking the Harrowing, Lucian traveled south from Raikkon to this Ionian stop. From there the trail took him across the ocean.",
+    "sources": [
+      {
+        "title": "Homebound",
+        "url": "https://universe.leagueoflegends.com/en_US/story/homebound/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Lucian’s notes put Sudaro in Ionia and south of Raikkon. The story gives no district or precise site."
+  },
+  {
+    "id": "temple-of-thanjuul",
+    "name": "Temple of Thanjuul",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Thanjuul"
+    ],
+    "summary": "The Kinkou used Thanjuul as their headquarters until Zed drove them out. Survivors fled east to an abandoned temple in the high mountains.",
+    "sources": [
+      {
+        "title": "The Bow, and the Kunai",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+      },
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story supplies the direction of the retreat and describes the second refuge near Xuanain."
+  },
+  {
+    "id": "xuanain",
+    "name": "Xuanain",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Above this village, Kinkou survivors sought refuge beside a glacial lagoon. Villagers warned them of landslides among the surrounding hills.",
+    "sources": [
+      {
+        "title": "The Bow, and the Kunai",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bow-and-kunai/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story links the mountain refuge to southern Shon-Xan and places it east of Thanjuul."
+  },
+  {
+    "id": "puboe",
+    "name": "Puboe",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Xayah and Rakan’s rescue of Consul Akunir and Speaker Coll at Puboe won them the attention of other vastaya. Akali also pursued a councilman from here.",
+    "sources": [
+      {
+        "title": "Leaving Weh'le",
+        "url": "https://universe.leagueoflegends.com/en_US/story/akali-color-story/"
+      },
+      {
+        "title": "Puboe Prison Break",
+        "url": "https://universe.leagueoflegends.com/en_US/story/xayah-color-story/"
+      },
+      {
+        "title": "A Piece of Shadow Cake",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      38.1,
+      33.4
+    ],
+    "note": "Akali places the settlement near the Kinkou. No province is fixed by that description. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "kouln-temple",
+    "name": "Kouln Temple",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Kouln",
+      "Temple of Kouln"
+    ],
+    "summary": "The monks of Kouln kept a small crystal quinlon that shaped the magic around the Vlotah. Their alliance came under pressure when warriors seized the temple.",
+    "sources": [
+      {
+        "title": "A Piece of Shadow Cake",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story points north from Leivikah’s camp, itself an unlocated site."
+  },
+  {
+    "id": "houth",
+    "name": "Valley of Houth",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Houth"
+    ],
+    "summary": "Xayah and Rakan destroyed a device that controlled wild magic in this valley. Word of what they had done for the Kepthalla reached other tribes.",
+    "sources": [
+      {
+        "title": "A Piece of Shadow Cake",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piece-of-shadow-cake/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Xayah names Houth when recounting the destruction of the quinlon. Its position is unspecified."
+  },
+  {
+    "id": "lhradi-forest",
+    "name": "Lhradi Forest",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Rakan hears the forest’s magic as a song rising from its roots. He joins in.",
+    "sources": [
+      {
+        "title": "Nothing Rhymes with Tubebow",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rakan-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The narrator senses it north of his position, which the account does not locate."
+  },
+  {
+    "id": "aphae-waterfall",
+    "name": "Aphae Waterfall",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Xayah remembers lying beside this waterfall in Rakan’s arms. The vows they exchanged here stay with her in dangerous moments.",
+    "sources": [
+      {
+        "title": "Puboe Prison Break",
+        "url": "https://universe.leagueoflegends.com/en_US/story/xayah-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The waterfall appears in a memory with no route or province attached."
+  },
+  {
+    "id": "white-cliffs-inn",
+    "name": "White Cliffs Inn",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Shen recognizes the work of skilled wood weavers in an inn whose plain interior conceals the care that went into shaping it.",
+    "sources": [
+      {
+        "title": "The Man with the Steel Cane",
+        "url": "https://universe.leagueoflegends.com/en_US/story/jhin-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story identifies the inn in Shen’s narrative. No reliable position is given."
+  },
+  {
+    "id": "whispering-river",
+    "name": "Whispering River",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Eduard Santangelo gave this river its quiet-sounding name because the roar of its waters annoyed him.",
+    "sources": [
+      {
+        "title": "Eduard Santangelo's Vastaya Field Journal",
+        "url": "https://universe.leagueoflegends.com/en_US/story/vastaya-field-journal/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "This is one traveler’s nickname from a field journal about northern Ionia. A local name is unconfirmed."
+  },
+  {
+    "id": "rainbowed-canyons-of-shi",
+    "name": "Rainbowed Canyons of Shi",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "The Rainbowed Canyons of Shi"
+    ],
+    "summary": "Riot’s gallery of Ionian landscapes names these multicolored canyons among the sights of the First Lands.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The image title provides the name. Its caption gives no province or route."
+  },
+  {
+    "id": "lake-of-lighted-lilies",
+    "name": "Lake of Lighted Lilies",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "The lake takes its name from the luminous lilies featured in the Ionian landscape gallery.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The image title provides the name without a mapped shore."
+  },
+  {
+    "id": "dragons-nest-ionia",
+    "name": "Dragon’s Nest",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [
+      "Dragon's Nest"
+    ],
+    "summary": "The Ionian landscape gallery includes a site called Dragon’s Nest. Its connection to the dragon of local monastic tradition remains uncertain.",
+    "sources": [
+      {
+        "title": "Ionia",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ionia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Only the image title identifies the site. No province is supplied."
+  },
+  {
+    "id": "koeshin",
+    "name": "Koeshin",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Yunara recalls the hot springs of Koeshin during her watch in the spirit realm. Centuries later, restoration work in the ruins brought her writings to light.",
+    "sources": [
+      {
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yunara/index.json",
+        "title": "Yunara biography · Riot Universe data"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The manuscript’s introduction names the recovery site. Its relationship to the temple in the spirit realm is unresolved."
+  },
+  {
+    "id": "mistfall",
+    "name": "Mistfall",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "At this sacred site, swords have stood for centuries. A disciple of Doran believed a poem on a hilt might invite the blessing of past wielders.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set6cde/en_us/data/set6cde-en_us.json",
+        "title": "Legends of Runeterra · Mistfall (06IO030)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Legends of Runeterra landmark supplies the name and tradition. Its Ionia card affiliation gives no fixed location."
+  },
+  {
+    "id": "temple-of-twilight",
+    "name": "Temple of Twilight",
+    "kind": "landmark",
+    "region": "spirit-realm",
+    "aliases": [],
+    "summary": "Yunara swore to guard this temple in the spirit realm. Her surviving notes describe the attacks of azakana and the long solitude between them.",
+    "sources": [
+      {
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yunara/index.json",
+        "title": "Yunara biography · Riot Universe data"
+      },
+      {
+        "title": "Yunara",
+        "url": "https://www.leagueoflegends.com/en-us/champions/yunara/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The recovered fragments describe her vigil in the spirit realm. The ruins where the writings surfaced are a separate entry."
+  },
+  {
+    "id": "sanctum-of-judgment",
+    "name": "Sanctum of Judgment",
+    "kind": "landmark",
+    "region": "camavor",
+    "aliases": [],
+    "summary": "Camavor’s heirs faced a deadly test in this chamber. Kalista stood by as the priests prepared to judge Viego’s claim to the throne.",
+    "sources": [
+      {
+        "url": "https://www.leagueoflegends.com/en-us/event/ruination-prologue/",
+        "title": "Ruination Prologue"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The prologue sets the ceremony in Alovédra."
+  },
+  {
+    "id": "halls-of-the-ancestors",
+    "name": "Halls of the Ancestors",
+    "kind": "realm",
+    "region": "camavor",
+    "aliases": [],
+    "summary": "Camavoran tradition places the king’s blade in these spiritual halls between summons by a rightful ruler or the priests officiating at a succession.",
+    "sources": [
+      {
+        "url": "https://www.leagueoflegends.com/en-us/event/ruination-prologue/",
+        "title": "Ruination Prologue"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The prologue distinguishes the spiritual halls from the physical sanctum where heirs stand trial."
+  },
+  {
+    "id": "realms-end",
+    "name": "Realm’s End",
+    "kind": "realm",
+    "region": "bandle-city",
+    "aliases": [
+      "Realm's End"
+    ],
+    "summary": "Amid the shifting architecture of Realm’s End, Norra found a way to turn a memory of Yuumi into a portal.",
+    "sources": [
+      {
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/norra/index.json",
+        "title": "Norra biography · Riot Universe data"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The story links the place to Norra’s journey. Its relationship to Bandle City is uncertain."
+  },
+  {
+    "id": "papertree",
+    "name": "The Papertree",
+    "kind": "landmark",
+    "region": "bandle-city",
+    "aliases": [
+      "Papertree"
+    ],
+    "summary": "Fae magic shapes this tree’s leaves. Like the birds they resemble, they have a weakness for anything that glitters.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set6/en_us/data/set6-en_us.json",
+        "title": "Legends of Runeterra · The Papertree (06BC035)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "A Bandle City landmark in Legends of Runeterra. The card gives no fixed location."
+  },
+  {
+    "id": "skrappys-partsapalooza",
+    "name": "Skrappy’s Partsapalooza",
+    "kind": "landmark",
+    "region": "bandle-city",
+    "aliases": [],
+    "summary": "Skrappy seems to stock every conceivable oddment. Finding one among her uncatalogued treasures is another matter.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set6cde/en_us/data/set6cde-en_us.json",
+        "title": "Legends of Runeterra · Skrappy's Partsapalooza (06BC041)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The landmark’s card affiliation supplies the association with Bandle City. No address is given."
+  },
+  {
+    "id": "athenaeum-of-light",
+    "name": "Athenaeum of Light",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [],
+    "summary": "The Sentinels’ litanies cover the walls and floor of this building. Even the ground under a visitor’s feet carries their words.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery identifies the structure without a precise location."
+  },
+  {
+    "id": "celestial-vault",
+    "name": "Celestial Vault",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [],
+    "summary": "An instrument called the Lunatropic Demisphere holds the secret of opening this vault.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Riot’s gallery names both the vault and the device. It gives no street or island."
+  },
+  {
+    "id": "vaults-of-arcana",
+    "name": "Vaults of Arcana",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [],
+    "summary": "Dark magic converges among the broken remains of these vaults.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery names the ruins without establishing their relationship to the Vaults of Helia."
+  },
+  {
+    "id": "hall-of-conjunction",
+    "name": "Hall of Conjunction",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [],
+    "summary": "The hall marked an unavoidable stage on a seeker’s journey through the Isles.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery describes its ceremonial role without specifying its location."
+  },
+  {
+    "id": "radiance-of-alignments",
+    "name": "Radiance of Alignments",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [],
+    "summary": "The gallery presents this site as the starting point of a search for enlightenment.",
+    "sources": [
+      {
+        "title": "Shadow Isles",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shadow-isles/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery names the scene but supplies no precise position or surviving route."
+  },
+  {
+    "id": "vaults-of-helia",
+    "name": "Vaults of Helia",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [],
+    "summary": "The lure of riches and eternal life draws the curious to the vaults that bear Helia’s name.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set3/en_us/data/set3-en_us.json",
+        "title": "Legends of Runeterra · Vaults of Helia (03SI009)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Legends of Runeterra landmark supplies the name. It does not show whether these vaults overlap those in the regional gallery."
+  },
+  {
+    "id": "twisted-treeline",
+    "name": "The Twisted Treeline",
+    "kind": "landmark",
+    "region": "shadow-isles",
+    "aliases": [
+      "Twisted Treeline"
+    ],
+    "summary": "A creature still stirs in the darkness among apparently abandoned paths and silent altars.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json",
+        "title": "Legends of Runeterra · The Twisted Treeline (04SI018)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Legends of Runeterra card associates this place with the Shadow Isles. It supplies no position."
+  },
+  {
+    "id": "rat-town",
+    "name": "Rat Town",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "A visitor can smell Rat Town’s slaughter docks long before reaching them. During a Harrowing the Black Mist engulfed the district.",
+    "sources": [
+      {
+        "title": "Burning Tides",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+      },
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The stories locate the docks in the district and describe its fate during the storm."
+  },
+  {
+    "id": "white-wharf",
+    "name": "White Wharf",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Graves and Twisted Fate set out from this wharf in search of the Abyssal Crown. The return to its solid boards came as a relief.",
+    "sources": [
+      {
+        "title": "Destiny and Fate",
+        "url": "https://universe.leagueoflegends.com/en_US/story/destiny-and-fate/"
+      },
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Graves describes rowing from here across Bilgewater Bay."
+  },
+  {
+    "id": "brazen-hydra",
+    "name": "The Brazen Hydra",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [
+      "Brazen Hydra"
+    ],
+    "summary": "The Hydra caters to drinkers with money to spare. On one memorable night people as far away as Diver’s Bluff could hear the singing.",
+    "sources": [
+      {
+        "title": "Burning Tides",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Burning Tides names the tavern and a nearby landmark."
+  },
+  {
+    "id": "divers-bluff",
+    "name": "Diver’s Bluff",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "In the account of the Brazen Hydra’s rowdy patrons, the bluff marks the far reach of their voices.",
+    "sources": [
+      {
+        "title": "Burning Tides",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The description suggests proximity without giving a direction."
+  },
+  {
+    "id": "freemans-aerie",
+    "name": "Freeman’s Aerie",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "The moon sinks behind this feature of Bilgewater’s skyline during the events at the Brazen Hydra.",
+    "sources": [
+      {
+        "title": "Burning Tides",
+        "url": "https://universe.leagueoflegends.com/en_US/story/bilgewater-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story supplies a sightline but gives little detail about the feature itself."
+  },
+  {
+    "id": "cutpurse-square",
+    "name": "Cutpurse Square",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Rafen knew this square from his childhood on the wharves. A Harrowing turned those familiar streets into a battleground against Hecarim’s riders.",
+    "sources": [
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The party travels west from here toward Serpent Bridge."
+  },
+  {
+    "id": "serpent-bridge",
+    "name": "Serpent Bridge",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Miss Fortune led a dwindling band of survivors toward this bridge as the Harrowing swept the city.",
+    "sources": [
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story places the bridge uphill and west of Cutpurse Square."
+  },
+  {
+    "id": "temple-of-nagakabouros",
+    "name": "Temple of Nagakabouros",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [
+      "Temple of the Bearded Lady",
+      "House of Nagakabouros"
+    ],
+    "summary": "The temple honors the Buhru deity of life and motion. Illaoi stood here against the dead when the Black Mist swept through the city.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      },
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery describes access from Butcher’s Bridge. Miss Fortune gives two names for the temple in the story."
+  },
+  {
+    "id": "grey-harbor",
+    "name": "Grey Harbor",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Cliffs rise above this harbor. During the Harrowing, a strange fog clung to them while fires burned on Butcher’s Bridge.",
+    "sources": [
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story describes the harbor in a panorama of Bilgewater. Its limits remain unclear."
+  },
+  {
+    "id": "port-mourn",
+    "name": "Port Mourn",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "As the Black Mist smothered Rat Town, storms tore across the desolation of Port Mourn.",
+    "sources": [
+      {
+        "title": "Shadow and Fortune",
+        "url": "https://universe.leagueoflegends.com/en_US/story/shadow-and-fortune-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The local account names the port among sites seen during the Harrowing."
+  },
+  {
+    "id": "abyssal-shrine",
+    "name": "Abyssal Shrine",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Graves and Twisted Fate searched for a crown inside a rock in Bilgewater Bay. One stray shot left the shrine in pieces.",
+    "sources": [
+      {
+        "title": "Destiny and Fate",
+        "url": "https://universe.leagueoflegends.com/en_US/story/destiny-and-fate/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Graves describes the voyage out of White Wharf. The account gives no stable position for the ruined shrine."
+  },
+  {
+    "id": "oyster-bills",
+    "name": "Oyster Bill’s Oyster Bar",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [
+      "Oyster Bill’s"
+    ],
+    "summary": "Bill built a reputation for seafood and tall tales in a poor corner of the city. Nilah rented the room upstairs before her encounter with Graves.",
+    "sources": [
+      {
+        "title": "An Intimate Evening at Oyster Bill’s",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nilah-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story locates the restaurant in Bilgewater without a street address."
+  },
+  {
+    "id": "widows-manse",
+    "name": "Widow’s Manse",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "The bell on this building tolls whenever a ship is lost at sea, a sound Sarah Fortune knows well.",
+    "sources": [
+      {
+        "title": "Dead in the Water",
+        "url": "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The manse appears in Sarah’s recollection. Its position within the port is uncertain."
+  },
+  {
+    "id": "moonshard-reef",
+    "name": "Moonshard Reef",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Salt glints on the reef’s crags, and sailors can only guess how far the water drops beneath them. Sarah Fortune faced a betrayal here.",
+    "sources": [
+      {
+        "title": "Dead in the Water",
+        "url": "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story describes a voyage from Bilgewater without giving a reliable bearing."
+  },
+  {
+    "id": "ironwater-coves",
+    "name": "Ironwater Coves",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [
+      "Ironwater"
+    ],
+    "summary": "Sarah Fortune remembers a smuggler sailing from these coves with treasure taken from a Buhru temple.",
+    "sources": [
+      {
+        "title": "Dead in the Water",
+        "url": "https://universe.leagueoflegends.com/en_US/story/dead-in-the-water/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story connects the encounter to the Serpent Isles but gives no coordinates."
+  },
+  {
+    "id": "jagged-straits",
+    "name": "Jagged Straits",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Two survivors tell stories of shipwrecks in these waters. One remembers the loss of the Ophidian, another a meeting with the Tidal Trickster.",
+    "sources": [
+      {
+        "title": "The Ophidian",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nautilus-color-story/"
+      },
+      {
+        "title": "The Lucky Kraken",
+        "url": "https://universe.leagueoflegends.com/en_US/story/fizz-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Both accounts circulate among Bilgewater sailors. Neither establishes the precise channel."
+  },
+  {
+    "id": "bounty-board",
+    "name": "Bounty Board",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Criminals learn what their lives are worth here. Gangplank took such pride in his reward that he put up his own notices.",
+    "sources": [
+      {
+        "title": "Bilgewater",
+        "url": "https://universe.leagueoflegends.com/en_US/region/bilgewater/"
+      },
+      {
+        "title": "Gangplank biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/gangplank/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery identifies the board as a public fixture of the port."
+  },
+  {
+    "id": "rippers-bay",
+    "name": "Ripper’s Bay",
+    "kind": "landmark",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "Sea beasts shelter in these treacherous waters. The harbormaster’s warnings can save a crew that listens.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json",
+        "title": "Legends of Runeterra · Ripper's Bay (04BW009)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The card associates this cove with Bilgewater without a mapped position."
+  },
+  {
+    "id": "reavers-row",
+    "name": "Reaver’s Row",
+    "kind": "district",
+    "region": "bilgewater",
+    "aliases": [],
+    "summary": "A petty officer’s challenge to a would-be Hook lends the Row its reputation as a place to prove oneself.",
+    "sources": [
+      {
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json",
+        "title": "Legends of Runeterra · Reaver's Row (04BW013)"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Legends of Runeterra landmark identifies the Row with Bilgewater without giving a street plan."
+  },
+  {
+    "id": "serpentine-delta",
+    "name": "Serpentine Delta",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Tobias Felix grew up among the river folk who traded from painted boats. The delta’s many islands later drew Lucian as he tracked the Black Mist.",
+    "sources": [
+      {
+        "title": "Twisted Fate biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/twistedfate/"
+      },
+      {
+        "title": "Homebound",
+        "url": "https://universe.leagueoflegends.com/en_US/story/homebound/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story places the delta across the water from the Shadow Isles without a precise shoreline."
+  },
+  {
+    "id": "guardians-sea",
+    "name": "Guardian’s Sea",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [
+      "Guardian's Sea"
+    ],
+    "summary": "Far beneath this sea, Fizz once lived in a thriving city of artisans. Even its name has slipped from the story.",
+    "sources": [
+      {
+        "title": "Fizz biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/fizz/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography gives a modern name for the sea without identifying the lost city or its exact position."
+  },
+  {
+    "id": "serpentine-river",
+    "name": "Serpentine River",
+    "kind": "landmark",
+    "region": "serpentine-delta",
+    "aliases": [
+      "The Serpentine"
+    ],
+    "summary": "Travelers on the Serpentine passed down the earliest stories of the River King. Gambling tents lined the muddy banks.",
+    "sources": [
+      {
+        "title": "Tahm Kench biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/tahmkench/"
+      },
+      {
+        "title": "Twisted Fate biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/twistedfate/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The shared name and river folk link the waterway and delta. The river’s course remains uncertain."
+  },
+  {
+    "id": "venaru",
+    "name": "Venaru",
+    "kind": "landmark",
+    "region": "serpentine-delta",
+    "aliases": [
+      "Island of Venaru"
+    ],
+    "summary": "Mira followed the trail of her father’s trade to this island’s markets. By the time she reached its coastline, the Harrowing had changed everything.",
+    "sources": [
+      {
+        "title": "Homebound",
+        "url": "https://universe.leagueoflegends.com/en_US/story/homebound/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Lucian’s itinerary and Mira’s crossing support the delta association. The island’s exact position remains unclear."
+  },
+  {
+    "id": "pillar-of-sorrows",
+    "name": "Pillar of Sorrows",
+    "kind": "landmark",
+    "region": "serpentine-delta",
+    "aliases": [],
+    "summary": "A monolith rises above the water at Venaru. The tallest point on the island, it stands out to anyone approaching by boat.",
+    "sources": [
+      {
+        "title": "Homebound",
+        "url": "https://universe.leagueoflegends.com/en_US/story/homebound/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Homebound describes the landmark in relation to Venaru."
+  }
+]

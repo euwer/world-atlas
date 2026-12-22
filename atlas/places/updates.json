@@ -1,0 +1,326 @@
+[
+  {
+    "id": "volrachnun",
+    "name": "Volrachnun",
+    "kind": "realm",
+    "region": null,
+    "aliases": [],
+    "summary": "In a letter she plans to cast into the sea, Mel hopes her mother can still watch over her from Volrachnun.",
+    "sources": [
+      {
+        "title": "Mel · Riot Universe biography data",
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/mel/index.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "Mel invokes this place in a farewell. The letter gives no reason to identify it with any other account of the afterlife."
+  },
+  {
+    "id": "carnelian-valley",
+    "name": "Carnelian Valley",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [],
+    "summary": "Among the enemies in the tales of Nilah’s exploits is Imago, a demon of change that plagued this valley.",
+    "sources": [
+      {
+        "title": "Nilah · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nilah/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Nilah’s biography names the valley. The passage gives no country or direction."
+  },
+  {
+    "id": "yarnville",
+    "name": "Yarnville",
+    "kind": "district",
+    "region": "bandle-city",
+    "aliases": [],
+    "summary": "Knitting fills the days on this island. In Bandle Tale, a young yordle finishes a 101-year apprenticeship just as the portal network falls apart.",
+    "sources": [
+      {
+        "title": "Bandle Tale · Riot Forge",
+        "url": "https://www.bandletale.com/en-us/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "Riot Forge identifies Yarnville as an island connected to the rest of Bandle City by portals."
+  },
+  {
+    "id": "marai-reef-spire",
+    "name": "Marai Reef Spire",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [],
+    "summary": "A Marai elder describes a pact of mutual protection between the reef and the people who live there. They face a threat from the darkness called the Murk.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Marai Reef Spire (08BW036)",
+        "url": "https://dd.b.pvp.net/latest/set8/en_us/data/set8-en_us.json"
+      },
+      {
+        "title": "Nami · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nami/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Nami’s biography places the Marai west of Mount Targon. Only the card names the spire. The card’s Bilgewater affiliation gives no basis for placing it in that port."
+  },
+  {
+    "id": "hexgates",
+    "name": "Hexgates",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [
+      "Hexgate"
+    ],
+    "summary": "In Arcane, Jayce and Viktor’s Hexgates enabled ships to travel great distances and expanded Piltover’s trade.",
+    "sources": [
+      {
+        "title": "Arcane season two · Keisha Hatchett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes"
+      },
+      {
+        "title": "Legends of Runeterra · Albus Ferros (05PZ031)",
+        "url": "https://dd.b.pvp.net/latest/set5/en_us/data/set5-en_us.json"
+      },
+      {
+        "title": "Arcane · Season One, Fortiche",
+        "url": "https://forticheprod.com/portfolio/arcane-season-1/"
+      },
+      {
+        "title": "Arcane · Netflix",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-recap"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The view depicts the Hexgates as seen in Arcane. The Sun Gates serve ships on the water."
+  },
+  {
+    "id": "viktors-commune",
+    "name": "Viktor’s commune",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [
+      "Viktor's commune"
+    ],
+    "summary": "Viktor’s followers built a settlement deep in Zaun. The patterns in their buildings echo the shapes that fascinate him in the Hexcore.",
+    "sources": [
+      {
+        "title": "Arcane season two · Keisha Hatchett, Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Arcane production team describes the settlement’s depth and design. Its atlas name is descriptive."
+  },
+  {
+    "id": "bridge-of-progress",
+    "name": "Bridge of Progress",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "The Bridge of Progress connects Piltover and Zaun.",
+    "sources": [
+      {
+        "title": "Bridge of Progress · Riot Games",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-x-arcane-season-2/"
+      },
+      {
+        "title": "Patch 14.22 · The Bridge of Progress",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-22-notes/"
+      },
+      {
+        "title": "Arcane · Season One, Fortiche",
+        "url": "https://forticheprod.com/portfolio/arcane-season-1/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The model shows the bridge with its central leaves lowered. Its dimensions and landings are artistic interpretations."
+  },
+  {
+    "id": "sunken-temple",
+    "name": "Sunken Temple",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "A collapse submerged Janna’s sanctuary during the disaster that divided the twin cities. The card tells how the goddess saved the worshippers inside.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Sunken Temple (08PZ009)",
+        "url": "https://dd.b.pvp.net/latest/set8/en_us/data/set8-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The account ties the loss to the history of Piltover and Zaun. It leaves the surviving ruins unlocated."
+  },
+  {
+    "id": "ravenbloom-conservatory",
+    "name": "Ravenbloom Conservatory",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Ravenbloom’s collection of rare books fed a student’s fire. A letter survived among the ruins, warning the school against repeating an earlier disaster at Roseguard.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Ravenbloom Conservatory (06NX028)",
+        "url": "https://dd.b.pvp.net/latest/set6/en_us/data/set6-en_us.json"
+      },
+      {
+        "title": "Legends of Runeterra · Ravenborn Tome (07NX032)",
+        "url": "https://dd.b.pvp.net/latest/set7b/en_us/data/set7b-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The school and its fate appear in separate card accounts. Neither gives a location within the empire."
+  },
+  {
+    "id": "roseguard-academy",
+    "name": "Roseguard Academy",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The writer of a letter to Ravenbloom held up Roseguard’s failure as a warning to its sister school.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Ravenbloom Conservatory (06NX028)",
+        "url": "https://dd.b.pvp.net/latest/set6/en_us/data/set6-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "A letter in the Ravenbloom card names Roseguard. Its location and any link to Rell’s unnamed school remain open."
+  },
+  {
+    "id": "trifarian-training-pits",
+    "name": "Trifarian Training Pits",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "An assessor orders the Trifarian soldiers to keep sparring even if they kill a partner. The order treats every death as a service to Noxus.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Trifarian Training Pits (06NX040)",
+        "url": "https://dd.b.pvp.net/latest/set6/en_us/data/set6-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The assessor identifies the soldiers and the empire. The card gives no city for the pits."
+  },
+  {
+    "id": "the-scargrounds",
+    "name": "The Scargrounds",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [
+      "Scargrounds"
+    ],
+    "summary": "Here the Winter’s Claw gives damaged raiding ships a second life. Warriors and their families gather in halls fashioned from the returning vessels.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · The Scargrounds (03FR020)",
+        "url": "https://dd.b.pvp.net/latest/set3/en_us/data/set3-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The card identifies a gathering place by its ties to the Winter’s Claw. It gives no shore or harbor."
+  },
+  {
+    "id": "temple-to-true-ice",
+    "name": "Temple to True Ice",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Repeated avalanches have swept over this temple. Its stone guardian remains upright, with a strange light shining through the frost.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Temple to True Ice (07FR011)",
+        "url": "https://dd.b.pvp.net/latest/set7b/en_us/data/set7b-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The name comes from a Freljord card. Its account offers no mountain name."
+  },
+  {
+    "id": "blighted-ravine",
+    "name": "Blighted Ravine",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Dark ice grows along the walls of the ravine. Its spikes point outward at anyone trying to enter.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Blighted Ravine (04FR014)",
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Freljord card describes the ice. Its relationship to the Howling Abyss remains uncertain."
+  },
+  {
+    "id": "the-petricite-hall",
+    "name": "The Petricite Hall",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "Petricite Hall"
+    ],
+    "summary": "In the card’s account, a woman leaves a cheering crowd and passes between silent statues. She believes Demacia’s safety depends on her pressing on.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · The Petricite Hall (09DE041)",
+        "url": "https://dd.b.pvp.net/latest/set9/en_us/data/set9-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The narration names Demacia but gives no city. A connection to the Hall of Valor is unconfirmed."
+  },
+  {
+    "id": "penrose-hill",
+    "name": "Penrose Hill",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [],
+    "summary": "Dr. Esslanger once ran a small infirmary here. He remembered his years of research there when he went to work for Lady Noradi.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · The Gray Apothecary (06NX029)",
+        "url": "https://dd.b.pvp.net/latest/set6/en_us/data/set6-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "A Noxus card names the place in the doctor’s notes. His later employer gives no reliable clue to the location of his earlier practice."
+  }
+]

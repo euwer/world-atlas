@@ -1,0 +1,1963 @@
+[
+  {
+    "id": "shurima",
+    "name": "Shurima",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Shuriman Empire"
+    ],
+    "summary": "Long after its empire fell, Shurima’s caravan routes still carry stories of the Ascended. Now travelers are heading into the desert to see whether their emperor really has returned.",
+    "sources": [
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -17.535,
+      -23
+    ],
+    "note": "The region overview describes a southern empire. The marker represents the desert heartland today."
+  },
+  {
+    "id": "targon",
+    "name": "Targon",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Rakkor families move with the seasons, traveling between homes carved into the mountains. On the slopes of the great peak, worship of the sun and moon has divided the Solari and Lunari.",
+    "sources": [
+      {
+        "title": "Targon · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/mount-targon/"
+      },
+      {
+        "title": "Taliyah · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/taliyah/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -40.915,
+      -24
+    ],
+    "note": "Taliyah travels west toward Targon. The marker covers the range surrounding its highest peak."
+  },
+  {
+    "id": "ixtal",
+    "name": "Ixtal",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Ixtali mages made the jungle their defense against the wars that consumed their neighbors. Within the forest, whole communities devote themselves to the study of particular forms of elemental magic.",
+    "sources": [
+      {
+        "title": "Ixtal · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ixtal/"
+      },
+      {
+        "title": "Nidalee · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nidalee/"
+      },
+      {
+        "title": "Malphite · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/malphite/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      7,
+      -23
+    ],
+    "note": "Nidalee links the jungles to Shurima’s border. Malphite describes the approach of the Void from Icathia into southern Ixtal."
+  },
+  {
+    "id": "icathia",
+    "name": "Icathia",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Icathia rose against Shuriman rule. The power its mages brought to the battlefield consumed their homeland along with the armies fighting over it.",
+    "sources": [
+      {
+        "title": "Where Icathia Once Stood",
+        "url": "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+      },
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "Malphite · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/malphite/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      1,
+      -39
+    ],
+    "note": "This marker represents the former nation. The approach of the Void to Ixtal’s southern jungles informs its position."
+  },
+  {
+    "id": "the-void",
+    "name": "The Void",
+    "kind": "realm",
+    "region": null,
+    "aliases": [
+      "Void"
+    ],
+    "summary": "The Watchers dwell beyond the physical world. Their creations enter Runeterra through breaches that can scar whole landscapes.",
+    "sources": [
+      {
+        "title": "The Void · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/void/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The realm lies beyond the world. The Rupture near Icathia is a separate, physical breach."
+  },
+  {
+    "id": "city-of-shurima",
+    "name": "City of Shurima",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [
+      "Shurima City",
+      "Shuriman capital"
+    ],
+    "summary": "When Azir returned, temples and palaces rose through centuries of sand. Water ran through the capital again, and the Sun Disc lifted into the sky.",
+    "sources": [
+      {
+        "title": "Azir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/azir/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -17.535,
+      -25
+    ],
+    "note": "With Teeth places the restored capital at the heart of the desert. Azir’s biography describes the city’s return."
+  },
+  {
+    "id": "nazumah",
+    "name": "Nazumah",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [
+      "Free Republic of Nazumah"
+    ],
+    "summary": "The founders of this free republic traveled south until they found wooded cliffs and waterfalls. Its warrior-hunters protect those resources from predators and would-be conquerors.",
+    "sources": [
+      {
+        "title": "K’Sante · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ksante/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -23.38,
+      -35
+    ],
+    "note": "K’Sante’s family history places the city in the south. Its position along that belt is approximate."
+  },
+  {
+    "id": "belzhun",
+    "name": "Bel’zhun",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [
+      "Bel'zhun"
+    ],
+    "summary": "This Shuriman port under Noxian rule offered refuge to Samira’s family. From its stone wharf, Taliyah joined a caravan heading inland to Kenethet.",
+    "sources": [
+      {
+        "title": "Samira · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/samira/"
+      },
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -14.195,
+      -9
+    ],
+    "note": "Bloodline gives the southbound route to Kenethet. Samira’s biography identifies the port and its rulers."
+  },
+  {
+    "id": "kenethet",
+    "name": "Kenethet",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Silk merchants and pilgrims travel the roads to Kenethet. At the northern edge of the Sai, the city is known for its markets dealing in bone.",
+    "sources": [
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -15.03,
+      -13
+    ],
+    "note": "Taliyah travels south from Bel’zhun to Kenethet, then farther south toward Vekaura."
+  },
+  {
+    "id": "vekaura",
+    "name": "Vekaura",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Travelers rebuilt Vekaura among the ruins of an older city. When Xerath came hunting Sivir, his battle with Nasus left the desert ready to reclaim it.",
+    "sources": [
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      },
+      {
+        "title": "Sivir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sivir/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -15.865,
+      -18
+    ],
+    "note": "Bloodline follows the Mother of Life south from Kenethet toward Vekaura. The marker denotes the city site, including its ruins."
+  },
+  {
+    "id": "amakra",
+    "name": "Amakra",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Samira performed with her family on the streets of Amakra before an attack drove them to the coast. Malzahar once survived on those same streets by telling fortunes.",
+    "sources": [
+      {
+        "title": "Samira · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/samira/"
+      },
+      {
+        "title": "Malzahar · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/malzahar/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -7.515,
+      -24
+    ],
+    "note": "Samira’s biography places the city at the eastern edge of the Great Sai."
+  },
+  {
+    "id": "belveth",
+    "name": "Belveth",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "The Void devoured this port in less than an hour. Its people’s memories live on in the empress who took the city’s name, Bel’Veth.",
+    "sources": [
+      {
+        "title": "Pinwheel",
+        "url": "https://universe.leagueoflegends.com/en_US/story/belveth-color-story/"
+      },
+      {
+        "title": "Bel’Veth · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/belveth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -11.69,
+      -40
+    ],
+    "note": "Pinwheel places the remains within sight of the southern dunes. The biography identifies a port and its surrounding ocean."
+  },
+  {
+    "id": "mount-targon",
+    "name": "Mount Targon",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [
+      "Holy Mount"
+    ],
+    "summary": "No two climbers can count on the same route up Runeterra’s highest mountain. A rare few return from the summit carrying the power of an Aspect.",
+    "sources": [
+      {
+        "title": "Targon · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/mount-targon/"
+      },
+      {
+        "title": "Halfway Between the Stars and Earth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/soraka-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -41.75,
+      -24
+    ],
+    "note": "The region gallery distinguishes the peak from the surrounding range and describes the shifting ascent."
+  },
+  {
+    "id": "temple-of-the-solstice",
+    "name": "Temple of the Solstice",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [],
+    "summary": "Veins of gold run through the marble at the entrance. In times of trouble, Solari scribes and priests may spend weeks meditating in an outer sanctuary.",
+    "sources": [
+      {
+        "title": "Targon · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/mount-targon/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -39.8295,
+      -24.4
+    ],
+    "note": "The regional gallery places the temple on Mount Targon’s eastern slopes."
+  },
+  {
+    "id": "marus-omegnum",
+    "name": "Marus Omegnum",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [
+      "The Marus Omegnum",
+      "The Veiled Temple"
+    ],
+    "summary": "This ancient Lunari temple briefly appeared in the mortal world. Alune carried it back into the spirit realm and channels its magic to her brother Aphelios.",
+    "sources": [
+      {
+        "title": "Aphelios · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/aphelios/"
+      },
+      {
+        "title": "Legends of Runeterra · The Veiled Temple · 03MT219",
+        "url": "https://dd.b.pvp.net/latest/set3/en_us/data/set3-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "Aphelios’s biography describes the crossing. The Veiled Temple card depicts Alune’s sanctuary in the spirit realm."
+  },
+  {
+    "id": "ixaocan",
+    "name": "Ixaocan",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "The capital’s arcologies lie deep in the rainforest, connected by lines of elemental power. The Yun Tal govern from the cardinal arcology, which predates the first Shuriman Sun Disc.",
+    "sources": [
+      {
+        "title": "Ixtal · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ixtal/"
+      },
+      {
+        "title": "The Axiomata",
+        "url": "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      8,
+      -24
+    ],
+    "note": "The Ixtal gallery places the cardinal arcology at the nation’s center and describes the forest that conceals the city."
+  },
+  {
+    "id": "city-of-icathia",
+    "name": "City of Icathia",
+    "kind": "city",
+    "region": "icathia",
+    "aliases": [
+      "Icathian capital"
+    ],
+    "summary": "Armies met beneath the walls of the Icathian capital. After the battle, Shurima erased the city from its maps.",
+    "sources": [
+      {
+        "title": "The Void · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/void/"
+      },
+      {
+        "title": "Where Icathia Once Stood",
+        "url": "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+      },
+      {
+        "title": "Zilean · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zilean/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      1,
+      -40
+    ],
+    "note": "The Fall of Icathia in the Void gallery describes the battle at the city walls. The city is shown inside the former realm."
+  },
+  {
+    "id": "the-rupture",
+    "name": "The Rupture",
+    "kind": "landmark",
+    "region": "icathia",
+    "aliases": [
+      "Rupture"
+    ],
+    "summary": "A wound in the ground marks where the Void once broke through near Icathia. The opening leads down into darkness beneath the ruined city’s outskirts.",
+    "sources": [
+      {
+        "title": "The Void · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/void/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      3.5,
+      -39.4
+    ],
+    "note": "The regional gallery explicitly places the breach on the outskirts of Icathia. Its direction from the city is unknown."
+  },
+  {
+    "id": "lavender-sea",
+    "name": "The Lavender Sea",
+    "kind": "realm",
+    "region": "the-void",
+    "aliases": [
+      "Lavender Sea"
+    ],
+    "summary": "Bel’Veth turns the memories and experiences of devoured people into a strange landscape. Kai’Sa saw corals that mimicked upside-down Shuriman buildings.",
+    "sources": [
+      {
+        "title": "Bel’Veth · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/belveth/"
+      },
+      {
+        "title": "Pinwheel",
+        "url": "https://universe.leagueoflegends.com/en_US/story/belveth-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "Pinwheel follows Kai’Sa into Bel’Veth’s domain. Its changing extent has no fixed surface location."
+  },
+  {
+    "id": "cardinal-arcology",
+    "name": "Cardinal Arcology",
+    "kind": "district",
+    "region": "ixtal",
+    "aliases": [
+      "Cardinal Arcology of Ixaocan",
+      "Vidalion chamber"
+    ],
+    "summary": "The Yun Tal sit in judgment here as candidates demonstrate their learning beneath the Vidalion. The device weaves a new elemental master’s own magic into clothing.",
+    "sources": [
+      {
+        "title": "Ixtal · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ixtal/"
+      },
+      {
+        "title": "The Axiomata",
+        "url": "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Ixtal gallery places this seat of government within Ixaocan. Its central chamber houses the Vidalion."
+  },
+  {
+    "id": "ohmka",
+    "name": "Ohmka",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "Ohmka lies beyond Ixaocan. Settlements like this one may receive a prefect from the Yun Tal to settle local disputes.",
+    "sources": [
+      {
+        "title": "Ixtal · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ixtal/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Prefectures lists Ohmka among outlying settlements without identifying a direction or size."
+  },
+  {
+    "id": "xolen",
+    "name": "Xolen",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "Xolen is among the communities outside Ixaocan where an appointed prefect may test candidates for the Yun Tal.",
+    "sources": [
+      {
+        "title": "Ixtal · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ixtal/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Prefectures names Xolen. It is distinct in spelling and context from the refuge called Xolan in Hollowspun."
+  },
+  {
+    "id": "paretha",
+    "name": "Paretha",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "An outlying Ixtali settlement with a place in Ezreal’s travel stories. He claims to have recovered the Elixir of Uloa from a trap-filled building in the nearby jungle.",
+    "sources": [
+      {
+        "title": "Ixtal · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/ixtal/"
+      },
+      {
+        "title": "The Curator's Gambit",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-curators-gambit/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      9.76,
+      -21.16
+    ],
+    "note": "The map groups Paretha with Shurima. The Ixtal region gallery locates it among the Ixtali prefectures. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "semchul",
+    "name": "Semchul",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "On the fringes of Ixtal, Semchul’s gardeners tend the vines that help hide their nation. Aliay grew up here studying the elements and searching a nearby river for clues about the world outside.",
+    "sources": [
+      {
+        "title": "The Axiomata",
+        "url": "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story locates the village by the protected border and a river. It leaves the side of Ixtal unspecified."
+  },
+  {
+    "id": "peslan",
+    "name": "Peslan",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "Aliay and the teacher Mivasim stopped in Peslan on their long walk from Semchul to the capital. There they enjoyed the villagers’ hospitality.",
+    "sources": [
+      {
+        "title": "The Axiomata",
+        "url": "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The travelers name their hosts in Peslan on the route into Ixtal’s interior. No cardinal direction is given."
+  },
+  {
+    "id": "taarqen",
+    "name": "Taarqen",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "A party of students arrives early for the trials in Ixaocan. Their teacher credits the relatively short journey from Taarqen.",
+    "sources": [
+      {
+        "title": "The Axiomata",
+        "url": "https://universe.leagueoflegends.com/en_US/story/axiomata/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The teacher compares the trip with the longer one from Semchul. The settlement’s scale and bearing are unclear."
+  },
+  {
+    "id": "tikras",
+    "name": "Tikras",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "Tikras displayed a captured Piltovan machine in its plaza. When outsiders later found and destroyed the village, Mara wished she had left its defense to Qiyana.",
+    "sources": [
+      {
+        "title": "Fit to Rule",
+        "url": "https://universe.leagueoflegends.com/en_US/story/qiyana-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Fit to Rule identifies Tikras as a village reachable from Ixaocan by a concealed route."
+  },
+  {
+    "id": "kalduga-outpost",
+    "name": "Kalduga Outpost",
+    "kind": "landmark",
+    "region": "ixtal",
+    "aliases": [
+      "Outpost at Kalduga",
+      "Kalduga"
+    ],
+    "summary": "Noxians cut their outpost into cliffs at the jungle’s edge. Neeko’s curiosity about the garrison led to a bewildering night of mistaken identities.",
+    "sources": [
+      {
+        "title": "The Monster of Kalduga Outpost",
+        "url": "https://universe.leagueoflegends.com/en_US/story/neeko-color-story/"
+      },
+      {
+        "title": "Zilean · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zilean/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The jungle edge is explicit. Grouped with Ixtal for browsing, with no claim of Ixtali control. Zilean also names an older neighbor called Kalduga."
+  },
+  {
+    "id": "harelport",
+    "name": "Harelport",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "A merchant ship carried Neeko to this busy port. Beyond the streets, tropical forest offered a new way to make friends when Neeko joined the local jungle cats.",
+    "sources": [
+      {
+        "title": "Neeko · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/neeko/"
+      },
+      {
+        "title": "Nidalee · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nidalee/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      18.55,
+      -19.35
+    ],
+    "note": "The map lists Harelport as a city of Shurima. The Ixtal grouping reflects the nearby jungle and does not settle jurisdiction. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "saabera",
+    "name": "Saabera",
+    "kind": "district",
+    "region": "icathia",
+    "aliases": [],
+    "summary": "An earthquake exposed the Void beneath this coastal province. Saijax guarded the mages who brought word of the discovery to Icathia’s council.",
+    "sources": [
+      {
+        "title": "Jax · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jax/"
+      },
+      {
+        "title": "Where Icathia Once Stood",
+        "url": "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Jax’s biography identifies a coastal province without specifying the stretch of coast."
+  },
+  {
+    "id": "bai-zhek",
+    "name": "Bai-Zhek",
+    "kind": "city",
+    "region": "icathia",
+    "aliases": [
+      "Bai Zhek"
+    ],
+    "summary": "Icathian fighters brought down an Ascended at Bai-Zhek and paraded the body through the liberated city. One veteran remembers bringing down half a mountain to do it.",
+    "sources": [
+      {
+        "title": "Jax · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jax/"
+      },
+      {
+        "title": "Where Icathia Once Stood",
+        "url": "https://universe.leagueoflegends.com/en_US/story/where-icathia-once-stood/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The two accounts tie the city to the rebellion and nearby mountainous ground. Neither establishes a direction from the capital."
+  },
+  {
+    "id": "zileans-tower",
+    "name": "Zilean’s Tower",
+    "kind": "landmark",
+    "region": "icathia",
+    "aliases": [
+      "Zilean's Tower"
+    ],
+    "summary": "When the capital fell, Zilean sheltered as many people as he could inside his tower and took it out of time. His refugees survived, frozen in the moment of rescue.",
+    "sources": [
+      {
+        "title": "Zilean · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zilean/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "non-geographic",
+    "point": null,
+    "note": "The biography describes a tower in the capital removed from time. The descriptive name identifies its owner."
+  },
+  {
+    "id": "great-rift-at-icathia",
+    "name": "Great Rift at Icathia",
+    "kind": "landmark",
+    "region": "icathia",
+    "aliases": [
+      "Great Rift"
+    ],
+    "summary": "The surviving Ascended carried the memory of the battle to seal this rift into their later wars against one another.",
+    "sources": [
+      {
+        "title": "Twilight of the Gods",
+        "url": "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story names a rift at Icathia. Whether the name refers to the same feature as the Rupture remains unresolved."
+  },
+  {
+    "id": "vaulted-road",
+    "name": "The Vaulted Road",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [
+      "Vaulted Road"
+    ],
+    "summary": "Ancient metal gates mark the old trails through Targon. The Rakkor celebrate at the largest gateways as each stage of their migration ends.",
+    "sources": [
+      {
+        "title": "Targon · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/mount-targon/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery describes a network of mountain paths without a fixed itinerary."
+  },
+  {
+    "id": "sunward-temple",
+    "name": "Sunward Temple",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [
+      "Solari Prayer Shrine"
+    ],
+    "summary": "Warriors hoping to enter the Ra’Horak come to this Solari temple. Openings in one shrine frame celestial events as they return across the sky.",
+    "sources": [
+      {
+        "title": "Targon · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/mount-targon/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Solari Prayer Shrine gallery entry identifies its setting as the Sunward Temple but gives no slope or elevation."
+  },
+  {
+    "id": "nashramae",
+    "name": "Nashramae",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Renekton burned this city’s library during the Shuriman conquest. Centuries later, Ezreal boarded a supply ship for Nashramae to begin his search for his parents.",
+    "sources": [
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "Ezreal · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ezreal/"
+      },
+      {
+        "title": "Nasus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nasus/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -25.05,
+      -12
+    ],
+    "note": "The regional gallery depicts a rebuilt sun disc here. Ezreal’s sea passage and subsequent journey south across the Great Sai suggest a northern port."
+  },
+  {
+    "id": "zuretta",
+    "name": "Zuretta",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Saving this isolated city earned Renekton a captaincy and the title of Gatekeeper of Shurima.",
+    "sources": [
+      {
+        "title": "Renekton · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/renekton/"
+      },
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -24.8,
+      -16.3
+    ],
+    "note": "Renekton’s biography and the regional gallery both name the city. Neither fixes a position. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "marrowmark",
+    "name": "Marrowmark",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [
+      "Marrowmark Market"
+    ],
+    "summary": "Tope wears a green and gold tunic of the kind made in his home of Marrowmark. He returned here after hunting alongside K’Sante in Nazumah.",
+    "sources": [
+      {
+        "title": "K’Sante · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ksante/"
+      },
+      {
+        "title": "Everything We Should Have Said",
+        "url": "https://universe.leagueoflegends.com/en_US/story/ksante-color-story/"
+      },
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -12.9,
+      -27.9
+    ],
+    "note": "Tope’s home and Marrowmark Market are both attested. The sources give no distance from Nazumah. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "marwi",
+    "name": "Marwi",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Akshan grew up challenging the powerful on the streets of Marwi. A beating that nearly killed him brought him to the attention of Shadya, his future mentor.",
+    "sources": [
+      {
+        "title": "Akshan · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/akshan/"
+      },
+      {
+        "title": "In Search of Things Lost",
+        "url": "https://universe.leagueoflegends.com/en_US/story/akshan-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography identifies a city and its customs. The broad region gives no reliable local position."
+  },
+  {
+    "id": "zirima",
+    "name": "Zirima",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Kassadin fell in love while working at a dig near Zirima. Beyond the settlement, storytellers speak of a library hidden in the cliffs.",
+    "sources": [
+      {
+        "title": "Kassadin · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kassadin/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -23.6,
+      -31.85
+    ],
+    "note": "The biography describes expeditions near Zirima. With Teeth treats the library beyond it as hearsay. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "urzeris",
+    "name": "Urzeris",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "General Du Couteau brought his family to this coastal city during the Noxian expansion into Shurima. Cassiopeia stayed behind when her father returned to Noxus.",
+    "sources": [
+      {
+        "title": "Cassiopeia · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/cassiopeia/"
+      },
+      {
+        "title": "Sivir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sivir/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -30,
+      -10.8
+    ],
+    "note": "Cassiopeia names the coast, and Sivir describes expeditions from the north. The location along that coast remains unresolved. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "nerimazeth",
+    "name": "Nerimazeth",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Shurima’s first Ascended took shape in Nerimazeth. The ruined city later became a meeting place for feuding god-warriors, and Xerath claimed it as his capital.",
+    "sources": [
+      {
+        "title": "For Those Who Have Fallen",
+        "url": "https://universe.leagueoflegends.com/en_US/story/pantheon-color-story/"
+      },
+      {
+        "title": "Twilight of the Gods",
+        "url": "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+      },
+      {
+        "title": "Ouroboros",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -30.895,
+      -23
+    ],
+    "note": "A mountain overlooks the ruins. A Solari force marched three weeks into the desert from Targon. The western desert placement illustrates this relationship."
+  },
+  {
+    "id": "khazhun",
+    "name": "Kha’zhun",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [
+      "Kha'zhun"
+    ],
+    "summary": "An old tax record preserved this trading port’s name long after everyday speech had begun to change it.",
+    "sources": [
+      {
+        "title": "Twilight of the Gods",
+        "url": "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Ta’anari’s scroll describes a northern port. The story gives no certain modern equivalent."
+  },
+  {
+    "id": "xolan",
+    "name": "Xolan",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "A tale of gardens, libraries and plentiful water draws Taliyah’s people toward a possible refuge across the Sai Kahleek. Kai’Sa doubts the story and fears what they might find there.",
+    "sources": [
+      {
+        "title": "Hollowspun",
+        "url": "https://universe.leagueoflegends.com/en_US/story/hollowspun/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The travelers’ map puts Xolan north of the Sai Kahleek. Its condition and even its existence are contested in the story."
+  },
+  {
+    "id": "great-sai",
+    "name": "Great Sai",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "The Great Sai"
+    ],
+    "summary": "Merchants cross this desert in caravans. Before he became a guide, Kassadin had the dangerous job of drawing predators away from the cargo.",
+    "sources": [
+      {
+        "title": "Ezreal · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ezreal/"
+      },
+      {
+        "title": "Samira · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/samira/"
+      },
+      {
+        "title": "Kassadin · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kassadin/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -20.875,
+      -20
+    ],
+    "note": "Ezreal heads south across it from Nashramae. Amakra marks its eastern margin. The marker represents an expanse."
+  },
+  {
+    "id": "sai-kahleek",
+    "name": "Sai Kahleek",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Sai-Kahleek",
+      "Bone Sea"
+    ],
+    "summary": "Tunnels riddle these eastern sands. Travelers hire guides who know how to cross without attracting the Xer’Sai beneath their feet.",
+    "sources": [
+      {
+        "title": "Sai Kahleek",
+        "url": "https://universe.leagueoflegends.com/en_US/story/reksai-color-story/"
+      },
+      {
+        "title": "Hollowspun",
+        "url": "https://universe.leagueoflegends.com/en_US/story/hollowspun/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -6.68,
+      -31
+    ],
+    "note": "Hollowspun locates the plain in eastern Shurima. The name Bone Sea is a northern mistranslation recorded in the story Sai Kahleek."
+  },
+  {
+    "id": "sai-faraj",
+    "name": "Sai Faraj",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "When the cold of the Void numbs Kassadin, he remembers a winter night beneath the moon on this immense plain.",
+    "sources": [
+      {
+        "title": "Whom Does the Desert Know?",
+        "url": "https://universe.leagueoflegends.com/en_US/story/kassadin-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Kassadin names the plain in his recollections without giving a route."
+  },
+  {
+    "id": "endless-plain",
+    "name": "The Endless Plain",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Endless Plain"
+    ],
+    "summary": "The raider Sai-Surtha claims he took his sword and armor from a warrior’s tomb on this plain.",
+    "sources": [
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "A gallery caption and the raider’s account support the name. The sources do not settle whether this is another name for Sai Faraj."
+  },
+  {
+    "id": "valley-of-the-song",
+    "name": "The Valley of the Song",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Valley of Song",
+      "Valley of the Song"
+    ],
+    "summary": "Wind whistles through hollow rock in this remote pass. After dark, the sound can leave travelers badly disoriented when raiders strike.",
+    "sources": [
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Shurima gallery supplies the full name. With Teeth uses a shorter form associated with Shakkal marauders."
+  },
+  {
+    "id": "zoantha-cascade",
+    "name": "Zoantha Cascade",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Sand pours over the cliffs here. Gifts thrown into the flow for the Ascended can make the foot of a sandfall a rich hunting ground for treasure seekers.",
+    "sources": [
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Shurima gallery identifies the sandfall and explains the custom without locating the cliffs."
+  },
+  {
+    "id": "mother-of-life",
+    "name": "Mother of Life",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "The Mother of Life"
+    ],
+    "summary": "This river once nourished the heart of the empire. As the water returned, Taliyah followed its bends south from Kenethet toward Vekaura.",
+    "sources": [
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      },
+      {
+        "title": "Echoes in the Stone",
+        "url": "https://universe.leagueoflegends.com/en_US/story/taliyah-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Bloodline connects the river to the capital. Echoes in the Stone also uses this name for the Oasis of the Dawn. The river’s course is uncertain."
+  },
+  {
+    "id": "river-kahleek",
+    "name": "River Kahleek",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Kahleek River"
+    ],
+    "summary": "Two Ascended once fought on these banks, leaving Ta’anari with a wound even his powers could never fully heal. Kassadin later led treasure seekers to Horok’s burial place beside the river.",
+    "sources": [
+      {
+        "title": "Twilight of the Gods",
+        "url": "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+      },
+      {
+        "title": "Whom Does the Desert Know?",
+        "url": "https://universe.leagueoflegends.com/en_US/story/kassadin-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Both accounts name the river. Sharing a name with the Sai Kahleek does not establish a course through that desert."
+  },
+  {
+    "id": "kumungu",
+    "name": "Kumungu",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Kumungu is a point of reference for those seeking the lost Gardens of Zyr in the river country of eastern Shurima.",
+    "sources": [
+      {
+        "title": "Zyra · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zyra/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Zyra’s biography places the gardens south of Kumungu but leaves the extent of Kumungu unclear."
+  },
+  {
+    "id": "gardens-of-zyr",
+    "name": "Gardens of Zyr",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "The Gardens of Zyr"
+    ],
+    "summary": "In the jungles between the rivers of eastern Shurima, elemental magic gave rise to a forest of carnivorous plants. Together they formed the being that would become Zyra.",
+    "sources": [
+      {
+        "title": "Zyra · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zyra/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography places the gardens south of Kumungu and leaves their fate after the Rune Wars uncertain."
+  },
+  {
+    "id": "sun-disc",
+    "name": "The Sun Disc",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Sun Disc",
+      "Sun Disk",
+      "Shuriman Sun Disc"
+    ],
+    "summary": "The golden disc over the capital once focused the power that transformed mortals into Ascended warriors. It fell when Xerath seized that power and rose again with Azir.",
+    "sources": [
+      {
+        "title": "Azir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/azir/"
+      },
+      {
+        "title": "Nasus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nasus/"
+      },
+      {
+        "title": "Shurima · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/shurima/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -17.535,
+      -25
+    ],
+    "note": "The Sun Disc stands over the capital and shares its point in this atlas. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "grand-temple",
+    "name": "Grand Temple",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Great Temple",
+      "Sun Temple of Shurima"
+    ],
+    "summary": "The immense sun temple in the imperial capital drew architects from distant kingdoms. Nasus remembered it while looking at the much smaller temple built in Vekaura.",
+    "sources": [
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      },
+      {
+        "title": "Azir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/azir/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Bloodline contrasts the capital’s temple with Vekaura’s imitation and also calls it the Great Temple."
+  },
+  {
+    "id": "dais-of-ascension",
+    "name": "Dais of Ascension",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Stairs of Ascension"
+    ],
+    "summary": "At the top of the temple stairs, a runic circle protected the person undergoing Ascension. When Xerath struck Azir from the dais, the ritual destroyed the city.",
+    "sources": [
+      {
+        "title": "Azir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/azir/"
+      },
+      {
+        "title": "Arisen",
+        "url": "https://universe.leagueoflegends.com/en_US/story/azir-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Both accounts associate the dais with the capital’s Sun Disc. The stairs are part of the same approach."
+  },
+  {
+    "id": "emperors-way",
+    "name": "Emperor’s Way",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Emperor's Way"
+    ],
+    "summary": "Azir walked this gold-paved road through the empty capital, summoning echoes of the crowds who had gathered for his Ascension.",
+    "sources": [
+      {
+        "title": "Arisen",
+        "url": "https://universe.leagueoflegends.com/en_US/story/azir-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Arisen follows the emperor along the avenue to the stairs beneath the Sun Disc."
+  },
+  {
+    "id": "palace-of-ten-thousand-pillars",
+    "name": "Palace of Ten Thousand Pillars",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "In Renekton’s fractured memory, sunlight gleams from a disc high above this vast palace. He recalls carrying another man into its radiance.",
+    "sources": [
+      {
+        "title": "Darkness Renews",
+        "url": "https://universe.leagueoflegends.com/en_US/story/renekton-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The name comes from a fragment of memory. Its relationship to the Grand Temple is unclear."
+  },
+  {
+    "id": "great-library-of-nasus",
+    "name": "Great Library of Nasus",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Great Library"
+    ],
+    "summary": "A young prince and an enslaved boy met among the shelves of scrolls and tablets. Here Azir and Xerath first shared their fascination with the empire’s past.",
+    "sources": [
+      {
+        "title": "Azir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/azir/"
+      },
+      {
+        "title": "Xerath · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/xerath/"
+      },
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Both biographies name the library. It is catalogued separately from the library destroyed at Nashramae."
+  },
+  {
+    "id": "collegium-of-the-sun",
+    "name": "Collegium of the Sun",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "At this elite school Nasus studied strategy and the art of keeping armies supplied. He went on to become the youngest general in Shuriman history.",
+    "sources": [
+      {
+        "title": "Nasus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nasus/"
+      },
+      {
+        "title": "Renekton · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/renekton/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The accounts identify a place of study but leave its physical site unspecified."
+  },
+  {
+    "id": "tomb-of-the-emperors",
+    "name": "Tomb of the Emperors",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Tomb of Emperors"
+    ],
+    "summary": "Beneath the ruined capital, Renekton dragged Xerath into the imperial tomb and asked Nasus to seal them both inside. The brothers spent centuries on opposite sides of its doors.",
+    "sources": [
+      {
+        "title": "Nasus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nasus/"
+      },
+      {
+        "title": "Xerath · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/xerath/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Nasus’s biography places the tomb beneath the city. Xerath’s account uses the shorter name."
+  },
+  {
+    "id": "oasis-of-the-dawn",
+    "name": "Oasis of the Dawn",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Oasis of Dawn"
+    ],
+    "summary": "The dry basin filled as Azir approached with the wounded Sivir in his arms. Its returning waters healed her, and the emperor at last became Ascended.",
+    "sources": [
+      {
+        "title": "Sivir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sivir/"
+      },
+      {
+        "title": "Azir · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/azir/"
+      },
+      {
+        "title": "Echoes in the Stone",
+        "url": "https://universe.leagueoflegends.com/en_US/story/taliyah-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biographies place the oasis among the capital’s ruins. Echoes in the Stone also calls it the Mother of Life."
+  },
+  {
+    "id": "astrologers-tower",
+    "name": "Astrologer’s Tower",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Astrologer's Tower"
+    ],
+    "summary": "The tower’s well sometimes draws nomads to this desert refuge. A warning left on its walls sent Nasus to Vekaura.",
+    "sources": [
+      {
+        "title": "Ouroboros",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nasus-color-story/"
+      },
+      {
+        "title": "Bloodline",
+        "url": "https://universe.leagueoflegends.com/en_US/story/rg-shurima-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -34.235,
+      -23.8
+    ],
+    "note": "At the tower Nasus turns east toward Nerimazeth. The distance between the landmarks is unknown."
+  },
+  {
+    "id": "melierax-temple",
+    "name": "Melierax Temple",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Melierax Temple of Bel’zhun"
+    ],
+    "summary": "While held captive by desert raiders, Ordan Stilava identified himself as the Arch-Patriarch of this temple in Bel’zhun.",
+    "sources": [
+      {
+        "title": "With Teeth",
+        "url": "https://universe.leagueoflegends.com/en_US/story/teeth/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "With Teeth gives the temple’s full name through Stilava’s introduction and identifies its city."
+  },
+  {
+    "id": "hunters-hall",
+    "name": "Hunter’s Hall",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Hunter's Hall"
+    ],
+    "summary": "In a quiet moment with Tope, K’Sante admits that Nazumah is planning to celebrate him at Hunter’s Hall.",
+    "sources": [
+      {
+        "title": "Everything We Should Have Said",
+        "url": "https://universe.leagueoflegends.com/en_US/story/ksante-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The conversation explicitly places the hall in Nazumah. Its position within the city is unknown."
+  },
+  {
+    "id": "nashramae-library",
+    "name": "Great Library of Nashramae",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Nashramae’s great library"
+    ],
+    "summary": "Renekton destroyed the library during the siege of Nashramae. Long afterward, the Ascended still told stories of people who searched its burned ruins.",
+    "sources": [
+      {
+        "title": "Nasus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nasus/"
+      },
+      {
+        "title": "Twilight of the Gods",
+        "url": "https://universe.leagueoflegends.com/en_US/story/twilight-of-the-gods/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Both accounts refer to the city’s library. The title combines the descriptive name with the city for clarity."
+  },
+  {
+    "id": "tomb-of-nezuk",
+    "name": "Tomb of Ne’Zuk",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Tomb of Ne'Zuk"
+    ],
+    "summary": "Ezreal found this hidden tomb beneath a later emperor’s mausoleum. Inside the sarcophagus waited a single bronze gauntlet and the means to escape the tomb’s defenses.",
+    "sources": [
+      {
+        "title": "Ezreal · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ezreal/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Ezreal traveled south through the Great Sai before the discovery. His biography gives no exact site."
+  },
+  {
+    "id": "horoks-mausoleum",
+    "name": "Horok’s Mausoleum",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Horok's Mausoleum"
+    ],
+    "summary": "Kassadin guided treasure seekers to this ancient tomb on the banks of the Kahleek. Removing Horok’s Nether Blade spared it when the tomb was lost to the Void.",
+    "sources": [
+      {
+        "title": "Whom Does the Desert Know?",
+        "url": "https://universe.leagueoflegends.com/en_US/story/kassadin-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Kassadin identifies the riverbank and reports that the tomb was consumed. The precise stretch is unknown."
+  },
+  {
+    "id": "tomb-of-amumu",
+    "name": "Tomb of Amumu",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "In a Shuriman tale, treasure hunters open a tomb and release a solitary child. Even the children listening to the story dispute whether Amumu is real.",
+    "sources": [
+      {
+        "title": "Greed and Tears",
+        "url": "https://universe.leagueoflegends.com/en_US/story/amumu-color-story/"
+      },
+      {
+        "title": "Amumu · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/amumu/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Greed and Tears presents the tomb through a storyteller, leaving its existence uncertain."
+  },
+  {
+    "id": "fortress-of-siram",
+    "name": "Fortress of Siram",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Stories tell of a sorcerer’s fortress filled with magical horrors. According to one account, the walls collapsed shortly after Rammus rolled inside.",
+    "sources": [
+      {
+        "title": "Rammus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/rammus/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The tale in Rammus’s biography offers no directions to the reputed fortress."
+  },
+  {
+    "id": "lake-of-imalli",
+    "name": "Lake of Imalli",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [
+      "Imalli"
+    ],
+    "summary": "One tale credits Rammus with crossing this immense lake in two days during a great flood to save nearby farmland from ants.",
+    "sources": [
+      {
+        "title": "Rammus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/rammus/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Imalli appears in a collection of local legends whose geography is uncertain."
+  },
+  {
+    "id": "temple-of-the-ascended",
+    "name": "Temple of the Ascended",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "In one northern Shuriman legend, falling stones from this temple turned back Noxian invaders. Witnesses disagreed over whether Rammus intended to bring it down.",
+    "sources": [
+      {
+        "title": "Rammus · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/rammus/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story locates the temple above an unnamed settlement in northern Shurima."
+  },
+  {
+    "id": "mudtown",
+    "name": "Mudtown",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "A high-stakes card game in Mudtown brought Graves and Twisted Fate together. Lucian proposed a stop here to visit a weaponsmith.",
+    "sources": [
+      {
+        "title": "Graves · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/graves/"
+      },
+      {
+        "title": "Redeemed",
+        "url": "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      18.25,
+      -13.6
+    ],
+    "note": "Graves travels along the Shuriman mainland coast before the meeting. Redeemed identifies Mudtown as a port but leaves the precise coast open. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "buhru-quarter",
+    "name": "Buhru Quarter",
+    "kind": "district",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Lucian wanted to visit this quarter for the work of a weaponsmith who could supply silver grenades ahead of a Harrowing.",
+    "sources": [
+      {
+        "title": "Redeemed",
+        "url": "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+      },
+      {
+        "title": "Graves · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/graves/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The exchange about anchoring in Mudtown implies this district lies within the port."
+  },
+  {
+    "id": "holdrum",
+    "name": "Holdrum",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Lucian suggested stopping in Holdrum for supplies while planning a voyage to Bilgewater with Senna.",
+    "sources": [
+      {
+        "title": "Redeemed",
+        "url": "https://universe.leagueoflegends.com/en_US/story/redeemed/"
+      },
+      {
+        "title": "Graves · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/graves/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      5.33,
+      1.89
+    ],
+    "note": "The map puts Holdrum east of Piltover. Its political affiliation is uncertain. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "star-spring",
+    "name": "Star Spring",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [],
+    "summary": "An Ottrani verse tells of healing pools fed by shining water high in the mountains.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Star Spring · 03MT052",
+        "url": "https://dd.b.pvp.net/latest/set3/en_us/data/set3-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Legends of Runeterra card lore. The verse names no particular slope."
+  },
+  {
+    "id": "spiral-stairs",
+    "name": "Spiral Stairs",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [],
+    "summary": "Chip begins a tour of Targon with a formidable flight of steps and a view worth the climb.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Spiral Stairs · 04MT009",
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Legends of Runeterra card lore. The guide describes this as the first stop."
+  },
+  {
+    "id": "rockfall-path",
+    "name": "Rockfall Path",
+    "kind": "landmark",
+    "region": "targon",
+    "aliases": [],
+    "summary": "Chip warns travelers about a long drop along this stretch of the mountain tour. A stone guide can survive a fall that a visitor might not.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Rockfall Path · 04MT001",
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Legends of Runeterra card lore. The tour continues here after the Spiral Stairs."
+  },
+  {
+    "id": "chamber-of-renewal",
+    "name": "Chamber of Renewal",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "In a chamber lined with sarcophagi, Nasus investigates whether healing magic could help his brother Renekton.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Chamber of Renewal · 06SH036",
+        "url": "https://dd.b.pvp.net/latest/set6/en_us/data/set6-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Legends of Runeterra card lore. The account links this chamber to Nasus without identifying its host city."
+  },
+  {
+    "id": "preservarium",
+    "name": "Preservarium",
+    "kind": "landmark",
+    "region": "icathia",
+    "aliases": [],
+    "summary": "Visitors to Zilean’s tower glimpse the world they hope to restore through the work of the Preservationist.",
+    "sources": [
+      {
+        "title": "Legends of Runeterra · Preservarium · 04SH013",
+        "url": "https://dd.b.pvp.net/latest/set4/en_us/data/set4-en_us.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Legends of Runeterra card lore. The card associates this place with Zilean’s tower. Its precise relationship to the tower is unclear."
+  }
+]

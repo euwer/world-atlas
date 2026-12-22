@@ -1,0 +1,802 @@
+[
+  {
+    "id": "antathir",
+    "name": "Antathir",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "On the southern coast of Shurima, Antathir lies southeast of Zirima.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -19,
+      -41
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "aurma",
+    "name": "Aurma",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Aurma lies west of Kalamanda on the northern shore of Shurima.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -40,
+      -10.9
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "bloodcliffs",
+    "name": "Bloodcliffs",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The map shows Bloodcliffs east of the Immortal Bastion, near the northern coast.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      1.65,
+      12.6
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "cloudfield",
+    "name": "Cloudfield",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Cloudfield lies east of the Great City of Demacia and northeast of Terbisia.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -50.3,
+      11.3
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "everpeak",
+    "name": "Everpeak",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Riot marks Everpeak east of Meltridge and south of Old Bargate.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -46.6,
+      15.2
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "fallgren",
+    "name": "Fallgren",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Fallgren is a settlement on an island east of Vindor.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      30.75,
+      5.63
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "ironwater",
+    "name": "Ironwater",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Riot maps the settlement of Ironwater east of Trannit, across the water from Mudtown.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      18.9,
+      1.15
+    ],
+    "note": "The map names a settlement. The story of Ironwater Coves does not establish that the coves are here. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "kalamanda",
+    "name": "Kalamanda",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Kalamanda lies between Aurma and Urzeris on the northern coast of Shurima.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -36,
+      -12.55
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "kashuri",
+    "name": "Kashuri",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "The Ionian village of Kashuri lies east of Zhyunia.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      65.8,
+      17.4
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "killash-village",
+    "name": "Killash Village",
+    "kind": "city",
+    "region": "ixtal",
+    "aliases": [],
+    "summary": "Riot places Killash Village west of Ixaocan, near the western edge of the jungle.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      1.2,
+      -25.1
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "khworez",
+    "name": "Khworez",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Khworez lies northeast of the Immortal Bastion on the eastern side of Valoran.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -4.3,
+      20.5
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "kilgrove",
+    "name": "Kilgrove",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Kilgrove lies on the coast between Glorft and Rokrund.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -27.7,
+      3.25
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "kinkou-monastery",
+    "name": "Kinkou Monastery",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "The Kinkou Order guards the balance in Ionia. Its monastery lies northwest of the Placidium of Navori.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      34.15,
+      27.7
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "kumangra",
+    "name": "Kumangra",
+    "kind": "city",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Kumangra lies southeast of the twin cities, on the Shuriman side of the crossing.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      3.56,
+      -5.56
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "old-bargate",
+    "name": "Old Bargate",
+    "kind": "city",
+    "region": null,
+    "aliases": [],
+    "summary": "Riot marks this settlement just northeast of Everpeak.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -43.8,
+      17
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "palclyff",
+    "name": "Palclyff",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Palclyff lies on the southern coast of Demacia, west of Trevale.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -46.5,
+      1
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "ruug",
+    "name": "Ruug",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Ruug lies near the northern coast of Valoran, northwest of the Iron Pinnacle.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -10.92,
+      29.56
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "stonewall",
+    "name": "Stonewall",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Stonewall lies on a southward stretch of the coast west of Piltover.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -20.9,
+      -1
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "temple-jagged-knife",
+    "name": "Temple of the Jagged Knife",
+    "kind": "landmark",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Riot places the Temple of the Jagged Knife between Tuula and Raikkon in southern Ionia.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      57,
+      10.5
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "tereshni",
+    "name": "Tereshni",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "Riot’s map links Tereshni, on Shurima’s northern coast, to Noxian expansion.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -21.11,
+      -9
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "tevasa",
+    "name": "Tevasa",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "The Ionian village of Tevasa lies east of Weh’le and just north of Wuju.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      39.7,
+      21.5
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "the-drakkengate",
+    "name": "The Drakkengate",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The Drakkengate lies on the eastern coast of Valoran, north of Basilich.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      14.8,
+      15.92
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "the-iron-pinnacle",
+    "name": "The Iron Pinnacle",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The Iron Pinnacle is a settlement southeast of Ruug and north of Khworez.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -9,
+      26.5
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "trannit",
+    "name": "Trannit",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Trannit and Ironwater occupy the same peninsula. Trannit is the western settlement.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      16.33,
+      1.78
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "vaskasia",
+    "name": "Vaskasia",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Vaskasia lies south of the Great City of Demacia and north of Evenmoor.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -61.8,
+      8.4
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "vindor",
+    "name": "Vindor",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Riot marks Vindor on the eastern tip of a cape, across a narrow stretch of sea from Fallgren.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      25.2,
+      7.4
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "zhyunia",
+    "name": "Zhyunia",
+    "kind": "city",
+    "region": "ionia",
+    "aliases": [],
+    "summary": "Zhyunia is an Ionian village west of Kashuri.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location cards",
+        "url": "https://map.leagueoflegends.com/loc/content-panel-cards-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      59.6,
+      16.3
+    ],
+    "note": "The village has a separate entry from the province of Zhyun. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "the-city-of-gardens",
+    "name": "The City of Gardens",
+    "kind": "landmark",
+    "region": "shurima",
+    "aliases": [],
+    "summary": "The Rune Wars destroyed this city. Its ruins lie west of Marrowmark.",
+    "sources": [
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      },
+      {
+        "title": "Riot Games · Map location descriptions",
+        "url": "https://map.leagueoflegends.com/loc/content-panels-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -28.2,
+      -28.15
+    ],
+    "note": "This position is an estimate based on Riot’s Map of Runeterra."
+  }
+]

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+atlas/site/
+.env*
+.dev.vars*
+*.log
+*.blend*

@@ -1,0 +1,3078 @@
+[
+  {
+    "id": "demacia",
+    "name": "Demacia",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "Refugees from the Rune Wars found shelter among trees whose strange white stone could dampen magic. Their kingdom prizes duty, and the legacy of that fear still shapes its laws.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      },
+      {
+        "title": "Galio · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/galio/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -57,
+      14
+    ],
+    "note": "Riot places the kingdom south of the Freljord, in western Valoran. The marker stands for the region."
+  },
+  {
+    "id": "freljord",
+    "name": "The Freljord",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Freljord",
+      "Vorrijaard"
+    ],
+    "summary": "Winter binds much of northern Valoran in ice. Ashe gathers allies under the Avarosan banner while the Winter’s Claw takes to the seas and the Frostguard keeps watch over a buried threat.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Volibear · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/volibear/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -39,
+      35
+    ],
+    "note": "The region overview places Demacia to the south and the Noxian frontier to the east."
+  },
+  {
+    "id": "noxus",
+    "name": "Noxus",
+    "kind": "region",
+    "region": null,
+    "aliases": [],
+    "summary": "The empire grew outward from an ancient stronghold. A talented soldier, mage or artisan can win influence in Noxus, even as the old families compete to hold on to theirs.",
+    "sources": [
+      {
+        "title": "Noxus · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/noxus/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -12,
+      19
+    ],
+    "note": "An indicative center in Valoran. The empire also holds territory across the sea."
+  },
+  {
+    "id": "piltover",
+    "name": "Piltover",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "City of Progress"
+    ],
+    "summary": "Ships crowd the sea gates below this clifftop city. The fortunes made on those cargoes pay for soaring bridges, elaborate clan holdings and experiments in hextech.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Arcane · Season One, Fortiche",
+        "url": "https://forticheprod.com/portfolio/arcane-season-1/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "interpretation",
+    "point": [
+      1,
+      0.8
+    ],
+    "note": "Piltover rises above Zaun on cliffs overlooking the ocean. The cityscape follows the skyline in Arcane. Street alignments and the exact positions of buildings are interpretations."
+  },
+  {
+    "id": "zaun",
+    "name": "Zaun",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Undercity"
+    ],
+    "summary": "Light reaches the undercity through industrial haze and stained glass. In the canyons beneath Piltover, inventors find a market for dangerous ideas and residents live with the waste from the foundries.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      },
+      {
+        "title": "Riot Games · Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "interpretation",
+    "point": [
+      1,
+      0.8
+    ],
+    "note": "Riot maps the two cities at the same point. Zaun occupies the canyons below Piltover. Separate labels show their shared position."
+  },
+  {
+    "id": "great-city-of-demacia",
+    "name": "The Great City of Demacia",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [
+      "Great City of Demacia",
+      "Demacia City"
+    ],
+    "summary": "The royal seat grew from a refuge against sorcery. Behind its petricite walls, the noble houses gather to shape the kingdom’s future.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -62,
+      11
+    ],
+    "note": "The capital lies in the western part of the kingdom. The marker is schematic."
+  },
+  {
+    "id": "high-silvermere",
+    "name": "High Silvermere",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [
+      "City of Raptors"
+    ],
+    "summary": "Garen and Lux grew up in these rocky highlands, where silverwing raptors make their home.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      },
+      {
+        "title": "Lux · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lux/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -65,
+      20
+    ],
+    "note": "The region gallery identifies a city in the northwest highlands."
+  },
+  {
+    "id": "uwendale",
+    "name": "Uwendale",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "In Quinn’s home town, farmers and hunters share their surroundings with dangerous wyverns.",
+    "sources": [
+      {
+        "title": "Quinn · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/quinn/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -53,
+      23
+    ],
+    "note": "Quinn’s biography places the mountain settlement in northeastern Demacia."
+  },
+  {
+    "id": "fossbarrow",
+    "name": "Fossbarrow",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "This town bears the name of Fossian Crownguard. Its people once endured a demon that preyed on their nightmares.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -68,
+      19
+    ],
+    "note": "The town’s map entry places it near High Silvermere in the northwest."
+  },
+  {
+    "id": "grand-plaza-of-demacia",
+    "name": "Grand Plaza of Demacia City",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "Grand Plaza"
+    ],
+    "summary": "When Demacia appoints a ruler, the crowds in this square greet the choice with a roar.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery identifies the plaza in the capital but gives no street plan."
+  },
+  {
+    "id": "citadel-of-dawn",
+    "name": "Citadel of Dawn",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "The Citadel of Dawn served as the royal palace of King Jarvan III.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      },
+      {
+        "title": "Fragile Legacies",
+        "url": "https://universe.leagueoflegends.com/en_US/story/fragile-legacies/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery names the palace of Jarvan III. Its exact position is left open."
+  },
+  {
+    "id": "hall-of-valor",
+    "name": "Hall of Valor",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "The fallen of Demacia’s armies are remembered here. The hall also figures in Garen’s rise through the military.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      },
+      {
+        "title": "Garen · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/garen/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery identifies the memorial and Garen’s biography places the hall in the capital."
+  },
+  {
+    "id": "temple-of-the-lightbringers",
+    "name": "Temple of the Lightbringers",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "This temple appears alongside the palace and the Hall of Valor in Riot’s portrait of Demacian architecture.",
+    "sources": [
+      {
+        "title": "Demacia · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/demacia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery gives the name without a precise site."
+  },
+  {
+    "id": "frostguard-citadel",
+    "name": "The Frostguard Citadel",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [
+      "Frostguard Citadel"
+    ],
+    "summary": "Lissandra receives her priests deep within this fortress. Its vaults hold records of Freljordian history, and its defenses face down into the Howling Abyss.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -27,
+      44
+    ],
+    "note": "Riot places the fortress in the far north, overlooking the Howling Abyss."
+  },
+  {
+    "id": "howling-abyss",
+    "name": "Howling Abyss",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "The Frostguard built great barricades into the walls of this chasm. Far below them, the Watchers lie frozen beneath the ice.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -25,
+      43
+    ],
+    "note": "The chasm is directly beneath the Citadel. The slight offset keeps both sites visible."
+  },
+  {
+    "id": "glaserport",
+    "name": "Glaserport",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Wolfships lie chained in this sheltered natural harbor when the ice closes in.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -71,
+      29
+    ],
+    "note": "A western coastal settlement in the map and regional gallery."
+  },
+  {
+    "id": "frostheld",
+    "name": "Frostheld",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "This glacial harbor once served as a capital for the Avarosan tribes.",
+    "sources": [
+      {
+        "title": "Braum · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/braum/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -64,
+      25
+    ],
+    "note": "Riot’s map places the harbor toward the southwestern coast of the Freljord."
+  },
+  {
+    "id": "rakelstake",
+    "name": "Rakelstake",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "A statue of Avarosa stands over the pilgrimage site where Ashe and Tryndamere bound themselves by oath.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Braum · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/braum/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -50,
+      29
+    ],
+    "note": "The map and region gallery identify this shrine in the southern Freljord."
+  },
+  {
+    "id": "hearth-home",
+    "name": "Hearth-Home",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [
+      "Hearth Home"
+    ],
+    "summary": "Under a dormant volcano, Ornn works in a forge carved from lava caverns. The Hearthblood once gathered on the slopes to learn from his craft.",
+    "sources": [
+      {
+        "title": "Ornn · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ornn/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Ornn’s biography names the volcano. The account itself stresses the difficulty of finding his forge."
+  },
+  {
+    "id": "immortal-bastion",
+    "name": "The Immortal Bastion",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [
+      "Immortal Bastion"
+    ],
+    "summary": "The Noxian capital rose around Mordekaiser’s old fortress. Centuries of rebuilding left entire streets below ground.",
+    "sources": [
+      {
+        "title": "Noxus · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/noxus/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Mordekaiser · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/mordekaiser/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -13,
+      14
+    ],
+    "note": "The fortress marks the historic center of the capital, south of the regional label."
+  },
+  {
+    "id": "basilich",
+    "name": "Basilich",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Darius and Draven survived their childhood on the streets of this port. Years later, Darius put down a revolt in his own home city.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Darius · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/darius/"
+      },
+      {
+        "title": "Draven · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/draven/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      13,
+      8
+    ],
+    "note": "Riot’s map places the port on the eastern side of Valoran."
+  },
+  {
+    "id": "delverhold",
+    "name": "The Delverhold",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [
+      "Delverhold"
+    ],
+    "summary": "Miners beneath this mountain fortress supply Noxus with iron and gold.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "The Principles of Strength",
+        "url": "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -26,
+      29
+    ],
+    "note": "Riot places it near the snowy northwestern frontier of Noxus."
+  },
+  {
+    "id": "trevale",
+    "name": "Trevale",
+    "kind": "district",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The farms of Riven’s birthplace cling to rocky slopes. A scattered group of villages makes up the community.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riven · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/riven/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -37,
+      4
+    ],
+    "note": "Riot describes several villages in the western reaches of Noxus. The marker represents the farming area."
+  },
+  {
+    "id": "sun-gates",
+    "name": "Sun Gates",
+    "kind": "district",
+    "region": "piltover",
+    "aliases": [
+      "The Sun Gates",
+      "Sun Gate"
+    ],
+    "summary": "These immense sea gates let cargo ships pass between the waters on either side of the isthmus. Trade through them made Piltover wealthy, and Seraphine grew up hearing the sailors’ songs.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      },
+      {
+        "title": "Seraphine · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/seraphine/"
+      },
+      {
+        "title": "Janna · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/janna/"
+      },
+      {
+        "title": "Progress Day · Riot Games",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      },
+      {
+        "title": "Renata Glasc · Riot Games",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/renataglasc/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "interpretation",
+    "point": [
+      1,
+      -1.04
+    ],
+    "note": "Ships pass through the Sun Gates on a canal cut through the isthmus between Valoran and Shurima. The scale of this view is interpretive."
+  },
+  {
+    "id": "piltover-academy",
+    "name": "Piltover Academy",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "The Academy is a center of science in Piltover. Viktor and Jayce worked there to bring magic into the hands of ordinary people through hextech.",
+    "sources": [
+      {
+        "title": "Viktor · Riot Games",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/viktor/"
+      },
+      {
+        "title": "Arcane · Netflix",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-1-recap"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Viktor’s biography names the Academy. Its precise position within Piltover is unspecified."
+  },
+  {
+    "id": "promenade",
+    "name": "Promenade",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [
+      "Promenade Level"
+    ],
+    "summary": "At the top of Zaun, wealthy shoppers dine and trade within sight of Piltover’s lower districts.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      },
+      {
+        "title": "Ekko · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ekko/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery fixes its vertical position. There is no separate world-scale location."
+  },
+  {
+    "id": "entresol",
+    "name": "Entresol",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [
+      "Entresol Level"
+    ],
+    "summary": "Seraphine brought a floating stage down to this level and found an audience that spanned both cities.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      },
+      {
+        "title": "Seraphine · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/seraphine/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery and Seraphine’s biography identify this level between the cities."
+  },
+  {
+    "id": "sump",
+    "name": "The Sump",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [
+      "Sump",
+      "Sump Level"
+    ],
+    "summary": "The lower reaches of Zaun trap toxic runoff from the industries above. Under the haze, children like Ekko still find room to explore.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      },
+      {
+        "title": "Ekko · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ekko/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The region gallery and Ekko’s biography identify the Sump as a lower level of Zaun."
+  },
+  {
+    "id": "ecliptic-vaults",
+    "name": "Ecliptic Vaults",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [
+      "The Ecliptic Vaults"
+    ],
+    "summary": "For all the protection around this bank, Jinx announced her plans to rob it on its own walls. The confrontation with Vi left the vaults in ruins.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      },
+      {
+        "title": "Jinx · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jinx/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The region gallery depicts the bank. Jinx’s biography describes a later confrontation there."
+  },
+  {
+    "id": "piltover-treasury",
+    "name": "Piltover Treasury",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "The entrance to the city treasury opens onto Sidereal Avenue.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Two gallery captions identify the treasury and its street. The gallery names the Ecliptic Vaults separately."
+  },
+  {
+    "id": "sidereal-avenue",
+    "name": "Sidereal Avenue",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "A walk along this avenue brings visitors to the entrance of the Piltover Treasury.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery identifies the street. Its route through the city is unspecified."
+  },
+  {
+    "id": "bluewind-court",
+    "name": "Bluewind Court",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "Clan Ferros secured its standing at Bluewind Court with the proceeds of its work in Zaun.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      },
+      {
+        "title": "Camille · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/camille/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery names the court and Camille’s biography describes its social importance."
+  },
+  {
+    "id": "horological-institute",
+    "name": "Horological Institute",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "The institute’s workshop shows how far a patron’s wealth can take a hextech researcher in Piltover.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "A regional gallery caption identifies a workshop at the institute."
+  },
+  {
+    "id": "commercia-halls",
+    "name": "Commercia Halls",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "Sealed messages race between these halls through a network of vacuum tubes.",
+    "sources": [
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Hextech gallery describes the connections between the halls. There are several buildings."
+  },
+  {
+    "id": "university-of-piltover",
+    "name": "University of Piltover",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "Singed won recognition here for his work in the natural sciences.",
+    "sources": [
+      {
+        "title": "Singed · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/singed/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Singed’s biography uses this name. The relationship to Piltover Academy remains unclear."
+  },
+  {
+    "id": "yordle-academy",
+    "name": "Yordle Academy",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "An invitation to show his inventions to the professors here gave Ziggs a chance to demonstrate just how explosive his research could be.",
+    "sources": [
+      {
+        "title": "Ziggs · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ziggs/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Ziggs’s biography explicitly places this academy in Piltover."
+  },
+  {
+    "id": "count-meis-menagerie",
+    "name": "Count Mei’s Menagerie",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "On Progress Day, Jinx turned Count Mei’s collection of exotic animals loose in the streets.",
+    "sources": [
+      {
+        "title": "Jinx · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jinx/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Jinx’s biography identifies the collection in a Piltover incident, without a precise address."
+  },
+  {
+    "id": "oshra-va-zaun",
+    "name": "Oshra Va’Zaun",
+    "kind": "city",
+    "region": "zaun",
+    "aliases": [
+      "Oshra Va'Zaun"
+    ],
+    "summary": "Sailors in this ancient port prayed to Janna for calm seas. The name shortened to Zaun as the centuries passed.",
+    "sources": [
+      {
+        "title": "Janna · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/janna/"
+      },
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "A historical name for the predecessor of Zaun. The modern city shares the site after extensive changes to the land."
+  },
+  {
+    "id": "river-pilt",
+    "name": "River Pilt",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Pilt"
+    ],
+    "summary": "Entire riverside districts sank when work on a shipping canal destabilized Zaun. Janna’s followers tell how she held back the flood with walls of air.",
+    "sources": [
+      {
+        "title": "Janna · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/janna/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography connects the river to historical Zaun. Its course through today’s cities is unclear."
+  },
+  {
+    "id": "college-of-techmaturgy",
+    "name": "College of Techmaturgy",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "One of Zaun’s towers reaches so high that it rises into Piltover. It belongs to the College of Techmaturgy.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery identifies the tower and the city above it."
+  },
+  {
+    "id": "breather-station",
+    "name": "Breather Station",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "Visitors to Shimmer Bar enter through this station before descending to the bar below.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The caption in Visions of Zaun identifies the station and its relationship to the bar."
+  },
+  {
+    "id": "shimmer-bar",
+    "name": "Shimmer Bar",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "The entrance to this underground bar runs through Breather Station.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery places the bar below Breather Station."
+  },
+  {
+    "id": "boundary-markets",
+    "name": "Boundary Markets",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "Traders set up where the upper and lower cities meet. The young Vi grew up making trouble for the shopkeepers here.",
+    "sources": [
+      {
+        "title": "Zaun · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/zaun/"
+      },
+      {
+        "title": "Vi · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/vi/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The regional gallery and Vi’s biography identify a shared trading area at the border with Piltover."
+  },
+  {
+    "id": "black-lanes",
+    "name": "Black Lanes",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [
+      "The Black Lanes"
+    ],
+    "summary": "Vi once roamed the colorful bazaars of these streets and caught rides on the conveyors that climbed to Piltover.",
+    "sources": [
+      {
+        "title": "Vi · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/vi/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Vi’s biography identifies these bazaars in her account of growing up in Zaun."
+  },
+  {
+    "id": "hope-house",
+    "name": "Hope House",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "Vi spent part of her childhood in this crumbling orphanage in the undercity.",
+    "sources": [
+      {
+        "title": "Vi · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/vi/"
+      },
+      {
+        "title": "City of Iron and Glass",
+        "url": "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The full biography names Hope House. Its place in Vi’s revised childhood story is uncertain."
+  },
+  {
+    "id": "old-hungry",
+    "name": "Old Hungry",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "The Lost Children celebrated Ekko’s name day with a climb up this ancient clocktower. He brought a device he had yet to test.",
+    "sources": [
+      {
+        "title": "Ekko · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ekko/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Ekko’s biography links the tower to the Lost Children of Zaun."
+  },
+  {
+    "id": "osweld-asylum",
+    "name": "Osweld Asylum",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "A chem-baron sent an enforcer to this notorious asylum as punishment. Its brutal treatments helped create Dr. Mundo.",
+    "sources": [
+      {
+        "title": "Dr. Mundo · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/drmundo/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Dr. Mundo’s biography identifies the asylum and the chem-baron’s role."
+  },
+  {
+    "id": "dredge",
+    "name": "The Dredge",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Dredge"
+    ],
+    "summary": "Beneath Zaun, prisoners toiled in a mine under Baron Voss. Among them was Urgot, once an executioner for Noxus.",
+    "sources": [
+      {
+        "title": "Urgot · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/urgot/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Urgot’s biography explicitly places the prison mine deep below Zaun."
+  },
+  {
+    "id": "returning-pool",
+    "name": "Returning Pool",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "When people in the Sump skipped stones on this pool, something skipped them back. The stories eventually attracted the attention of chemtech researchers.",
+    "sources": [
+      {
+        "title": "Zac · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zac/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Zac’s biography locates this pool in the Sump."
+  },
+  {
+    "id": "entresol-markets",
+    "name": "Entresol Markets",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "Zeri was walking through these markets when underground excavations shook the neighborhood. The people she fought for later supplied the parts for her rifle.",
+    "sources": [
+      {
+        "title": "Zeri · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/zeri/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Zeri’s biography identifies the markets within the Entresol."
+  },
+  {
+    "id": "ghulfrost",
+    "name": "Ghulfrost",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "At the end of her mother’s maps, Ashe found a simple cairn. Beneath its stones lay a bow of True Ice.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Ashe · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ashe/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -46,
+      35
+    ],
+    "note": "Riot places these ruins inland. The legendary Throne of Avarosa was the object of the search."
+  },
+  {
+    "id": "ornnkaal-rocks",
+    "name": "Ornnkaal Rocks",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Grazing land and good fishing draw tribes to this sacred stretch of coast. Ashe and Sejuani once hunted together here in summer.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Ashe · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ashe/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -45,
+      42
+    ],
+    "note": "A coastal gathering place on the northern side of the Freljord."
+  },
+  {
+    "id": "ryganns-reach",
+    "name": "Rygann’s Reach",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [
+      "Rygann's Reach"
+    ],
+    "summary": "The healer’s son Kegan Rodhe grew up on the edge of this coastal community. After his mother died, he burned the village and fled.",
+    "sources": [
+      {
+        "title": "Brand · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/brand/"
+      },
+      {
+        "title": "From The Ashes",
+        "url": "https://universe.leagueoflegends.com/en_US/story/from-the-ashes/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -69,
+      26
+    ],
+    "note": "A former settlement on the western coast. The marker refers to its ruins."
+  },
+  {
+    "id": "valars-hollow",
+    "name": "Valar’s Hollow",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [
+      "Valar's Hollow"
+    ],
+    "summary": "Merchants wintered here before setting off north. A caravan and three musicians from the settlement once traveled to Rygann’s Reach for a celebration.",
+    "sources": [
+      {
+        "title": "From The Ashes",
+        "url": "https://universe.leagueoflegends.com/en_US/story/from-the-ashes/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "From the Ashes places it southwest of Rygann’s Reach. Riot’s map shows it to the southeast. The direction remains unresolved."
+  },
+  {
+    "id": "yetis-vigil",
+    "name": "Yeti’s Vigil",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [
+      "Yeti's Vigil"
+    ],
+    "summary": "The remains of a lost yeti civilization mark the place where Nunu and Willump’s friendship began.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Nunu & Willump · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/nunu/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -34,
+      44
+    ],
+    "note": "The map locates the ruins in the far north, west of the Frostguard Citadel."
+  },
+  {
+    "id": "foundling-village",
+    "name": "Foundling Village",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Near their citadel, the Frostguard give shelter to children orphaned by the cold.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -30,
+      45
+    ],
+    "note": "The settlement is associated with the citadel in the far north."
+  },
+  {
+    "id": "naljaag",
+    "name": "Naljaäg",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [
+      "Naljaag"
+    ],
+    "summary": "Nunu followed a song to this abandoned mill village under a frozen waterfall. Willump knew a yeti name for the place that meant stone.",
+    "sources": [
+      {
+        "title": "Stone Cold",
+        "url": "https://universe.leagueoflegends.com/en_US/story/nunu-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -33,
+      37
+    ],
+    "note": "Riot places the village south of the old yeti ruins. Its original name is lost."
+  },
+  {
+    "id": "vathcaer",
+    "name": "Vathcaer",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Grena led the village where her daughter Ashe grew up. The Ice Children later destroyed it.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Ashe · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/ashe/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -42,
+      40
+    ],
+    "note": "A historical Avarosan settlement near the summer hunting grounds in the north."
+  },
+  {
+    "id": "village-of-the-ice-children",
+    "name": "Village of the Ice Children",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "The Ice Children herded animals and fought the neighboring Avarosans from this village.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -43,
+      37
+    ],
+    "note": "The map identifies this community south of Vathcaer."
+  },
+  {
+    "id": "quchar",
+    "name": "Quchar",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Here lived the Ebrataal, a Hearthbound community among the first to recognize Ashe as leader of the Avarosans.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -49,
+      41
+    ],
+    "note": "A settlement west of the childhood hunting grounds at Ornnkaal Rocks."
+  },
+  {
+    "id": "yadulsk",
+    "name": "Yadulsk",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Under Kalkia, the Winter’s Claw made a temporary home on this coast. The tribe often built winter shelters from its own ships.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -48,
+      43
+    ],
+    "note": "Riot describes a seasonal settlement. Its current occupation is uncertain."
+  },
+  {
+    "id": "aamu",
+    "name": "Aamu",
+    "kind": "city",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Aurora grew up in this secluded village of the Bryni. The spirits most of her neighbors could never see became the subject of her earliest studies.",
+    "sources": [
+      {
+        "title": "Aurora · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/aurora/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography identifies a Freljordian home village without a route to it."
+  },
+  {
+    "id": "lokfar",
+    "name": "Lokfar",
+    "kind": "district",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "The warriors of Olaf’s home peninsula dread a quiet death in old age. A frost serpent once preyed on sailors and ships off its coast.",
+    "sources": [
+      {
+        "title": "Olaf · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/olaf/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Olaf’s biography identifies a peninsula without locating its coastline precisely."
+  },
+  {
+    "id": "scouring-plain",
+    "name": "Scouring Plain",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Locals say the standing stones scattered across the plain are all that remains of an ancient army caught in a legendary snowstorm.",
+    "sources": [
+      {
+        "title": "Anivia · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/anivia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Anivia’s biography presents this origin as a local tradition."
+  },
+  {
+    "id": "five-fjords",
+    "name": "Five Fjords",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Freljordian sagas credit a single sweep of the Volibear’s claws with carving these five inlets.",
+    "sources": [
+      {
+        "title": "Volibear · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/volibear/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The sagas describe their creation without establishing individual locations."
+  },
+  {
+    "id": "wyrmback-mountains",
+    "name": "Wyrmback Mountains",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "According to the sagas, the body of Rhond, the magma serpent slain by the Volibear, became this mountain range.",
+    "sources": [
+      {
+        "title": "Volibear · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/volibear/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography recounts a creation legend without tracing the range."
+  },
+  {
+    "id": "frosthorn-peak",
+    "name": "Frosthorn Peak",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "In a song shared with Nunu, the fortress on the peak and the crypts below it have fallen silent.",
+    "sources": [
+      {
+        "title": "Frozen Hearts",
+        "url": "https://universe.leagueoflegends.com/en_US/story/frozen-hearts/"
+      },
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story locates a fortress at the peak and the gallery places Iceborn vaults beneath it."
+  },
+  {
+    "id": "vaults-of-the-iceborn",
+    "name": "Vaults of the Iceborn",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Beneath Frosthorn Peak lie the crypts remembered in the songs Nunu learned from his mother.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      },
+      {
+        "title": "Frozen Hearts",
+        "url": "https://universe.leagueoflegends.com/en_US/story/frozen-hearts/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The name comes from the region gallery. The story places crypts at the same peak."
+  },
+  {
+    "id": "fortress-of-the-iceborn",
+    "name": "Fortress of the Iceborn",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "The Freljord’s ruins include a stronghold that once belonged to the Iceborn.",
+    "sources": [
+      {
+        "title": "The Freljord · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/freljord/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The gallery names the ruin. Its possible identity with the fortress at Frosthorn Peak remains uncertain."
+  },
+  {
+    "id": "bridge-of-sorrows",
+    "name": "Bridge of Sorrows",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [
+      "Proving Grounds",
+      "Murder Bridge",
+      "Citadel Bridge",
+      "Howling Arch"
+    ],
+    "summary": "Thousands of Iceborn died on this crossing high above the Howling Abyss. The Frostguard’s name for the bridge remembers those deaths.",
+    "sources": [
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story identifies all five names for the same bridge across the chasm."
+  },
+  {
+    "id": "bridge-of-shadow",
+    "name": "Bridge of Shadow",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Even the long days of midsummer bring no direct sunlight to this bridge in the Howling Abyss.",
+    "sources": [
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Frostguard expedition reaches this span below the Bridge of Sorrows."
+  },
+  {
+    "id": "bridge-of-the-lost",
+    "name": "Bridge of the Lost",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Deep in the Howling Abyss, black growths like tangled thorns cover this crossing despite the killing cold.",
+    "sources": [
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The descent places the bridge below the Bridge of Shadow."
+  },
+  {
+    "id": "hall-of-the-nine",
+    "name": "Hall of the Nine",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Nine great pillars stand in a circle deep in the ice. The Frostguard believe their ancient magic restrains something beneath them.",
+    "sources": [
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The hall lies below the Bridge of the Lost in the Howling Abyss."
+  },
+  {
+    "id": "valley-of-spines",
+    "name": "Valley of Spines",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "Sigvar Half-Quiver held off the Mourncrow tribe here until reinforcements arrived from the citadel.",
+    "sources": [
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story recalls a battle but gives no route to the valley."
+  },
+  {
+    "id": "great-pinnacle",
+    "name": "Great Pinnacle",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "At this landing place, Frostguard warriors selected Sigvar and six other young children from the arriving ships.",
+    "sources": [
+      {
+        "title": "The Eye in the Abyss",
+        "url": "https://universe.leagueoflegends.com/en_US/story/the-eye-in-the-abyss/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Sigvar recalls the landing without indicating a permanent settlement."
+  },
+  {
+    "id": "winterspike",
+    "name": "Winterspike Mountains",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [
+      "Winterspike"
+    ],
+    "summary": "Udyr reached a frozen lake on the eastern slopes of Winterspike. In Darius’s campaign, the fires of the Winter’s Claw burned among the mountain trees.",
+    "sources": [
+      {
+        "title": "A Walk with the Voices",
+        "url": "https://universe.leagueoflegends.com/en_US/story/udyr-color-story/"
+      },
+      {
+        "title": "The Winterspike Road",
+        "url": "https://universe.leagueoflegends.com/en_US/story/darius-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The mountain slopes feature in accounts on both sides of the Noxian frontier. The extent of the range is unclear."
+  },
+  {
+    "id": "white-hills",
+    "name": "White Hills",
+    "kind": "landmark",
+    "region": "freljord",
+    "aliases": [],
+    "summary": "A dispute over managing lands west of these hills tested Tryndamere’s patience at an Avarosan council.",
+    "sources": [
+      {
+        "title": "A Smoldering Coal",
+        "url": "https://universe.leagueoflegends.com/en_US/story/tryndamere-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The account locates a discussion area in relation to the hills, without a larger geographic anchor."
+  },
+  {
+    "id": "wrenwall",
+    "name": "Wrenwall",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Shyvana carried a wounded prince to the old castle here. When Yvva followed, Jarvan gathered the locals behind the walls and the two dragons fought overhead.",
+    "sources": [
+      {
+        "title": "Shyvana · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/shyvana/"
+      },
+      {
+        "title": "Jarvan IV · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jarvaniv/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -49,
+      6
+    ],
+    "note": "Both biographies call Wrenwall a border outpost. The map places it southeast of the capital."
+  },
+  {
+    "id": "gates-of-mourning",
+    "name": "Gates of Mourning",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Diadoro once held the gates for a day against the Trifarian Legion. The fighting here also claimed the life of Lord Barrett Buvelle.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Fragile Legacies",
+        "url": "https://universe.leagueoflegends.com/en_US/story/fragile-legacies/"
+      },
+      {
+        "title": "Sona · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sona/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -44,
+      5
+    ],
+    "note": "The map places the battle site on the southeastern approaches to Demacia. Control of the gates changed during the fighting."
+  },
+  {
+    "id": "graygate",
+    "name": "The Graygate",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "Graygate"
+    ],
+    "summary": "Despite its name, this vast border fortress gleams white. Cithria and her fellow soldiers met the envoy from the Arbormark here.",
+    "sources": [
+      {
+        "title": "Turmoil",
+        "url": "https://universe.leagueoflegends.com/en_US/story/turmoil/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -47,
+      18
+    ],
+    "note": "Turmoil explicitly places the gate on Demacia’s northeastern border."
+  },
+  {
+    "id": "meltridge",
+    "name": "Meltridge",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "A ship from this white-walled river town can carry travelers all the way to the capital. Cithria came here while escorting the envoy Arjen.",
+    "sources": [
+      {
+        "title": "Turmoil",
+        "url": "https://universe.leagueoflegends.com/en_US/story/turmoil/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -49,
+      19
+    ],
+    "note": "Turmoil puts the town a three-hour march northwest of the Graygate."
+  },
+  {
+    "id": "terbisia",
+    "name": "Terbisia",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "An earthquake at daybreak brought down walls of granite and Demacian oak. Lux rode through the ruins to help survivors.",
+    "sources": [
+      {
+        "title": "Last Light",
+        "url": "https://universe.leagueoflegends.com/en_US/story/lux-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -52,
+      11
+    ],
+    "note": "The story locates the disaster here. The map puts the settlement east of Demacia City."
+  },
+  {
+    "id": "evenmoor",
+    "name": "Evenmoor",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "With an argoth swarm closing on the village, Jarvan proposed hiding a small band of knights inside to strike at its queen.",
+    "sources": [
+      {
+        "title": "Ivory, Ebony, Jasper",
+        "url": "https://universe.leagueoflegends.com/en_US/story/jarvaniv-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -58,
+      6
+    ],
+    "note": "The story identifies a village. The map places it south of the capital."
+  },
+  {
+    "id": "dawnhold",
+    "name": "Dawnhold",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Demacian stories remember Varya’s charge aboard the enemy ships at Dawnhold and the fires that spread through the fleet.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Last Light",
+        "url": "https://universe.leagueoflegends.com/en_US/story/lux-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -67,
+      11
+    ],
+    "note": "A settlement on the western side of the kingdom. The account describes fighting aboard ships."
+  },
+  {
+    "id": "edessa",
+    "name": "Edessa",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Edessa was the first stop Lux named on her journey north from the capital to her family home.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -63,
+      12.8
+    ],
+    "note": "The itinerary begins here before Pinara. The exact length of each stage is unknown. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "pinara",
+    "name": "Pinara",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Lux passed through Pinara on the road from Edessa to Lissus during her journey into the northwestern marches.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -63.3,
+      14.4
+    ],
+    "note": "The travel account establishes the order of the towns. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "lissus",
+    "name": "Lissus",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Traveling north, Lux reached Lissus after Pinara and continued toward Velorus.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -63.6,
+      16.3
+    ],
+    "note": "Riot places the stop on the route to High Silvermere. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "velorus",
+    "name": "Velorus",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "For Lux, Velorus was the final stop before reaching High Silvermere and spending a night with her family.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -64.1,
+      18
+    ],
+    "note": "The story gives a route through northwestern Demacia. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "knights-rock",
+    "name": "Knight’s Rock",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "Knight's Rock"
+    ],
+    "summary": "The Crownguard family home stands at the foot of this rock in High Silvermere.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The account locates the rock within the highland city."
+  },
+  {
+    "id": "serpentrion",
+    "name": "Serpentrion",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "River Serpentrion"
+    ],
+    "summary": "Fossbarrow stands on the banks of this powerful river. Its waters run down from the mountains to the western coast.",
+    "sources": [
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story gives landmarks along the river. A point would poorly represent its course."
+  },
+  {
+    "id": "jandelle",
+    "name": "Jandelle",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "To two traveling performers dreaming of raising a child, Jandelle seemed the perfect town to settle in. A Demacian hero named Sabator also came from here.",
+    "sources": [
+      {
+        "title": "A Good Death",
+        "url": "https://universe.leagueoflegends.com/en_US/story/kindred-good-death-story/"
+      },
+      {
+        "title": "For Demacia",
+        "url": "https://universe.leagueoflegends.com/en_US/story/for-demacia/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -57,
+      12
+    ],
+    "note": "The two accounts describe the town and its connections to Demacia."
+  },
+  {
+    "id": "needlebrook",
+    "name": "Needlebrook",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "For the traveling actors of the Orphellum Mechanicals, Needlebrook promised an eager audience.",
+    "sources": [
+      {
+        "title": "A Good Death",
+        "url": "https://universe.leagueoflegends.com/en_US/story/kindred-good-death-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -54,
+      5
+    ],
+    "note": "The map places the destination toward southern Demacia."
+  },
+  {
+    "id": "golden-round",
+    "name": "Golden Round",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "The audience packed this theater when Magga arrived in Needlebrook after a terrifying encounter on the road.",
+    "sources": [
+      {
+        "title": "A Good Death",
+        "url": "https://universe.leagueoflegends.com/en_US/story/kindred-good-death-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story connects the performance to Needlebrook."
+  },
+  {
+    "id": "dregbourne",
+    "name": "Dregbourne",
+    "kind": "district",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Sylas found a rare connection with a young recruit named Happ when he learned they came from the same impoverished quarter.",
+    "sources": [
+      {
+        "title": "Sylas · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sylas/"
+      },
+      {
+        "title": "The Recruit",
+        "url": "https://universe.leagueoflegends.com/en_US/story/sylas-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography and the recruitment story together associate this district with the Great City."
+  },
+  {
+    "id": "memorial-road",
+    "name": "Memorial Road",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Pilgrims followed this road to the great stone figure of Galio. Lux went back under cover of darkness to speak to him.",
+    "sources": [
+      {
+        "title": "Flesh and Stone",
+        "url": "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
+      },
+      {
+        "title": "Galio · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/galio/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story places the road south of the city gates, outside the walls."
+  },
+  {
+    "id": "cloudwoods",
+    "name": "Cloudwoods",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Tall redbarks mark the skyline of the Cloudwoods. Lux considered hiding among them when she feared a search party might find her.",
+    "sources": [
+      {
+        "title": "Flesh and Stone",
+        "url": "https://universe.leagueoflegends.com/en_US/story/flesh-and-stone/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Lux sees the woods to the south after leaving the city. Their extent is uncertain."
+  },
+  {
+    "id": "silent-forest",
+    "name": "Silent Forest",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "One of Garen’s early campaigns took him into this forest to fight a cult.",
+    "sources": [
+      {
+        "title": "Garen · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/garen/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography links the forest to Garen’s service near the frontier without fixing its position."
+  },
+  {
+    "id": "whiterock",
+    "name": "Whiterock",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Garen fought beside the defenders of Whiterock. A glimpse into his memories reveals the triumph he felt there.",
+    "sources": [
+      {
+        "title": "Garen · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/garen/"
+      },
+      {
+        "title": "The Soldier and the Hag",
+        "url": "https://universe.leagueoflegends.com/en_US/story/garen-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Two accounts identify the battle. The nature of the defended site remains unclear."
+  },
+  {
+    "id": "greenfang-mountains",
+    "name": "Greenfang Mountains",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "Greenfangs"
+    ],
+    "summary": "In these mountains, the Arcane Fist bombarded a Demacian force with magic. Survivors returned with an extraordinary story about Galio.",
+    "sources": [
+      {
+        "title": "Galio · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/galio/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The battle appears in Demacian history. The source leaves the range’s political boundaries open."
+  },
+  {
+    "id": "storms-fang",
+    "name": "Storm’s Fang",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [
+      "Storm's Fang"
+    ],
+    "summary": "The grandfather of Lux and Garen saved King Jarvan II during the battle here.",
+    "sources": [
+      {
+        "title": "Lux · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/lux/"
+      },
+      {
+        "title": "What Once Sailed Free",
+        "url": "https://universe.leagueoflegends.com/en_US/story/whatoncesailedfree/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The battle is named in both sources without a precise location."
+  },
+  {
+    "id": "zeffira",
+    "name": "Zeffira",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "A Demacian canticle tells how Morgana shielded this city’s people as Kayle pursued their attackers.",
+    "sources": [
+      {
+        "title": "Canticle of the Winged Sisters",
+        "url": "https://universe.leagueoflegends.com/en_US/story/canticleofthewingedsisters/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The source is a poem about a battle in the past. The city’s present status is unknown."
+  },
+  {
+    "id": "goldweald",
+    "name": "Goldweald",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "A survivor’s story tells of people vanishing into the cornfields one after another until the village fell silent.",
+    "sources": [
+      {
+        "title": "Voices",
+        "url": "https://universe.leagueoflegends.com/en_US/story/fiddlesticks-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The witness places the events in a Demacian farming community. Its fate comes from that account."
+  },
+  {
+    "id": "amberfel",
+    "name": "Amberfel",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "When people began disappearing in Goldweald, a blacksmith tried to follow the old trade road to Amberfel to summon the guard.",
+    "sources": [
+      {
+        "title": "Voices",
+        "url": "https://universe.leagueoflegends.com/en_US/story/fiddlesticks-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The road links Amberfel with Goldweald. Its direction is unspecified."
+  },
+  {
+    "id": "brookhollow",
+    "name": "Brookhollow",
+    "kind": "city",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "In the story of Corvin Locke, the exorcist warns Evelynn away from Brookhollow before racing back onto its roughly paved streets.",
+    "sources": [
+      {
+        "title": "Locke · Universe biography data",
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/locke/index.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The biography names the settlement in Locke’s Demacian story without a map reference."
+  },
+  {
+    "id": "wyldwoods",
+    "name": "Wyldwoods",
+    "kind": "landmark",
+    "region": "demacia",
+    "aliases": [],
+    "summary": "Evelynn draws Locke’s attention to the edge of these woods while speaking to him in the guise of Vayne.",
+    "sources": [
+      {
+        "title": "Locke · Universe biography data",
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/locke/index.json"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story places the woods near Brookhollow. Its geography remains uncertain."
+  },
+  {
+    "id": "noxus-capital",
+    "name": "Noxian Capital",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The imperial capital grew around the Immortal Bastion. Its oldest neighborhoods sit among layers of streets from earlier ages.",
+    "sources": [
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Noxus · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/noxus/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The name is descriptive. Riot places the capital around the Immortal Bastion, whose marker also represents the city."
+  },
+  {
+    "id": "ironspike-mountains",
+    "name": "Ironspike Mountains",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The mineral wealth of these peaks drew armies to the Delverhold for generations. Its rulers became governors after the Noxian conquest.",
+    "sources": [
+      {
+        "title": "The Principles of Strength",
+        "url": "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+      },
+      {
+        "title": "Annie · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/annie/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The Delverhold lies in the range. Its full extent is uncertain."
+  },
+  {
+    "id": "shrine-of-the-wolf",
+    "name": "Shrine of the Wolf",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Pillars of dark stone support the open tiers of this tower beside the Immortal Bastion’s old southern defenses.",
+    "sources": [
+      {
+        "title": "The Principles of Strength",
+        "url": "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story locates the tower against the southern bulwarks."
+  },
+  {
+    "id": "stairs-of-triumph",
+    "name": "Stairs of Triumph",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Guards stood at every twelfth step as two envoys from the Delverhold climbed to seek an audience with the Trifarix.",
+    "sources": [
+      {
+        "title": "The Principles of Strength",
+        "url": "https://universe.leagueoflegends.com/en_US/story/trifarian-legion/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The envoys climb these stairs on their visit to the capital."
+  },
+  {
+    "id": "noxkraya-arena",
+    "name": "Noxkraya Arena",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The proclamation establishing the Trifarix also announced the return of public Reckonings to this arena.",
+    "sources": [
+      {
+        "title": "Proclamation of the Trifarix",
+        "url": "https://universe.leagueoflegends.com/en_US/story/proclamation-of-the-trifarix/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The proclamation gives the venue without a street location."
+  },
+  {
+    "id": "mortoraa",
+    "name": "Mortoraa",
+    "kind": "district",
+    "region": "noxus",
+    "aliases": [
+      "Iron Gate"
+    ],
+    "summary": "The wealth of this old district of the capital shows in the streets where Maura came to paint Vladimir’s portrait.",
+    "sources": [
+      {
+        "title": "Art is Life",
+        "url": "https://universe.leagueoflegends.com/en_US/story/art-is-life/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The account gives both the district name and its translation."
+  },
+  {
+    "id": "drugne",
+    "name": "Drugne",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "The earliest record of Kled comes from a battle in these dusty hills. Noxus later used Drugne as a base for campaigns farther north.",
+    "sources": [
+      {
+        "title": "Kled · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kled/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -22,
+      25
+    ],
+    "note": "Riot locates the site northwest of the capital."
+  },
+  {
+    "id": "dalamor-plain",
+    "name": "Dalamor Plain",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [
+      "Dalamor"
+    ],
+    "summary": "When his commander ordered a retreat on this plain, Darius killed the general and rallied the soldiers.",
+    "sources": [
+      {
+        "title": "Darius · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/darius/"
+      },
+      {
+        "title": "Kled · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kled/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Darius names the battlefield. Kled’s account connects the larger campaign area with Drugne."
+  },
+  {
+    "id": "hvardis",
+    "name": "Hvardis",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Sion once led a charge from this walled city against the Demacians. Years later, the empire sent him back to destroy Hvardis after it rebelled.",
+    "sources": [
+      {
+        "title": "Sion · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sion/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The city stood south of Sion’s campaign in the Argent Mountains. Its ruins have no precise anchor."
+  },
+  {
+    "id": "rokrund",
+    "name": "Rokrund",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Ambessa Medarda nearly died defending her ancestral home while pregnant with Mel. Her daughter would later remember the waters off its shores.",
+    "sources": [
+      {
+        "title": "Ambessa · Universe biography data",
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ambessa/index.json"
+      },
+      {
+        "title": "Mel · Universe biography data",
+        "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/mel/index.json"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -8,
+      4
+    ],
+    "note": "The map and Mel’s account place Rokrund along the coast."
+  },
+  {
+    "id": "rokrund-plains",
+    "name": "Rokrund Plains",
+    "kind": "landmark",
+    "region": "noxus",
+    "aliases": [
+      "Rokrund Plain"
+    ],
+    "summary": "A rebellion brought Samira and Captain Indari to these plains, where a fortress exploded as their unit approached.",
+    "sources": [
+      {
+        "title": "Samira · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/samira/"
+      },
+      {
+        "title": "The Black Powder Plot",
+        "url": "https://universe.leagueoflegends.com/en_US/story/swain-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Samira’s biography uses the plural. Swain’s story uses the singular."
+  },
+  {
+    "id": "qualthala",
+    "name": "Qualthala",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Samira received orders to raid a compound near Qualthala and recover a weapon said to threaten the empire.",
+    "sources": [
+      {
+        "title": "Daredevil Impulse",
+        "url": "https://universe.leagueoflegends.com/en_US/story/samira-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -13,
+      7
+    ],
+    "note": "The story identifies the nearby compound. The map places the settlement south of the capital."
+  },
+  {
+    "id": "drekan",
+    "name": "Drekan",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "Lyvia named Drekan as her home when she came to tell Vladimir what war had taken from her.",
+    "sources": [
+      {
+        "title": "Alone",
+        "url": "https://universe.leagueoflegends.com/en_US/story/vladimir-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      -15,
+      12
+    ],
+    "note": "Riot places the settlement near the capital."
+  },
+  {
+    "id": "krexor",
+    "name": "Krexor",
+    "kind": "city",
+    "region": "noxus",
+    "aliases": [],
+    "summary": "As a child in Krexor, Maura began her career as an artist by painting the animals on her mother’s farm.",
+    "sources": [
+      {
+        "title": "Art is Life",
+        "url": "https://universe.leagueoflegends.com/en_US/story/art-is-life/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "inferred",
+    "point": [
+      12,
+      5
+    ],
+    "note": "The story names a farm at Krexor, which the map places in eastern Valoran."
+  },
+  {
+    "id": "arbormark",
+    "name": "The Arbormark",
+    "kind": "region",
+    "region": null,
+    "aliases": [
+      "Arbormark"
+    ],
+    "summary": "The lord of this longtime ally of Demacia sent the envoy Arjen to speak with the royal court. His escort met him at the Graygate.",
+    "sources": [
+      {
+        "title": "Turmoil",
+        "url": "https://universe.leagueoflegends.com/en_US/story/turmoil/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Arjen enters Demacia through its northeastern frontier. That route alone cannot establish the extent of his homeland."
+  },
+  {
+    "id": "kalstead",
+    "name": "Kalstead",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [],
+    "summary": "Noxus sent Xin Zhao to fight at this coastal fortress. The mercy shown by Jarvan III after the battle changed the course of his life.",
+    "sources": [
+      {
+        "title": "Xin Zhao · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/xinzhao/"
+      },
+      {
+        "title": "What Once Sailed Free",
+        "url": "https://universe.leagueoflegends.com/en_US/story/whatoncesailedfree/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The accounts put this contested fortress west of Noxus near the Argent Mountains. Its sovereignty is left open."
+  },
+  {
+    "id": "argent-mountains",
+    "name": "Argent Mountains",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [],
+    "summary": "The rugged frontier beyond these mountains drew Prince Jarvan into conflict with Noxus. Sion had campaigned in the range generations earlier.",
+    "sources": [
+      {
+        "title": "Jarvan IV · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/jarvaniv/"
+      },
+      {
+        "title": "Sion · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/sion/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The range forms part of the borderlands between Demacian and Noxian campaigns. No single realm is assigned."
+  },
+  {
+    "id": "boleham",
+    "name": "Boleham",
+    "kind": "city",
+    "region": null,
+    "aliases": [],
+    "summary": "Villagers from Boleham sought out Veigar at his tower, only to find that a little flattery could steer a wizard’s ambitions.",
+    "sources": [
+      {
+        "title": "The True and Ghastly Tale of the Beast of Boleham Tower",
+        "url": "https://universe.leagueoflegends.com/en_US/story/veigar-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -35,
+      4.7
+    ],
+    "note": "The village lies in the borderlands around the Argent Mountains. Its allegiance is unclear. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "glorft",
+    "name": "Glorft",
+    "kind": "city",
+    "region": null,
+    "aliases": [],
+    "summary": "Word of an evil sorcerer reached Boleham through a villager’s cousin in Glorft. That rumor was enough to catch Veigar’s attention.",
+    "sources": [
+      {
+        "title": "The True and Ghastly Tale of the Beast of Boleham Tower",
+        "url": "https://universe.leagueoflegends.com/en_US/story/veigar-color-story/"
+      },
+      {
+        "title": "Map of Runeterra",
+        "url": "https://map.leagueoflegends.com/en_US/"
+      },
+      {
+        "title": "Riot Games · Map labels and positions",
+        "url": "https://map.leagueoflegends.com/loc/pins-en_us.json"
+      }
+    ],
+    "checked": "2026-12-22",
+    "placement": "inferred",
+    "point": [
+      -34.67,
+      2.89
+    ],
+    "note": "The story links the towns without establishing which state governs them. This position is an estimate based on Riot’s Map of Runeterra."
+  },
+  {
+    "id": "conquerors-sea",
+    "name": "Conqueror’s Sea",
+    "kind": "landmark",
+    "region": null,
+    "aliases": [
+      "Conqueror's Sea"
+    ],
+    "summary": "Kilam crossed these waters with Kayle and Morgana in search of a refuge where the land itself could protect them from magic.",
+    "sources": [
+      {
+        "title": "Kayle · Biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/kayle/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The voyage connects Targon and the region that became Demacia. No single coastal state is assigned."
+  },
+  {
+    "id": "hall-of-law",
+    "name": "Hall of Law",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "A gilded chamber lies at the heart of this building. Its deeper cells hold prisoners who need particularly close guarding.",
+    "sources": [
+      {
+        "title": "Interrogation 101",
+        "url": "https://universe.leagueoflegends.com/en_US/story/vi-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Vi visits the hall in Piltover after dawn."
+  },
+  {
+    "id": "incognia-plaza",
+    "name": "Incognia Plaza",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [
+      "Zindelo’s Incognium Runeterra"
+    ],
+    "summary": "On Progress Day, crowds gather around Zindelo’s silent latticework sphere. Its inventor vanished a year before Tamara visited the square.",
+    "sources": [
+      {
+        "title": "Progress Day",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      },
+      {
+        "title": "Piltover · Region",
+        "url": "https://universe.leagueoflegends.com/en_US/region/piltover/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Tamara reaches the plaza from Sidereal Avenue."
+  },
+  {
+    "id": "horologica-avenue",
+    "name": "Horologica Avenue",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "Tamara counted her steps along this busy avenue while exploring the city on Progress Day.",
+    "sources": [
+      {
+        "title": "Progress Day",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The account links this avenue with Glasswell Street."
+  },
+  {
+    "id": "glasswell-street",
+    "name": "Glasswell Street",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "Tamara passed along this street between Horologica Avenue and the Boulevard of a Hundred Taverns.",
+    "sources": [
+      {
+        "title": "Progress Day",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story establishes a walking route."
+  },
+  {
+    "id": "boulevard-of-a-hundred-taverns",
+    "name": "Boulevard of a Hundred Taverns",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "This winding boulevard leads travelers from Glasswell Street toward Sidereal Avenue.",
+    "sources": [
+      {
+        "title": "Progress Day",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story identifies the boulevard along Tamara’s route."
+  },
+  {
+    "id": "oblique-lane",
+    "name": "Oblique Lane",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "Tamara followed this lane toward Techmaturgy Bridge, keeping a careful count of her steps.",
+    "sources": [
+      {
+        "title": "Progress Day",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story gives a direction of travel within Piltover."
+  },
+  {
+    "id": "techmaturgy-bridge",
+    "name": "Techmaturgy Bridge",
+    "kind": "landmark",
+    "region": "piltover",
+    "aliases": [],
+    "summary": "The city opens up to view as travelers approach this crossing from Oblique Lane.",
+    "sources": [
+      {
+        "title": "Progress Day",
+        "url": "https://universe.leagueoflegends.com/en_US/story/piltover-progress-day/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Tamara’s route establishes the approach to the bridge."
+  },
+  {
+    "id": "rising-howl",
+    "name": "The Rising Howl",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [
+      "Rising Howl"
+    ],
+    "summary": "This great elevator carries passengers between levels of the city. Some blame its eerie cry on the wind, others on the ghost of a servant parted from his love.",
+    "sources": [
+      {
+        "title": "Ensemble",
+        "url": "https://universe.leagueoflegends.com/en_US/story/blitzcrank-color-story/"
+      },
+      {
+        "title": "City of Iron and Glass",
+        "url": "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The elevator spans multiple levels including the Promenade."
+  },
+  {
+    "id": "factorywood",
+    "name": "Factorywood",
+    "kind": "district",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "From high above the Factorywood, the children of Hope House could see rainbows in the industrial vapors.",
+    "sources": [
+      {
+        "title": "City of Iron and Glass",
+        "url": "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+      },
+      {
+        "title": "Protection",
+        "url": "https://universe.leagueoflegends.com/en_US/story/zac-color-story/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The tales place this industrial neighborhood in Zaun."
+  },
+  {
+    "id": "babettes-theatrical-emporium",
+    "name": "Babette’s Theatrical Emporium",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "A folded playbill led a group of Zaunite children on a journey to this brightly lit theater.",
+    "sources": [
+      {
+        "title": "City of Iron and Glass",
+        "url": "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "The story follows the children to the theater in Zaun."
+  },
+  {
+    "id": "bonscutt-pump-station",
+    "name": "Bonscutt Pump Station",
+    "kind": "landmark",
+    "region": "zaun",
+    "aliases": [],
+    "summary": "On the way to Babette’s theater, Nico hoped a shortcut would bring the children out just behind this station.",
+    "sources": [
+      {
+        "title": "City of Iron and Glass",
+        "url": "https://universe.leagueoflegends.com/en_US/story/zaun-cityironglass/"
+      }
+    ],
+    "checked": "2026-12-21",
+    "placement": "unknown",
+    "point": null,
+    "note": "Nico’s directions are tentative. The station has no precise location."
+  }
+]

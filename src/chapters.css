@@ -1,0 +1,146 @@
+/* Chapter paintings are editorial plates and never replace the canvas. */
+#panel:not([hidden]) {
+  background: linear-gradient(180deg, #071524, #030c16 65%);
+  border-left: 1px solid #987b4e80;
+  box-shadow: -8px 0 42px #0005;
+}
+#contents {
+  scrollbar-color: #82683e #030e19;
+  scrollbar-width: thin;
+}
+#contents a:focus-visible {
+  outline-offset: 0;
+}
+#contents article .plate,
+#reading article .plate {
+  position: relative;
+  aspect-ratio: 2;
+  background-image: url(/assets/chapters.webp);
+  background-size: 100% calc(100% * var(--rows));
+  background-position: 50% calc(100% * var(--row) / max(1, var(--rows) - 1));
+  background-repeat: no-repeat;
+}
+#contents .plate {
+  margin: -22px -24px 0;
+}
+.plate:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #06111e0a 0%, #05111c00 35%, #06121ee6 98%, #06121e);
+}
+.bookplate {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  margin: 0 0 24px;
+}
+.plate + .bookplate {
+  margin-top: -36px;
+}
+#contents .bookplate h1,
+.bookplate h1 {
+  margin: 0 0 5px;
+  text-shadow: 0 3px 8px #030811;
+}
+#contents .bookplate small,
+.bookplate small {
+  color: #d0ad71;
+}
+.charge {
+  flex: none;
+  width: 52px;
+  height: 60px;
+  fill: #d7b572;
+  filter: drop-shadow(0 3px 4px #010811);
+}
+#contents .bookplate small a {
+  color: inherit;
+}
+#contents h2 {
+  position: relative;
+  padding-top: 24px;
+  margin-top: 28px;
+  letter-spacing: 0.025em;
+}
+#contents h2:before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: 1px;
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: #05101a;
+  border: 1px solid #796440;
+}
+#contents .primary {
+  position: relative;
+  min-height: 44px;
+  background: linear-gradient(180deg, #102337, #0a1726);
+  border: 1px solid #c69b52;
+  box-shadow:
+    inset 0 0 0 3px #040e18,
+    inset 0 0 0 4px #c59d532d;
+}
+#contents article .primary {
+  margin: 24px 0 16px;
+}
+#contents .primary:hover {
+  color: #fff3ce;
+  box-shadow:
+    inset 0 0 0 2px #071723,
+    inset 0 0 0 3px #e3c28577;
+}
+#panel[data-kind='index'] {
+  height: 100dvh;
+}
+#contents .row {
+  padding-block: 14px;
+}
+#contents .row:hover {
+  background: #121c24;
+  color: #ebc785;
+}
+#contents .find {
+  background: #010a12;
+  border: 1px solid #867047;
+  border-radius: 0;
+}
+#contents .find .icon {
+  color: #ad945e;
+}
+#contents .filters select {
+  background: #091523;
+  border-color: #857047;
+}
+#contents .row small {
+  color: #a5b3ba;
+}
+#message {
+  font: 700 21px/1.1 var(--display);
+  text-transform: uppercase;
+  letter-spacing: 0.065em;
+}
+@media (max-width: 720px), (max-height: 490px) {
+  #contents .plate {
+    margin: -14px -20px 0;
+    aspect-ratio: 3.2;
+    background-size: 100% calc(160% * var(--rows));
+    background-position: 50% calc(100% * (1.6 * var(--row) + 0.25) / (1.6 * var(--rows) - 1));
+  }
+  #contents .bookplate {
+    margin-bottom: 14px;
+  }
+  .charge {
+    width: 37px;
+    height: 43px;
+  }
+  #panel[data-kind='place'] {
+    max-height: 50dvh;
+  }
+  #panel .panel-top {
+    min-height: 45px;
+  }
+}

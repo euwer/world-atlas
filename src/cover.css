@@ -1,0 +1,148 @@
+#atlas.continents #modes {
+  display: none;
+}
+#atlas.opening #pins,
+#atlas.opening #controls,
+#atlas.continents:not(.loaded) #pins {
+  visibility: hidden;
+}
+#atlas.opening :is(header, #foot, #message) {
+  z-index: 2;
+}
+#atlas.opening #message {
+  top: auto;
+  bottom: 2%;
+  font-size: 14px;
+  background: none;
+  border: none;
+}
+#cover {
+  position: absolute;
+  inset: 0 0 0 var(--rail);
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(#00081038, #040b1178 36%, #030a1152 60%, #02081150),
+    radial-gradient(ellipse at center, transparent 30%, #0009139c);
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.masthead {
+  position: absolute;
+  top: 46%;
+  transform: translateY(-50%);
+  filter: drop-shadow(0 3px 14px #0008);
+  text-transform: uppercase;
+}
+.masthead strong {
+  font: 760 clamp(1rem, 1.4vw, 1.25rem)/1 var(--display);
+  letter-spacing: 0.075em;
+  color: #d7b574;
+}
+.masthead h1 {
+  font: 800 clamp(3rem, 7.3vw, 7.5rem)/1.08 var(--display);
+  letter-spacing: 0.016em;
+  margin: 8px 0 0;
+  color: #f2e9d8;
+}
+.masthead svg {
+  width: 92%;
+  margin-top: 4px;
+  color: #be8f47;
+  filter: drop-shadow(0 2px 3px #010811);
+  mask-image: linear-gradient(90deg, transparent, black 24% 76%, transparent);
+}
+
+.entry-actions {
+  display: flex;
+  position: absolute;
+  bottom: 12dvh;
+  gap: 16px;
+  pointer-events: auto;
+}
+.entry-actions button {
+  min-height: 56px;
+  font: 760 0.9375rem/1.2 var(--display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 8px 28px;
+  color: var(--lit);
+  background: #070f18ed;
+  border: 1px solid #977b48;
+  box-shadow: 0 4px 12px #01050b69;
+  transition:
+    background-color 140ms ease-out,
+    border-color 140ms ease-out;
+}
+.entry-actions .feature-link {
+  border: 2px solid #c2964e;
+  background: #161e26;
+  color: #fff3da;
+}
+.entry-actions button:is(:hover, :focus-visible) {
+  background: #242b2c;
+  color: #fff4da;
+  border-color: #efcf89;
+}
+.entry-actions button:focus-visible {
+  outline: 2px solid #fff3d8;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 7px var(--ink);
+}
+
+#atlas.continents:not(.district) #shade {
+  background: radial-gradient(ellipse at 51% 47%, transparent 42%, #04121a35 72%, #00050c90 100%);
+}
+#atlas .local .pin.side .place-name {
+  position: static;
+}
+#atlas .local .pin.minor.site .seal {
+  border-radius: 100%;
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 720px), (max-height: 490px) {
+  #cover {
+    inset: 0;
+  }
+  .masthead h1 {
+    font-size: clamp(2rem, 12vw, 4rem);
+  }
+  .entry-actions {
+    bottom: max(11dvh, var(--dock) + 24px);
+    gap: 12px;
+    flex-direction: column;
+  }
+  .entry-actions button {
+    min-height: 48px;
+    font-size: 0.875rem;
+    padding: 8px 16px;
+    width: min(230px, 85vw);
+  }
+  #atlas.opening #message {
+    bottom: var(--dock);
+    padding: 0;
+  }
+}
+@media (max-height: 490px) {
+  .masthead {
+    top: 38%;
+  }
+  .entry-actions {
+    bottom: calc(var(--dock) + 12px);
+    flex-direction: row;
+    gap: 8px;
+  }
+  .entry-actions button {
+    width: auto;
+    max-width: 48vw;
+    min-height: 44px;
+    font-size: clamp(0.75rem, 3vw, 0.875rem);
+    padding-inline: clamp(8px, 2.5vw, 16px);
+  }
+  .masthead h1 {
+    font-size: min(12vw, 16dvh);
+  }
+}
