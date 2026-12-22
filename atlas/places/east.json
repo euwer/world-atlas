@@ -18,8 +18,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      45,
-      24
+      23.56,
+      22.88
     ],
     "note": "The regional account describes an archipelago. The marker represents the islands collectively."
   },
@@ -41,8 +41,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      36,
-      -10
+      24.04,
+      -4.32
     ],
     "note": "Riot locates the port within the archipelago. The city serves as the regional marker."
   },
@@ -65,8 +65,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      55,
-      -31
+      41.96,
+      -20.72
     ],
     "note": "The pin represents the island group. The earlier name refers to the same land before the catastrophe."
   },
@@ -237,8 +237,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      44,
-      24
+      21.324,
+      24.792
     ],
     "note": "The gallery explicitly places the sanctuary at the heart of Ionia. Its exact position is schematic."
   },
@@ -265,8 +265,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      54,
-      32
+      27.004,
+      32.602
     ],
     "note": "The regional gallery describes the monastery in the northeastern mountains."
   },
@@ -288,8 +288,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      31,
-      35
+      15.0,
+      29.6
     ],
     "note": "The biography explicitly locates the island in northwest Ionia."
   },
@@ -315,8 +315,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      62,
-      22
+      30.84,
+      25.52
     ],
     "note": "Rakan’s biography calls Qaelin an eastern island. The latitude is illustrative."
   },
@@ -342,8 +342,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      41,
-      20
+      20.401,
+      19.893
     ],
     "note": "Master Yi’s biography locates the former village in mountainous central Bahrl. The symbol represents the ruins."
   },
@@ -417,8 +417,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      52,
-      -29
+      41.32,
+      -19.76
     ],
     "note": "Riot’s Flooded Cities caption describes a coastal capital. The choice of shoreline is illustrative."
   },
@@ -471,8 +471,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      30.7,
-      -10.7
+      23.111,
+      -6.0
     ],
     "note": "The marker represents the harbor west of Bilgewater. Its exact shoreline varies in this model. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -690,8 +690,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      59,
-      12
+      31.16,
+      17.12
     ],
     "note": "The biographies place the pursuit in the southern mountains. The province’s extent is uncertain. The pin illustrates this general direction."
   },
@@ -761,8 +761,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      59,
-      12.8
+      31.122,
+      14.71
     ],
     "note": "The biography names a monastery prison at Tuula, without a clear location. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -985,8 +985,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      48.4,
-      22.35
+      27.075,
+      23.23
     ],
     "note": "Xayah describes a remote mountain town. Its relationship to the eastern island of Qaelin remains unclear. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -1013,8 +1013,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      23,
-      25
+      12.875,
+      21.952
     ],
     "note": "The story describes the westernmost island of Ionia. The name can also refer to the fortress. The pin illustrates this general direction."
   },
@@ -1089,8 +1089,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      66.3,
-      5.65
+      33.394,
+      9.953
     ],
     "note": "The biography places the mountain sanctuary above Pallas. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -1129,8 +1129,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      34,
-      16.3
+      17.774,
+      20.745
     ],
     "note": "Akali describes a hidden port. Riot’s map marks Weh’le west of Tevasa. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -1184,8 +1184,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      55.8,
-      8
+      28.566,
+      11.231
     ],
     "note": "Lucian’s itinerary puts Raikkon north of Sudaro. The coast’s position remains uncertain. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -1281,8 +1281,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      38.1,
-      33.4
+      19.052,
+      31.892
     ],
     "note": "Akali places the settlement near the Kinkou. No province is fixed by that description. This position is an estimate based on Riot’s Map of Runeterra."
   },

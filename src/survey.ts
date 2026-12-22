@@ -172,7 +172,7 @@ export async function makeSurvey(
     y: north(w.center[1]),
     z: 15,
     zoom: fit(),
-    tilt: atlas ? 1.435 : 1.2,
+    tilt: atlas ? 1.515 : 1.2,
     yaw: atlas ? 0 : 0.035,
   })
   let view = home(),
@@ -1214,6 +1214,15 @@ export async function makeSurvey(
       const local = sites.some((s) => s.x === east(x) && s.y === north(y))
       intent = local ? chosen : undefined
       const region = !!atlas && !!document.querySelector('#panel.region-guide:not([hidden])')
+      const panel = document.getElementById('panel')
+      const mobile = width <= 720 || height <= 490
+      const bounds =
+        region &&
+        w.labels.find((label) => {
+          if (!label.bounds) return false
+          const at = w.places.find((p) => p.id === label.id)?.point
+          return at && at[0] === x && at[1] === y
+        })?.bounds
       target = {
         ...home(),
         x: east(x),
@@ -1227,14 +1236,43 @@ export async function makeSurvey(
         tilt: region ? 1.13 : local ? 0.95 : 1.185,
         yaw: region ? 0 : local ? 0.12 : 0,
       }
-      const panel = document.getElementById('panel')
-      const mobile = width <= 720 || height <= 490
-      const [a, b] = rayOffset(
-        mobile ? 0 : -((panel?.clientWidth || width * 0.27) - 48) / 2,
-        mobile ? -Math.min(height * 0.29, (panel?.clientHeight || height * 0.35) * 0.5) : 0,
-      )
-      target.x -= a
-      target.y -= b
+      if (bounds && panel) {
+        // Fit the whole chain inside the visible part of the tilted map.
+        // Screen corners project to a trapezoid on the ground. Take its
+        // narrowest horizontal span and scale the orbit about its midpoint.
+        const [[west, south], [eastEdge, northEdge]] = bounds
+        const left = mobile ? 0 : 52,
+          right = mobile ? width : width - panel.clientWidth
+        const top = mobile ? 44 : 0,
+          bottom = mobile ? height - panel.clientHeight : height
+        const margin = Math.max(0, 0.125 * Math.min(right - left, bottom - top))
+        const x1 = left + margin - width / 2,
+          x2 = right - margin - width / 2
+        const y1 = top + margin - height / 2,
+          y2 = bottom - margin - height / 2
+        const [nw, high] = rayOffset(x1, y1),
+          [ne] = rayOffset(x2, y1)
+        const [sw, low] = rayOffset(x1, y2),
+          [se] = rayOffset(x2, y2)
+        const l = Math.max(nw, sw),
+          r = Math.min(ne, se)
+        const scale = Math.min(
+          (r - l) / ((eastEdge - west) * factor),
+          (high - low) / ((northEdge - south) * factor),
+        )
+        const zoom = clamp(target.zoom * scale, fit(), 0.34)
+        const change = target.zoom / zoom
+        target.x = east((west + eastEdge) / 2) - ((l + r) * change) / 2
+        target.y = north((south + northEdge) / 2) - ((high + low) * change) / 2
+        target.zoom = zoom
+      } else {
+        const [a, b] = rayOffset(
+          mobile ? 0 : -((panel?.clientWidth || width * 0.27) - 48) / 2,
+          mobile ? -Math.min(height * 0.29, (panel?.clientHeight || height * 0.35) * 0.5) : 0,
+        )
+        target.x -= a
+        target.y -= b
+      }
     }
     travelTo(target)
   }

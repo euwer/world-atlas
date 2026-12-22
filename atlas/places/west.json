@@ -19,8 +19,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -57,
-      14
+      -43.144,
+      12.509
     ],
     "note": "Riot places the kingdom south of the Freljord, in western Valoran. The marker stands for the region."
   },
@@ -51,8 +51,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -39,
-      35
+      -37.677,
+      27.987
     ],
     "note": "The region overview places Demacia to the south and the Noxian frontier to the east."
   },
@@ -76,8 +76,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -12,
-      19
+      -12.756,
+      20.035
     ],
     "note": "An indicative center in Valoran. The empire also holds territory across the sea."
   },
@@ -166,8 +166,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -62,
-      11
+      -45.111,
+      10.444
     ],
     "note": "The capital lies in the western part of the kingdom. The marker is schematic."
   },
@@ -201,8 +201,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -65,
-      20
+      -47.333,
+      13.929
     ],
     "note": "The region gallery identifies a city in the northwest highlands."
   },
@@ -226,8 +226,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -53,
-      23
+      -41.653,
+      15.704
     ],
     "note": "Quinn’s biography places the mountain settlement in northeastern Demacia."
   },
@@ -251,8 +251,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -68,
-      19
+      -48.398,
+      13.787
     ],
     "note": "The town’s map entry places it near High Silvermere in the northwest."
   },
@@ -364,8 +364,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -27,
-      44
+      -28.021,
+      36.081
     ],
     "note": "Riot places the fortress in the far north, overlooking the Howling Abyss."
   },
@@ -393,8 +393,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -25,
-      43
+      -29.72,
+      37.04
     ],
     "note": "The chasm is directly beneath the Citadel. The slight offset keeps both sites visible."
   },
@@ -418,8 +418,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -71,
-      29
+      -62.101,
+      21.1
     ],
     "note": "A western coastal settlement in the map and regional gallery."
   },
@@ -443,8 +443,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -64,
-      25
+      -53.155,
+      15.562
     ],
     "note": "Riot’s map places the harbor toward the southwestern coast of the Freljord."
   },
@@ -472,8 +472,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -50,
-      29
+      -44.99,
+      21.171
     ],
     "note": "The map and region gallery identify this shrine in the southern Freljord."
   },
@@ -523,8 +523,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -13,
-      14
+      -13.111,
+      15.562
     ],
     "note": "The fortress marks the historic center of the capital, south of the regional label."
   },
@@ -552,8 +552,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      13,
-      8
+      9.041,
+      7.965
     ],
     "note": "Riot’s map places the port on the eastern side of Valoran."
   },
@@ -579,8 +579,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -26,
-      29
+      -26.601,
+      25.644
     ],
     "note": "Riot places it near the snowy northwestern frontier of Noxus."
   },
@@ -604,8 +604,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -37,
-      4
+      -35.263,
+      2.427
     ],
     "note": "Riot describes several villages in the western reaches of Noxus. The marker represents the farming area."
   },
@@ -1190,8 +1190,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -46,
-      35
+      -42.434,
+      26.922
     ],
     "note": "Riot places these ruins inland. The legendary Throne of Avarosa was the object of the search."
   },
@@ -1215,8 +1215,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -45,
-      42
+      -42.333,
+      30.111
     ],
     "note": "A coastal gathering place on the northern side of the Freljord."
   },
@@ -1246,8 +1246,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -69,
-      26
+      -59.616,
+      19.609
     ],
     "note": "A former settlement on the western coast. The marker refers to its ruins."
   },
@@ -1297,8 +1297,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -34,
-      44
+      -33.204,
+      36.294
     ],
     "note": "The map locates the ruins in the far north, west of the Frostguard Citadel."
   },
@@ -1318,8 +1318,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -30,
-      45
+      -31.5,
+      37.217
     ],
     "note": "The settlement is associated with the citadel in the far north."
   },
@@ -1345,8 +1345,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -33,
-      37
+      -32.565,
+      28.91
     ],
     "note": "Riot places the village south of the old yeti ruins. Its original name is lost."
   },
@@ -1370,8 +1370,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -42,
-      40
+      -40.889,
+      30.111
     ],
     "note": "A historical Avarosan settlement near the summer hunting grounds in the north."
   },
@@ -1391,8 +1391,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -43,
-      37
+      -41.298,
+      27.561
     ],
     "note": "The map identifies this community south of Vathcaer."
   },
@@ -1412,8 +1412,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -49,
-      41
+      -44.493,
+      30.401
     ],
     "note": "A settlement west of the childhood hunting grounds at Ornnkaal Rocks."
   },
@@ -1437,8 +1437,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -48,
-      43
+      -44.138,
+      30.898
     ],
     "note": "Riot describes a seasonal settlement. Its current occupation is uncertain."
   },
@@ -1773,8 +1773,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -49,
-      6
+      -39.736,
+      6.474
     ],
     "note": "Both biographies call Wrenwall a border outpost. The map places it southeast of the capital."
   },
@@ -1806,8 +1806,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -44,
-      5
+      -36.825,
+      4.344
     ],
     "note": "The map places the battle site on the southeastern approaches to Demacia. Control of the gates changed during the fighting."
   },
@@ -1833,8 +1833,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -47,
-      18
+      -40.162,
+      12.935
     ],
     "note": "Turmoil explicitly places the gate on Demacia’s northeastern border."
   },
@@ -1858,8 +1858,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -49,
-      19
+      -40.304,
+      13.006
     ],
     "note": "Turmoil puts the town a three-hour march northwest of the Graygate."
   },
@@ -1883,8 +1883,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -52,
-      11
+      -40.446,
+      8.746
     ],
     "note": "The story locates the disaster here. The map puts the settlement east of Demacia City."
   },
@@ -1908,8 +1908,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -58,
-      6
+      -43.783,
+      5.977
     ],
     "note": "The story identifies a village. The map places it south of the capital."
   },
@@ -1937,8 +1937,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -67,
-      11
+      -49.96,
+      9.527
     ],
     "note": "A settlement on the western side of the kingdom. The account describes fighting aboard ships."
   },
@@ -1966,8 +1966,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -63,
-      12.8
+      -46.339,
+      11.515
     ],
     "note": "The itinerary begins here before Pinara. The exact length of each stage is unknown. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -1995,8 +1995,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -63.3,
-      14.4
+      -46.481,
+      11.941
     ],
     "note": "The travel account establishes the order of the towns. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -2024,8 +2024,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -63.6,
-      16.3
+      -46.339,
+      12.58
     ],
     "note": "Riot places the stop on the route to High Silvermere. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -2053,8 +2053,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -64.1,
-      18
+      -46.197,
+      13.077
     ],
     "note": "The story gives a route through northwestern Demacia. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -2122,8 +2122,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -57,
-      12
+      -43.111,
+      10.556
     ],
     "note": "The two accounts describe the town and its connections to Demacia."
   },
@@ -2147,8 +2147,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -54,
-      5
+      -41.227,
+      4.628
     ],
     "note": "The map places the destination toward southern Demacia."
   },
@@ -2544,8 +2544,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -22,
-      25
+      -21.489,
+      23.798
     ],
     "note": "Riot locates the site northwest of the capital."
   },
@@ -2615,8 +2615,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -8,
-      4
+      -8.638,
+      2.853
     ],
     "note": "The map and Mel’s account place Rokrund along the coast."
   },
@@ -2664,8 +2664,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -13,
-      7
+      -12.401,
+      5.267
     ],
     "note": "The story identifies the nearby compound. The map places the settlement south of the capital."
   },
@@ -2689,8 +2689,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      -15,
-      12
+      -13.537,
+      14.213
     ],
     "note": "Riot places the settlement near the capital."
   },
@@ -2714,8 +2714,8 @@
     "checked": "2026-12-21",
     "placement": "inferred",
     "point": [
-      12,
-      5
+      8.757,
+      3.847
     ],
     "note": "The story names a farm at Krexor, which the map places in eastern Valoran."
   },
@@ -2807,8 +2807,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -35,
-      4.7
+      -28.518,
+      4.202
     ],
     "note": "The village lies in the borderlands around the Argent Mountains. Its allegiance is unclear. This position is an estimate based on Riot’s Map of Runeterra."
   },
@@ -2836,8 +2836,8 @@
     "checked": "2026-12-22",
     "placement": "inferred",
     "point": [
-      -34.67,
-      2.89
+      -27.808,
+      1.291
     ],
     "note": "The story links the towns without establishing which state governs them. This position is an estimate based on Riot’s Map of Runeterra."
   },

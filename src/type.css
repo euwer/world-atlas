@@ -331,3 +331,70 @@ kbd,
     padding-inline: 4px;
   }
 }
+
+/* At world scale a marker must leave the small islands beside it visible. */
+.pair-name {
+  display: none;
+}
+#pins.overview .major {
+  font: 730 clamp(0.875rem, min(1.17vw, 2.1vh), 1.25rem)/1.1 var(--display);
+  letter-spacing: 0.03em;
+  gap: 5px;
+}
+#pins.overview .major .seal {
+  width: clamp(35px, min(3.2vw, 5.45vh), 54px);
+  border-color: #766643;
+  color: #b39153;
+  background: #101a28;
+  box-shadow:
+    inset 0 0 0 2px #151e2b,
+    0 1px 5px #000b,
+    0 4px 11px #02091373;
+}
+#pins.overview .major .seal::after {
+  display: none;
+}
+#pins.overview .major .seal::before {
+  border: 1px solid #a68c552e;
+  inset: 2px;
+}
+#pins.overview .major .crest {
+  width: 75%;
+  height: 75%;
+}
+#pins.overview .major:is(:hover, :focus-visible, .active) .seal {
+  color: #f1ce7c;
+  border-color: #d0a45c;
+}
+@media (min-width: 1000px) and (min-height: 580px) {
+  #pins.overview .twinned .place-name {
+    display: none;
+  }
+  #pins.overview .twinned .pair-name {
+    display: block;
+    position: absolute;
+    left: calc(100% + 9px);
+    transform: translateY(var(--pair-gap));
+    text-shadow:
+      0 1px 3px #090a0d,
+      0 1px 6px #000b;
+  }
+}
+#pins.compact .major {
+  font-size: clamp(10px, 2.6vw, 13px);
+  min-height: 30px;
+  min-width: 30px;
+}
+#pins.compact .major .seal {
+  width: clamp(23px, 6.1vw, 26px);
+}
+#pins.compact .major .place-name {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  right: auto;
+  transform: translate(-50%, -50%) translate(var(--caption-x), var(--caption-y));
+}
+#pins.compact .seal-only .place-name {
+  display: none;
+}

@@ -3,6 +3,48 @@ import type { Overlay } from './viewer.ts'
 import { escape as e, route } from './content.ts'
 import { icon } from './icons.ts'
 
+type Caption = { a: HTMLAnchorElement; x: number; y: number; half: number; side: boolean }
+
+// On a narrow map reserve all the interactive seals first. Find a free
+// side for each caption without moving the geographic point it belongs to.
+function arrangeCaptions(pins: Caption[], width: number, height: number) {
+  const regions = pins.map(({ x, y }) => [x - 13, y - 13, x + 13, y + 13])
+  const textHeight = Math.max(6, Math.min(8, width * 0.015))
+  for (const { a, x, y, half, side } of pins) {
+    const dx = Math.min(width - half - 4, Math.max(half + 4, x)) - x
+    const dy = 16 + textHeight
+    const across = half + 17
+    const lateral = [
+      [-across, 0],
+      [across, 0],
+    ]
+    const step = Math.min(half * 0.56, 13)
+    const vertical = [
+      [dx, dy],
+      [dx + step, dy],
+      [dx - step, dy],
+      [dx, -dy],
+    ]
+    const candidates = side ? [...lateral, ...vertical] : [...vertical, ...lateral]
+    const space = candidates.find(([u, v]) => {
+      const l = x + u - half,
+        r = x + u + half,
+        t = y + v - textHeight,
+        b = y + v + textHeight
+      if (l < 1 || r > width - 1 || t < 44 || b > height - 36) return false
+      if (regions.some(([left, top, right, bottom]) => l < right && r > left && t < bottom && b > top))
+        return false
+      regions.push([l, t, r, b])
+      return true
+    })
+    a.classList.toggle('seal-only', !space)
+    if (space) {
+      a.style.setProperty('--caption-x', space[0] + 'px')
+      a.style.setProperty('--caption-y', space[1] + 'px')
+    }
+  }
+}
+
 export function makePins(layer: HTMLElement, w: World) {
   const major = new Map(w.labels.map((m) => [m.id, m]))
   const featured = new Set(w.highlights)
@@ -26,6 +68,23 @@ export function makePins(layer: HTMLElement, w: World) {
       : icon(m?.icon || 'compass')
     if (sites.has(p.id)) a.classList.add('site')
     a.innerHTML = `<span class="seal">${m ? crest : sites.has(p.id) ? icon('box') : featured.has(p.id) ? icon('landmark') : ''}</span><span class="place-name">${e(m?.text || p.name)}</span>`
+    if (m) a.setAttribute('aria-label', p.name)
+    if (m?.side) {
+      const neighbors = w.labels
+        .filter((l) => l.side)
+        .map((l) => byId.get(l.id)!)
+        .filter((q) => q?.point && q.point[0] === p.point![0] && q.point[1] === p.point![1])
+      if (neighbors.length === 2) {
+        a.classList.add('twinned')
+        if (neighbors[0] === p) {
+          const caption = document.createElement('span')
+          caption.className = 'pair-name'
+          caption.setAttribute('aria-hidden', 'true')
+          caption.textContent = neighbors.map((q) => q.name).join(' & ')
+          a.append(caption)
+        }
+      }
+    }
     const [x, y] = p.point!,
       offset = m?.offset || [0, 0]
     layer.append(a)
@@ -49,6 +108,13 @@ export function makePins(layer: HTMLElement, w: World) {
       height = innerHeight,
       mobile = width <= 720
     const obstacles: number[][] = []
+    const overview = !!w.survey?.continent && zoom < 0.058
+    const compact = overview && (mobile || height <= 490)
+    const captions: Caption[] = []
+    const pairGap = compact ? 16 : mobile ? 19 : Math.max(22, Math.min(31, Math.round(height * 0.032)))
+    layer.classList.toggle('overview', overview)
+    layer.classList.toggle('compact', compact)
+    layer.style.setProperty('--pair-gap', pairGap + 'px')
     layer.classList.toggle('regional', zoom > (mobile ? 3 : 1.75))
     const panel = document.getElementById('panel')!
     const sheet = panel.hidden ? null : panel.getBoundingClientRect()
@@ -86,7 +152,7 @@ export function makePins(layer: HTMLElement, w: World) {
       const factor = w.survey?.continent?.meters ?? 1
       const [left, top] = offset
         ? project(p.point![0] + offset[0] / factor, p.point![1] + offset[1] / factor, 0.5)
-        : (atlas && !far) || paired
+        : (atlas && !far && !m?.bounds) || paired
           ? project(...p.point!, 0.5)
           : project(x, y, 0.5)
       const tx = Math.round(left)
@@ -108,6 +174,16 @@ export function makePins(layer: HTMLElement, w: World) {
         continue
       }
       const name = m?.text || p.name
+      if (compact && m) {
+        if (paired) ty -= Math.sign(paired) * pairGap
+        const titleWidth = Math.max(10, Math.min(13, width * 0.026)) * 0.39 * name.length + 2
+        captions.push({ a, x: tx, y: ty, half: titleWidth, side: !!paired })
+        a.inert =
+          !!sheet && tx >= sheet.left && ty >= sheet.top && tx <= sheet.right && ty <= sheet.bottom
+        a.classList.toggle('active', active)
+        a.style.transform = 'translate3d(' + tx + 'px,' + ty + 'px,0) translate(-50%,-50%)'
+        continue
+      }
       const half = m?.side ? 25 : (m ? (mobile ? 4.7 : width < 981 ? 5 : 6) : 3.8) * name.length + 4
       if (
         !active &&
@@ -116,7 +192,7 @@ export function makePins(layer: HTMLElement, w: World) {
         a.hidden = true
         continue
       }
-      if (paired) ty -= Math.sign(paired) * (mobile ? 19 : 25)
+      if (paired) ty -= Math.sign(paired) * pairGap
       else if ((!atlas || far) && m && pin.m?.offset?.[1]) {
         const center = project(x, p.point![1], 0.5)[1]
         const offset = pin.m.offset[1]
@@ -159,6 +235,7 @@ export function makePins(layer: HTMLElement, w: World) {
       a.classList.toggle('active', active)
       a.style.transform = 'translate3d(' + tx + 'px,' + ty + 'px,0) translate(-50%,-50%)'
     }
+    if (compact) arrangeCaptions(captions, width, height)
     for (const sea of seas) {
       const [x, y] = project(...sea.point)
       sea.a.hidden = !!district || group !== 'region' || zoom > 1.8 || mobile

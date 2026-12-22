@@ -46,6 +46,10 @@ export const book = z
         icon: id,
         text: label.optional(),
         offset: point.optional(),
+        bounds: z
+          .tuple([point, point])
+          .refine(([[w, s], [e, n]]) => w < e && s < n, 'Expected southwest and northeast bounds')
+          .optional(),
         crest: z
           .string()
           .regex(/^[MmZzLlHhVvCcSsQqTtAa0-9., +\-]+$/)

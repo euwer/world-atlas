@@ -622,23 +622,79 @@ vec3 chartWater(vec2 p){
  float shore=texture2D(deepField,uv).r;
  shore=mix(shore,1.,smoothstep(.50,.54,max(abs(uv.x-.5),abs(uv.y-.5))));
  float broad=brush(q*.068+vec2(time*.013,0.));
- vec3 blue=offshore(q*3.1+vec2(time*.022,0.),.85);
+ float chartView=smoothstep(7900.,20700.,cameraPosition.y);
  // Glints travel along a fixed current. Fade subpixel flashes at scale.
  float seaSpan=shore*shore*16.;
- float shelf=exp(-seaSpan*.53);
  float eddies=wash(q*.415+vec2(time*.013,0.));
  vec2 flow=vec2(.91*q.x-.42*q.y,.42*q.x+.91*q.y);
- vec2 chop=vec2(4.3,9.3)*flow+vec2(.52,-.96)*time+2.9*eddies;
+ vec2 chop=vec2(8.7,18.3)*flow+vec2(.52,-.96)*time+2.9*eddies;
  float glint=smoothstep(.66,.93,wash(chop)+.14*(eddies-.5));
  float light=glint*smoothstep(.42,.76,broad)*smoothstep(.12,1.8,seaSpan);
- blue=mix(blue*.51,vec3(.155,.265,.321),exp(-seaSpan*.151)*(.48+.42*broad));
- blue+=vec3(.072,.148,.137)*shelf*(.37+.71*eddies);
- float crest=exp(-seaSpan*3.1)*smoothstep(.28,.62,brush(q*.88));
- blue+=vec3(.083,.121,.113)*crest*smoothstep(.26,.86,eddies);
- float chartView=smoothstep(11200.,24800.,cameraPosition.y);
- blue+=vec3(.268,.317,.302)*light*(1.-.53*chartView);
+ float tide=wash(flow*1.16+1.23*broad+vec2(.02,.057)*time);
+ float edge=exp(-seaSpan*2.86);
+ float crest=edge*smoothstep(.33,.64,brush(q*.88));
+ float current=wash(flow*vec2(6.7,10.8)+vec2(.11,-.19)*time+1.72*tide);
+ float mist=brush(q*.55+.98*tide+.31*current+vec2(.015,.009)*time);
  float veil=smoothstep(.513,.866,brush(q*.105+1.66*broad));
- return blue+vec3(.069,.076,.085)*veil+vec3(.017,.015,.013)*chartView;
+ // Altitude is uniform across a frame. Only the transition needs both
+ // the fine wave field and the atmospheric layer of the full map.
+ vec3 blue=vec3(0.);
+ if(chartView<1.){
+    blue=offshore(q*2.7+vec2(time*.022,0.),.84);
+    float shelf=exp(-seaSpan*.53);
+    blue=mix(blue*.58,vec3(.12,.234,.279),exp(-seaSpan*.176)*(.55+.35*broad));
+    blue+=vec3(.046,.089,.092)*shelf*(.38+.53*eddies);
+    blue+=vec3(.067,.098,.113)*crest*smoothstep(.24,.76,eddies);
+    // The inner shelf catches the light under broken surf. Resolve it in
+    // metres and filter the crests as they shrink into the chart.
+    float foam=(1.-smoothstep(.019,.137,seaSpan))*smoothstep(.24,.69,tide*.72+.28*current);
+    blue+=vec3(.102,.25,.24)*edge*(.5+.47*tide);
+    blue+=vec3(.226,.281,.245)*foam*(.58+current*.42);
+    blue+=vec3(.038,.05,.058)*(mist-.39);
+    // Cold haze drifts through the southern volcanic chain, with clear
+    // water between banks rather than a continuous halo on every coast.
+    float haunted=smoothstep(29.,41.,q.x)*smoothstep(11.,19.,q.y);
+    float clear=1.-smoothstep(7200.,14000.,cameraPosition.y);
+    float ragged=smoothstep(.45,.87,mist*.63+.51*eddies);
+    blue=mix(blue,vec3(.035,.106,.133)+ragged*vec3(.115,.23,.198),haunted*clear*(.35+.46*shelf));
+    blue+=vec3(.175,.225,.208)*light*(1.-.8*chartView)*(1.-.47*haunted);
+    blue+=vec3(.069,.076,.085)*veil;
+    if(chartView<=0.)return blue;
+ }
+ // The shelf picks up diffuse light; the open sea breaks into broad
+ // currents under slow-moving cloud banks. All coordinates are metric.
+ vec2 wind=vec2(time*.0044,time*.0017);
+ vec2 w=mat2(.97,-.24,.24,.97)*q;
+ vec2 gust=vec2(brush(w*.082-wind),brush(w*.053+wind+53.));
+ float haze=brush(w*vec2(.067,.115)+gust*1.78-wind*1.8);
+ float storm=brush(w*vec2(.137,.229)+gust*1.93+1.32*haze-wind*2.2);
+ float rim=smoothstep(4.,15.,seaSpan);
+ float radiance=clamp(.29+.46*haze+.21*(storm-.54)+.115*(broad-.5),0.,1.);
+ vec3 ink=mix(vec3(.028,.052,.059),vec3(.206,.269,.282),radiance);
+ ink+=vec3(.069,.084,.085)*(1.-rim)*(.26+.82*haze);
+ ink+=vec3(.058,.136,.152)*exp(-seaSpan*.88)*(.34+.68*eddies);
+ ink+=vec3(.072,.102,.113)*crest*smoothstep(.26,.86,eddies);
+ float clouds=smoothstep(.47,.80,.48*haze+.46*storm+.16*broad);
+ float bank=smoothstep(.2,.8,gust.x)*smoothstep(.25,.68,haze);
+ ink+=vec3(.141,.164,.171)*clouds*(.22+.78*rim)*(.25+.75*bank);
+ float wisps=brush(w*vec2(.385,.51)+vec2(1.9*haze,2.7*storm)-wind*2.4);
+ float froth=smoothstep(.43,.88,.25*haze+.27*storm+.39*wisps+.24*gust.y);
+ float hazeBank=smoothstep(.32,.68,haze)*bank;
+ ink+=vec3(.108,.123,.14)*froth*hazeBank*rim;
+ float vapor=smoothstep(.36,.8,haze*.43+wisps*.37+mist*.29+storm*.16);
+ float west=1.-smoothstep(0.,2.8,length((q-vec2(-73.,-8.))*vec2(.109,.324)));
+ ink+=vec3(.23,.248,.278)*west*vapor*rim;
+ ink+=vec3(.059,.071,.085)*veil+.049*light;
+ // Beyond the ice shelf, dissipate the banks into dark open water.
+ float offshoreWind=1.-smoothstep(41.,78.,abs(q.y));
+ ink+=vec3(.09,.11,.119)*smoothstep(27.,52.,-q.y)*smoothstep(.23,.66,storm);
+ float north=smoothstep(25.,47.,-q.y)*(1.-smoothstep(-52.,-16.,q.x));
+ ink+=vec3(.114,.129,.135)*north*(.41+.84*vapor);
+ ink=mix(vec3(.042,.065,.092)+.065*storm,ink,.12+.88*offshoreWind);
+ vec2 basin=(q-vec2(-14.,-4.))*vec2(.014,.019);
+ float falloff=smoothstep(.72,1.31,length(basin)+.13*(broad-.5));
+ ink*=(.964+.088*wisps)*(1.-.39*falloff);
+ return mix(blue,ink,chartView);
 }
 
 void main(){
@@ -660,6 +716,10 @@ void main(){
  float d=distance(world,cameraPosition)+shift;
  float overhead=birdseye();
  float farScale=smoothstep(1240.,6200.,cameraPosition.y);
+ // Never stretch the local river texture to an archipelago offshore.
+ vec2 border=abs(world.xz)-meters*vec2(100.,55.);
+ float outlying=smoothstep(0.,900.,max(border.x,border.y));
+ farScale=max(farScale,outlying*smoothstep(220.,1320.,cameraPosition.y));
  // At any camera altitude the last visible strip of the basin must
  // meet the sky exactly. gl_FragCoord.w is reciprocal view distance.
  float farClip=projectionMatrix[3][2]/(projectionMatrix[2][2]+1.);

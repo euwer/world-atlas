@@ -93,7 +93,11 @@ if (w.survey?.continent) {
         }
       }
     }
-    surveyTextures[file] = '/assets/' + name
+    // Keep the new coastline and its textures in sync across deployments.
+    // Hash the delivered file (including any lossless conversion).
+    const delivered = readFileSync(join(output, 'assets', name))
+    const revision = createHash('sha256').update(delivered).digest('hex').slice(0, 24)
+    surveyTextures[file] = '/assets/' + name + '?v=' + revision
   }
 }
 // Write the lightweight meshes only into the web build. The offline

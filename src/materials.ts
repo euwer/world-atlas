@@ -184,22 +184,27 @@ export function paintLand(
      }
      #ifdef REGIONAL
        vec3 stroke=texture2D(pigmentMap,uv).rgb;
-       vec3 cover=vec3(0.,.5,.5);
-       if(textureSize(biomeField,0).x>1)cover=texture2D(biomeField,uv).rgb;
-       g.sand=1.-smoothstep(.07,.478,stroke.b);
+       // The continental albedo is shaded from the same elevation field
+       // as the mesh. Keep its narrow sounds and riverbanks visible from
+       // above, leaving the finer brushwork to the near material.
+       vec3 paint=dye;
+       if(textureSize(biomeField,0).x>1)paint=texture2D(biomeField,uv).rgb;
+       g.sand=1.-smoothstep(.07,.46,stroke.b);
        g.cold=smoothstep(.505,.85,stroke.b);
        g.ice=smoothstep(.74,.988,stroke.b);
-       g.grove=smoothstep(.03,.86,cover.r);
-       float warm=cover.b*2.-1.;
-       g.climate=warm;
-       float marks=cover.g*2.-1.;
-       float forest=smoothstep(.06,.17,dye.g-dye.r);
-       vec3 grass=mix(vec3(.542,.533,.278),vec3(.287,.417,.218),forest);
-       grass=mix(grass,vec3(.759,.574,.392),g.sand);
-       grass=mix(grass,vec3(.354,.535,.531),g.cold);
-       vec3 bed=mix(grass,dye,.47-.19*g.sand);
-       vec3 rock=mix(vec3(.478,.408,.342),vec3(.656,.462,.307),g.sand);
-       rock=mix(rock,vec3(.356,.417,.471),g.cold);
+       g.rock=smoothstep(.38,.93,stroke.r);
+       g.river=1.-smoothstep(.088,.315,stroke.r);
+       g.grove=smoothstep(.0,.118,paint.g-paint.r)*(1.-g.rock);
+       g.climate=clamp((paint.r-paint.b)*2.6-.36-.9*g.grove,-1.,1.);
+       float closeLand=1.-smoothstep(2200.,10400.,cameraPosition.y);
+       float high=smoothstep(8300.,23000.,cameraPosition.y);
+       float ridge=(stroke.g-.51)*2.1;
+       vec3 pigment=mix(paint,dye,.17*closeLand);
+       pigment*=1.+closeLand*(.11*(sun-.615)+.083*ridge+.08*(fieldData.x-1.));
+       vec3 air=vec3(.243,.318,.355);
+       pigment=mix(pigment,air,high*(.028+.135*g.ice));
+       g.color=pigment*(1.-high*.055);
+       return g;
      #else
        vec2 grid=.5+asinh(vec2(world.x,-world.z)/21.)/vec2(4.52928389,3.38111822);
        vec3 stroke=texture2D(pigmentMap,grid).rgb;
@@ -207,38 +212,19 @@ export function paintLand(
        vec3 grass=mix(vec3(.527,.538,.282),vec3(.206,.334,.193),g.grove);
        vec3 rock=mix(vec3(.58,.483,.367),vec3(.386,.352,.296),g.grove*.74);
        vec3 bed=mix(grass,dye,.215);
+       g.rock=smoothstep(.381,.93,stroke.r);
+       g.river=1.-smoothstep(.088,.315,stroke.r);
+       float relief=(stroke.g-.51)*2.1;
+       bed=mix(bed,mix(rock,dye,.207),g.rock*.93);
+       bed=mix(bed,vec3(.618,.677,.712),g.ice*.82);
+       float light=.978+(.341-.12*g.ice)*relief+(.072+.039*g.rock)*(sun-.615);
+       light*=.886+.114*fieldData.x;
+       vec3 col=bed*light+vec3(.058,.042,.022)*max(relief,0.);
+       col+=vec3(.018,.034,.054)*max(-relief,0.);
+       col+=vec3(.05,.043,.035)*g.rock*smoothstep(.35,.91,relief);
+       g.color=col;
+       return g;
      #endif
-     g.rock=smoothstep(.381,.93,stroke.r);
-     g.river=1.-smoothstep(.088,.315,stroke.r);
-     float relief=(stroke.g-.51)*2.1;
-     bed=mix(bed,mix(rock,dye,.207),g.rock*.93);
-     bed=mix(bed,vec3(.618,.677,.712),g.ice*.82);
-     float light=.978+(.341-.12*g.ice)*relief+(.072+.039*g.rock)*(sun-.615);
-     light*=.886+.114*fieldData.x;
-     vec3 col=bed*light+vec3(.058,.042,.022)*max(relief,0.);
-     col+=vec3(.018,.034,.054)*max(-relief,0.);
-     col+=vec3(.05,.043,.035)*g.rock*smoothstep(.35,.91,relief);
-     #ifdef REGIONAL
-       vec3 grove=mix(vec3(.128,.225,.153),vec3(.282,.353,.145),.5+.47*warm);
-       grove=mix(grove,vec3(.164,.278,.303),g.cold);
-       vec3 stone=mix(vec3(.225,.247,.328),vec3(.386,.281,.217),.5+.5*warm);
-       col=mix(col*(.874+.087*g.sand)+vec3(.039,.023,-.01)*warm,
-               stone*(.97+.19*relief),.29*g.rock*(1.-g.ice));
-       col=mix(col,grove*(.996+.38*relief),g.grove*(.72-.33*g.rock));
-       col+=vec3(-.058,.018,.025)*max(0.,-warm)*(1.-g.ice);
-       col+=vec3(.078,.056,.031)*max(0.,warm)*g.sand;
-       col*=1.+(.455+.23*g.grove)*marks;
-       col+=vec3(.025,.038,.063)*max(0.,-marks);
-       float lit=smoothstep(-.4,.51,relief+marks*.66);
-       vec3 ice=mix(vec3(.182,.254,.323),vec3(.919,.94,.933),lit);
-       col=mix(col,ice,g.ice*.39);
-       float chart=smoothstep(7300.,23800.,cameraPosition.y);
-       float elevation=smoothstep(.04,.31,fieldData.y);
-       col=mix(col,vec3(.183,.216,.233),chart*(.078+.114*elevation+.103*g.ice));
-       col*=1.-chart*(.045+.087*g.sand);
-     #endif
-     g.color=col;
-     return g;
    }
 
    vec4 pigment(vec2 metres){
@@ -467,6 +453,24 @@ export function paintLand(
      col*=1.-.415*water*(1.-water);
      col=mix(col,stream*(.91+.14*sun+.13*wash),water*.9);
      col*=.49+.51*shadow;
+
+     #ifdef REGIONAL
+       // At chart scale let the sculpted albedo carry the shadows. Keep
+       // the city join and river contours in the same coordinate system.
+       float chart=smoothstep(2700.,10800.,cameraPosition.y);
+       col=mix(col,g.color,.88*chart);
+       // Soften the ice shelf in the same banks of air as the polar sea.
+       // Keep the desert warm towards the equator. Let the far coasts
+       // recede into the same overcast as the open sea around them.
+       vec2 fromCenter=(world.xz-vec2(-14.,-4.))*vec2(.014,.019);
+       float outer=smoothstep(.72,1.31,length(fromCenter));
+       float southern=smoothstep(20.,40.,world.z);
+       col*=1.-chart*(.19*outer+.20*southern);
+       col=mix(col,vec3(.183,.247,.274),chart*(.032+.06*outer));
+       float north=smoothstep(29.,47.,-world.z)*(1.-smoothstep(-52.,-18.,world.x));
+       float bankShade=texture2D(pigmentGrain,world.xz*.0005).r;
+       col=mix(col,vec3(.236,.307,.33)+.096*bankShade,north*chart*(.31+.46*bankShade));
+     #endif
 
      if(extent.x>0.){
        float span=length(toEye.xz);

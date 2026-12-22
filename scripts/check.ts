@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
+import { createHash } from 'node:crypto'
 import { crc32, inflateSync } from 'node:zlib'
 import { NodeIO, Primitive } from '@gltf-transform/core'
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions'
@@ -178,8 +179,13 @@ export function checkSite(world: World, assets: string[]) {
       readFileSync(join(output, 'world.json'), 'utf8'),
     )
     for (const path of Object.values(surveyTextures as Record<string, string>)) {
-      assert.match(path, /^\/assets\/[a-z-]+\.(?:png|webp)$/)
-      files.add(path.slice(1))
+      assert.match(path, /^\/assets\/[a-z-]+\.(?:png|webp)\?v=[a-f0-9]{24}$/)
+      const [asset, revision] = path.slice(1).split('?v=')
+      const digest = createHash('sha256')
+        .update(readFileSync(join(output, asset)))
+        .digest('hex')
+      assert.equal(digest.slice(0, 24), revision, 'Stale survey texture revision for ' + asset)
+      files.add(asset)
     }
     for (const { id, approach, extensions } of world.districts) {
       for (const layer of [id, ...(extensions ?? []), ...(approach ? [approach] : [])]) {
